@@ -1,0 +1,177 @@
+{
+  "generated_at": "2026-10-30T02:34:25.000Z",
+  "scope": "Text inside SVG viewport, no foreignObject, PNG browser decode; does not prove absence of every label/edge overlap",
+  "passed": true,
+  "diagrams": [
+    {
+      "stem": "01-use-case-diagram",
+      "text_elements": 25,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 1554,
+      "height": 1180,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "02-activity-meeting-processing",
+      "text_elements": 37,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 1359,
+      "height": 2442,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "03-system-context-diagram",
+      "text_elements": 10,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 520.171875,
+      "height": 670,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "04-container-diagram",
+      "text_elements": 17,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 990.4375,
+      "height": 1113.15625,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "05-component-backend",
+      "text_elements": 47,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 2023,
+      "height": 1164,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "06-data-flow-diagram",
+      "text_elements": 24,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 1164.28125,
+      "height": 903.640625,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "07-sequence-meeting-processing",
+      "text_elements": 77,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 1371,
+      "height": 1737,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "08-sequence-ai-summarization",
+      "text_elements": 82,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 1586,
+      "height": 1917,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "09-sequence-meeting-questions",
+      "text_elements": 69,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 1356.5,
+      "height": 1727,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "10-entity-relationship-diagram",
+      "text_elements": 156,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 1378.671875,
+      "height": 1671.25,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "11-ai-processing-pipeline",
+      "text_elements": 36,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 847.84375,
+      "height": 1930.96875,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "12-deployment-diagram",
+      "text_elements": 45,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 2289,
+      "height": 1536,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "13-class-domain-model",
+      "text_elements": 71,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 1560.15625,
+      "height": 1232.5,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "14-state-job-lifecycle",
+      "text_elements": 19,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 1213.21875,
+      "height": 1023.59375,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "15-sequence-transcript-review",
+      "text_elements": 54,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 1418,
+      "height": 1236,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "16-sequence-dicow-inference",
+      "text_elements": 81,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 1397,
+      "height": 1939,
+      "png_decoded": true,
+      "passed": true
+    },
+    {
+      "stem": "17-component-frontend",
+      "text_elements": 29,
+      "overflow": [],
+      "foreign_objects": 0,
+      "width": 2668,
+      "height": 829,
+      "png_decoded": true,
+      "passed": true
+    }
+  ]
+}

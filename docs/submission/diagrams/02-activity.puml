@@ -1,0 +1,39 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam dpi 160
+skinparam ArrowColor #334155
+skinparam packageBackgroundColor #FFFFFF
+skinparam classBackgroundColor #F8FAFC
+skinparam componentBackgroundColor #F8FAFC
+skinparam usecaseBackgroundColor #F8FAFC
+skinparam activityBackgroundColor #F8FAFC
+skinparam noteBackgroundColor #FFFFFF
+skinparam sequenceMessageAlign center
+hide empty members
+start
+:Chọn và tải ghi âm;
+if (Tệp hợp lệ?) then (Không)
+ :Thông báo lý do;
+ stop
+else (Có)
+endif
+:Tạo bản chép lời có người nói\nvà đánh dấu đoạn cần soát;
+if (Xử lý thành công?) then (Không)
+ :Báo lỗi, cho phép thử lại;
+ stop
+else (Có)
+endif
+:Xem và nghe lại;
+:Soát sửa và lưu;
+if (Cần tạo biên bản?) then (Có)
+ :Yêu cầu tóm tắt\nvà việc cần làm;
+ :Xem kết quả hoặc báo lỗi;
+else (Không)
+endif
+:Xuất kết quả;
+stop
+@enduml

@@ -1,0 +1,34 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam dpi 160
+skinparam ArrowColor #334155
+skinparam packageBackgroundColor #FFFFFF
+skinparam classBackgroundColor #F8FAFC
+skinparam componentBackgroundColor #F8FAFC
+skinparam usecaseBackgroundColor #F8FAFC
+skinparam activityBackgroundColor #F8FAFC
+skinparam noteBackgroundColor #FFFFFF
+skinparam sequenceMessageAlign center
+hide empty members
+top to bottom direction
+actor "Người sử dụng" as U
+package "Ứng dụng demo" {
+ component "Giao diện web\nNext.js" as UI
+ component "API ứng dụng\nFastAPI" as API
+ component "Xử lý nền\nWorker + pipeline" as P
+ database "SQLite\nTrạng thái,\nbản sửa" as DB
+ folder "Kho tệp\nAudio, kết quả gốc" as FS
+}
+cloud "Dịch vụ LLM\n(cần cấu hình)" as L
+U -- UI
+UI --> API : yêu cầu / kết quả
+API --> DB : đọc, ghi
+API --> FS : audio,\nkết quả
+P --> DB : việc,\ntrạng thái
+P --> FS : audio,\nkết quả
+P --> L : nội dung,\ntóm tắt
+@enduml

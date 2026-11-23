@@ -1,0 +1,1592 @@
+{
+  "generated_at": "2026-10-30T02:35:46.237707+00:00",
+  "passed": true,
+  "checks": [
+    {
+      "check": "Numbering is contiguous 01-17",
+      "passed": true
+    },
+    {
+      "check": "Only canonical sources remain in active diagram directories",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: source exists",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: source basename",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "01-use-case-diagram: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: source exists",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: source basename",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "02-activity-meeting-processing: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: source exists",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: source basename",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "03-system-context-diagram: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: source exists",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: source basename",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "04-container-diagram: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: source exists",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: source basename",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "05-component-backend: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: source exists",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: source basename",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "06-data-flow-diagram: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: source exists",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: source basename",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "07-sequence-meeting-processing: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: source exists",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: source basename",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "08-sequence-ai-summarization: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: source exists",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: source basename",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "09-sequence-meeting-questions: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: source exists",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: source basename",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "10-entity-relationship-diagram: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: source exists",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: source basename",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "11-ai-processing-pipeline: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: source exists",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: source basename",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "12-deployment-diagram: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: source exists",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: source basename",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "13-class-domain-model: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: source exists",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: source basename",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "14-state-job-lifecycle: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: source exists",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: source basename",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "15-sequence-transcript-review: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: source exists",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: source basename",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "16-sequence-dicow-inference: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: kebab-case name",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: source exists",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: source title matches catalog",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: diagram labels use ASCII English text",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: source basename",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: Vietnamese explanation exists",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: referenced implementation files exist",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: render source hash is current",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: render configuration hash is current",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: svg exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: svg renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: svg output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: valid SVG XML",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: rendered SVG contains title",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: SVG does not depend on HTML foreignObject",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: no renderer error placeholder",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: png exists with matching basename",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: png renderer succeeded",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: png output hash matches render",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: PNG signature",
+      "passed": true
+    },
+    {
+      "check": "17-component-frontend: PNG report dimensions",
+      "passed": true
+    },
+    {
+      "check": "Internal file/anchor links resolved (337 references)",
+      "passed": true
+    },
+    {
+      "check": "Application/configuration files unchanged (157 hashes)",
+      "passed": true
+    }
+  ],
+  "errors": [],
+  "internal_links_checked": 337,
+  "assets": [
+    {
+      "stem": "01-use-case-diagram",
+      "svg_viewBox": "0 0 1554 1180",
+      "png_dimensions": [
+        1553,
+        1179
+      ]
+    },
+    {
+      "stem": "02-activity-meeting-processing",
+      "svg_viewBox": "0 0 1359 2442",
+      "png_dimensions": [
+        1358,
+        2441
+      ]
+    },
+    {
+      "stem": "03-system-context-diagram",
+      "svg_viewBox": "0 -49 520.18359375 670",
+      "png_dimensions": [
+        1042,
+        1340
+      ]
+    },
+    {
+      "stem": "04-container-diagram",
+      "svg_viewBox": "0 -49 990.4521484375 1113.1663818359375",
+      "png_dimensions": [
+        1982,
+        2228
+      ]
+    },
+    {
+      "stem": "05-component-backend",
+      "svg_viewBox": "0 0 2023 1164",
+      "png_dimensions": [
+        2022,
+        1162
+      ]
+    },
+    {
+      "stem": "06-data-flow-diagram",
+      "svg_viewBox": "0 -49 1164.28125 903.6412963867188",
+      "png_dimensions": [
+        2330,
+        1808
+      ]
+    },
+    {
+      "stem": "07-sequence-meeting-processing",
+      "svg_viewBox": "-50 -50 1371 1777",
+      "png_dimensions": [
+        2742,
+        3474
+      ]
+    },
+    {
+      "stem": "08-sequence-ai-summarization",
+      "svg_viewBox": "-50 -50 1586 1957",
+      "png_dimensions": [
+        3172,
+        3834
+      ]
+    },
+    {
+      "stem": "09-sequence-meeting-questions",
+      "svg_viewBox": "-50 -50 1356.5 1767",
+      "png_dimensions": [
+        2714,
+        3454
+      ]
+    },
+    {
+      "stem": "10-entity-relationship-diagram",
+      "svg_viewBox": "0 -49 1378.671875 1671.25",
+      "png_dimensions": [
+        2758,
+        3344
+      ]
+    },
+    {
+      "stem": "11-ai-processing-pipeline",
+      "svg_viewBox": "0 -49 847.84716796875 1930.971923828125",
+      "png_dimensions": [
+        1696,
+        3862
+      ]
+    },
+    {
+      "stem": "12-deployment-diagram",
+      "svg_viewBox": "0 0 2289 1536",
+      "png_dimensions": [
+        2288,
+        1534
+      ]
+    },
+    {
+      "stem": "13-class-domain-model",
+      "svg_viewBox": "0 -49 1560.1669921875 1232.5",
+      "png_dimensions": [
+        3122,
+        2466
+      ]
+    },
+    {
+      "stem": "14-state-job-lifecycle",
+      "svg_viewBox": "0 -49 1213.2197265625 1023.60009765625",
+      "png_dimensions": [
+        2428,
+        2048
+      ]
+    },
+    {
+      "stem": "15-sequence-transcript-review",
+      "svg_viewBox": "-50 -50 1418 1276",
+      "png_dimensions": [
+        2836,
+        2472
+      ]
+    },
+    {
+      "stem": "16-sequence-dicow-inference",
+      "svg_viewBox": "-50 -50 1397 1979",
+      "png_dimensions": [
+        2794,
+        3878
+      ]
+    },
+    {
+      "stem": "17-component-frontend",
+      "svg_viewBox": "0 0 2668 829",
+      "png_dimensions": [
+        2668,
+        828
+      ]
+    }
+  ],
+  "protected_files_changed": [],
+  "scope": "Active architecture package plus repository architecture entry point and historical diagram notices"
+}

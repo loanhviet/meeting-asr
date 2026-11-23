@@ -1,0 +1,189 @@
+{
+  "scope": "docs/architecture before standardization",
+  "embedded_diagrams": 29,
+  "standalone_mermaid_sources": 3,
+  "svg_exports": 3,
+  "png_exports": 0,
+  "files": [
+    {
+      "path": "ARCHITECTURE_REVIEW_VI.md",
+      "sha256": "c6bb3977cbb2e8802dd882bfa592d3349a3983cce6cad8fc6072abd8816ad914",
+      "diagram_blocks": 0
+    },
+    {
+      "path": "DEFENSE_QA_VI.md",
+      "sha256": "2e370c93faa31ec240bfd5f1b85a4fb1d8250ccbb5e95638eda10ef625e591fb",
+      "diagram_blocks": 0
+    },
+    {
+      "path": "README.md",
+      "sha256": "c0e9b56aba9524e1c996123619224e872660a576a84cf3f95ee9166132caa1d6",
+      "diagram_blocks": 0
+    },
+    {
+      "path": "VALIDATION_NOTES.md",
+      "sha256": "3ae8db7d966c4bb07c54be05c034fdea272ff869eaf622a8e0fa666655b1be23",
+      "diagram_blocks": 0
+    },
+    {
+      "path": "VIETNAMESE_GUIDE.md",
+      "sha256": "6af70459d635e9342c3e50ad522d38949aa850c07f76e416de51c55ff71150fc",
+      "diagram_blocks": 0
+    },
+    {
+      "path": "ai-pipeline/audio-inference.md",
+      "sha256": "cb5260355857623865e2f48daa85f522bdc25119c575db222333f3f61d22ee63",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "ai-pipeline/end-to-end.md",
+      "sha256": "cc8bd05d234879099d640436ded3e85573f332d3a535fa6630a19ae0974192ea",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "c4/components-backend.md",
+      "sha256": "cca43e1e28e27d5902eaa9a792241072515fe0faa47f4fed0b74fc24c54ba844",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "c4/containers.md",
+      "sha256": "31f98584bc127dd57332e460844fa6fcc9f8f5321db0b7295022cbe33f96a3ee",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "c4/system-context.md",
+      "sha256": "c0345aa27bf6a03c3e2e45286799a7a91a521d19e734c94182147073bb1067ac",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "data-flow/dfd-level-0.md",
+      "sha256": "2f766160200b169219d296e3745a14fa12edb2e390bfe997e2cd192771e49016",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "data-flow/dfd-level-1.md",
+      "sha256": "3ab6d6b6b6865b24b66d1b82f6ee83089d25b52b56c5740ec002328b7bab9807",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "database/erd.md",
+      "sha256": "bddca25a9367f7a584deec12541893a994bc491e3b10d74cf65475696f406016",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "database/schema.md",
+      "sha256": "e593f8419422343489592a5c24f42eab350c6a406780dc97434773a537bef67c",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "deployment/deployment-architecture.md",
+      "sha256": "b168040e60b68395b764a15fcdc7364f8e401b4968ddf60dfff4b22e83e264c8",
+      "diagram_blocks": 2
+    },
+    {
+      "path": "diagrams/README.md",
+      "sha256": "dd43a27daf1ef0139acbeac7cb332fb310ac3783d7772f233fa2fefd638a5e3e",
+      "diagram_blocks": 0
+    },
+    {
+      "path": "diagrams/mermaid/e2e-ai.mmd",
+      "sha256": "afcdcdd65eb0ed5d31e0e45c5386d986174755efb7243ed78566355bb3eb1d95",
+      "diagram_blocks": 0
+    },
+    {
+      "path": "diagrams/mermaid/job-state.mmd",
+      "sha256": "c5b3fe356432f0bb8d57db667044d0a7336441975049e42ec308b7fce323bee2",
+      "diagram_blocks": 0
+    },
+    {
+      "path": "diagrams/mermaid/system-overview.mmd",
+      "sha256": "8962ffac312c4377c6bc276cb91f7f15b4a18591d9815a44df87937536709059",
+      "diagram_blocks": 0
+    },
+    {
+      "path": "diagrams/puppeteer-config.json",
+      "sha256": "478cc926c5bcf1a8750c7c365489dce18703f56f8c255f3106083a2bfc56858f",
+      "diagram_blocks": 0
+    },
+    {
+      "path": "diagrams/svg/e2e-ai.svg",
+      "sha256": "67e46b41fa04b425e14386b6d0765d018f399c387ba3a4e42128e137e06a643d",
+      "diagram_blocks": 0
+    },
+    {
+      "path": "diagrams/svg/job-state.svg",
+      "sha256": "373e6e314600deb0ac4e3ee02263a9a9319734218b37dad7ebe12a6260ed1308",
+      "diagram_blocks": 0
+    },
+    {
+      "path": "diagrams/svg/system-overview.svg",
+      "sha256": "4680428d9ec89404e5404bb79b145a6f7a5c553fbf499c7bf39c91260ee2d055",
+      "diagram_blocks": 0
+    },
+    {
+      "path": "improvements/architecture-review.md",
+      "sha256": "23f0be9cdc134357faf3ea1cb9878457b6dfb648f767bc1df246de7753b8dc58",
+      "diagram_blocks": 0
+    },
+    {
+      "path": "requirements/activity-meeting-processing.md",
+      "sha256": "bbd6a12530e1577447f1f23e3c181c1a6f0f7422ca8acba2f81207ab40b11848",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "requirements/use-cases.md",
+      "sha256": "c9f8497b6dbb85581e8ec48d3a1d29737c27bf4c465755d9b8e5a8aa41da11bb",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "requirements/user-journey.md",
+      "sha256": "ed3bf9d754fdb167affa214a758729972b139e46a0898d8567011c2fd3ac336e",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "system-overview.md",
+      "sha256": "e2a561c52e5e7948b90bc16afaacb593ca416831b6727daef522c4eb256ea295",
+      "diagram_blocks": 2
+    },
+    {
+      "path": "uml/class-diagram.md",
+      "sha256": "93dc90437597eb1e7e513a707da455774683e696584de5c52e46db7fafaecfef",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "uml/component-modules.md",
+      "sha256": "bd9b1a5020626a5126cbb1275530db13218278b98c8fd00a7a2326738d61af63",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "uml/sequence-access-model.md",
+      "sha256": "9f88d7633ad31ed4b3792a30c620cbf328b66527b0b01f33d103920a8f75074d",
+      "diagram_blocks": 2
+    },
+    {
+      "path": "uml/sequence-asr-diarization.md",
+      "sha256": "a2d4f42ee264c312a658bb0999853571a4a4424944b59562533438ace0354f56",
+      "diagram_blocks": 2
+    },
+    {
+      "path": "uml/sequence-error-recovery.md",
+      "sha256": "ac62112969ad9594dd64b83b2942c3b6e0148efc78162489ad539913cef1efd0",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "uml/sequence-summarization-qa.md",
+      "sha256": "01bdf6d836e214605da42c2184fa2bf8f5b24885440868143a7e088bb89384ad",
+      "diagram_blocks": 4
+    },
+    {
+      "path": "uml/sequence-upload-processing.md",
+      "sha256": "13a249c232f1b83e06d9612a821921ef9c9ef9261d387be62a97afa795a80263",
+      "diagram_blocks": 1
+    },
+    {
+      "path": "uml/state-job-lifecycle.md",
+      "sha256": "0662942811a83a361b287b75dcc1f60a2bebf1070ac6624c78726a63052c29d6",
+      "diagram_blocks": 1
+    }
+  ]
+}

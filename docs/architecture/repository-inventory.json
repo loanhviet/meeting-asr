@@ -1,0 +1,2304 @@
+[
+  {
+    "path": ".github/workflows/ci.yml",
+    "lines": 53
+  },
+  {
+    "path": "ACCEPTANCE.md",
+    "lines": 105
+  },
+  {
+    "path": "ARCHITECTURE.md",
+    "lines": 35
+  },
+  {
+    "path": "ASKMEETING.md",
+    "lines": 75
+  },
+  {
+    "path": "CONTEXT.md",
+    "lines": 229
+  },
+  {
+    "path": "DEMO_STATUS.md",
+    "lines": 47
+  },
+  {
+    "path": "DICOW.md",
+    "lines": 80
+  },
+  {
+    "path": "DICOW_COMPARISON.md",
+    "lines": 173
+  },
+  {
+    "path": "FEATURES.md",
+    "lines": 63
+  },
+  {
+    "path": "README.en.md",
+    "lines": 52
+  },
+  {
+    "path": "README.md",
+    "lines": 117
+  },
+  {
+    "path": "RELEASE_STATUS.md",
+    "lines": 66
+  },
+  {
+    "path": "TESTING.md",
+    "lines": 169
+  },
+  {
+    "path": "configs/baseline-phowhisper.yaml",
+    "lines": 72
+  },
+  {
+    "path": "configs/correction-glossary.vi.json",
+    "lines": 9
+  },
+  {
+    "path": "configs/default.yaml",
+    "lines": 61
+  },
+  {
+    "path": "configs/dicow-author.yaml",
+    "lines": 60
+  },
+  {
+    "path": "configs/improved-ecapa.yaml",
+    "lines": 71
+  },
+  {
+    "path": "configs/recommended-dicow-round1.yaml",
+    "lines": 67
+  },
+  {
+    "path": "docs/CONTEXT.md",
+    "lines": 182
+  },
+  {
+    "path": "docs/CSE457_Spec_KyThuat_v2.md",
+    "lines": 1476
+  },
+  {
+    "path": "docs/CSE457_Spec_KyThuat_v2_1.md",
+    "lines": 1164
+  },
+  {
+    "path": "docs/PLAN.md",
+    "lines": 94
+  },
+  {
+    "path": "docs/architecture/ARCHITECTURE_REVIEW_VI.md",
+    "lines": 165
+  },
+  {
+    "path": "docs/architecture/DEFENSE_QA_VI.md",
+    "lines": 272
+  },
+  {
+    "path": "docs/architecture/README.md",
+    "lines": 84
+  },
+  {
+    "path": "docs/architecture/VALIDATION_NOTES.md",
+    "lines": 40
+  },
+  {
+    "path": "docs/architecture/VIETNAMESE_GUIDE.md",
+    "lines": 553
+  },
+  {
+    "path": "docs/architecture/ai-pipeline/audio-inference.md",
+    "lines": 81
+  },
+  {
+    "path": "docs/architecture/ai-pipeline/end-to-end.md",
+    "lines": 82
+  },
+  {
+    "path": "docs/architecture/c4/components-backend.md",
+    "lines": 77
+  },
+  {
+    "path": "docs/architecture/c4/containers.md",
+    "lines": 70
+  },
+  {
+    "path": "docs/architecture/c4/system-context.md",
+    "lines": 43
+  },
+  {
+    "path": "docs/architecture/data-flow/dfd-level-0.md",
+    "lines": 38
+  },
+  {
+    "path": "docs/architecture/data-flow/dfd-level-1.md",
+    "lines": 58
+  },
+  {
+    "path": "docs/architecture/database/erd.md",
+    "lines": 89
+  },
+  {
+    "path": "docs/architecture/database/schema.md",
+    "lines": 130
+  },
+  {
+    "path": "docs/architecture/deployment/deployment-architecture.md",
+    "lines": 94
+  },
+  {
+    "path": "docs/architecture/improvements/architecture-review.md",
+    "lines": 96
+  },
+  {
+    "path": "docs/architecture/requirements/activity-meeting-processing.md",
+    "lines": 53
+  },
+  {
+    "path": "docs/architecture/requirements/use-cases.md",
+    "lines": 76
+  },
+  {
+    "path": "docs/architecture/requirements/user-journey.md",
+    "lines": 53
+  },
+  {
+    "path": "docs/architecture/system-overview.md",
+    "lines": 101
+  },
+  {
+    "path": "docs/architecture/uml/class-diagram.md",
+    "lines": 90
+  },
+  {
+    "path": "docs/architecture/uml/component-modules.md",
+    "lines": 74
+  },
+  {
+    "path": "docs/architecture/uml/sequence-access-model.md",
+    "lines": 52
+  },
+  {
+    "path": "docs/architecture/uml/sequence-asr-diarization.md",
+    "lines": 73
+  },
+  {
+    "path": "docs/architecture/uml/sequence-error-recovery.md",
+    "lines": 67
+  },
+  {
+    "path": "docs/architecture/uml/sequence-summarization-qa.md",
+    "lines": 97
+  },
+  {
+    "path": "docs/architecture/uml/sequence-upload-processing.md",
+    "lines": 55
+  },
+  {
+    "path": "docs/architecture/uml/state-job-lifecycle.md",
+    "lines": 63
+  },
+  {
+    "path": "docs/architecture/views/01-use-case-diagram.md",
+    "lines": 18
+  },
+  {
+    "path": "docs/architecture/views/02-activity-meeting-processing.md",
+    "lines": 17
+  },
+  {
+    "path": "docs/architecture/views/03-system-context-diagram.md",
+    "lines": 18
+  },
+  {
+    "path": "docs/architecture/views/04-container-diagram.md",
+    "lines": 20
+  },
+  {
+    "path": "docs/architecture/views/05-component-backend.md",
+    "lines": 20
+  },
+  {
+    "path": "docs/architecture/views/06-data-flow-diagram.md",
+    "lines": 19
+  },
+  {
+    "path": "docs/architecture/views/07-sequence-meeting-processing.md",
+    "lines": 18
+  },
+  {
+    "path": "docs/architecture/views/08-sequence-ai-summarization.md",
+    "lines": 18
+  },
+  {
+    "path": "docs/architecture/views/09-sequence-meeting-questions.md",
+    "lines": 18
+  },
+  {
+    "path": "docs/architecture/views/10-entity-relationship-diagram.md",
+    "lines": 17
+  },
+  {
+    "path": "docs/architecture/views/11-ai-processing-pipeline.md",
+    "lines": 20
+  },
+  {
+    "path": "docs/architecture/views/12-deployment-diagram.md",
+    "lines": 20
+  },
+  {
+    "path": "docs/architecture/views/13-class-domain-model.md",
+    "lines": 18
+  },
+  {
+    "path": "docs/architecture/views/14-state-job-lifecycle.md",
+    "lines": 17
+  },
+  {
+    "path": "docs/architecture/views/15-sequence-transcript-review.md",
+    "lines": 18
+  },
+  {
+    "path": "docs/architecture/views/16-sequence-dicow-inference.md",
+    "lines": 18
+  },
+  {
+    "path": "docs/architecture/views/17-component-frontend.md",
+    "lines": 21
+  },
+  {
+    "path": "document/ASR_BASELINE_2026-10-22.md",
+    "lines": 50
+  },
+  {
+    "path": "document/ASR_IMPROVEMENT_ROUND1_2026-10-26.json",
+    "lines": 1384
+  },
+  {
+    "path": "document/ASR_IMPROVEMENT_ROUND1_2026-10-26.md",
+    "lines": 179
+  },
+  {
+    "path": "document/ASR_IMPROVEMENT_WORKFLOW.md",
+    "lines": 138
+  },
+  {
+    "path": "document/CONTEXT_2026-10-18.md",
+    "lines": 187
+  },
+  {
+    "path": "document/DEEPSEEK_TRIAL_2026-10-29.md",
+    "lines": 132
+  },
+  {
+    "path": "document/EVALUATION_DATA_2026-10-22.md",
+    "lines": 121
+  },
+  {
+    "path": "document/GENERAL_MEETING_EVALUATION_2026-10-26.md",
+    "lines": 263
+  },
+  {
+    "path": "document/GENERAL_MEETING_PLAN_2026-10-26.md",
+    "lines": 189
+  },
+  {
+    "path": "document/KIMI_ASR_EXPERIMENT_2026-10-22.md",
+    "lines": 80
+  },
+  {
+    "path": "document/LLM_ASR_FEASIBILITY_2026-10-19.md",
+    "lines": 299
+  },
+  {
+    "path": "document/LLM_CORRECTION_2026-10-22.md",
+    "lines": 77
+  },
+  {
+    "path": "document/asr_improvement_sources.lock.json",
+    "lines": 26
+  },
+  {
+    "path": "document/evaluation_data_sources_2026-10-22.lock.json",
+    "lines": 366
+  },
+  {
+    "path": "document/hop_tien_do_du_an_2_phut.md",
+    "lines": 66
+  },
+  {
+    "path": "notebooks/dicow_author_inference.ipynb",
+    "lines": 186
+  },
+  {
+    "path": "notebooks/inference.ipynb",
+    "lines": 12
+  },
+  {
+    "path": "requirements/dicow-build.txt",
+    "lines": 1
+  },
+  {
+    "path": "requirements/dicow-runtime.lock.txt",
+    "lines": 148
+  },
+  {
+    "path": "requirements/dicow-runtime.txt",
+    "lines": 18
+  },
+  {
+    "path": "requirements/paper-evaluation.txt",
+    "lines": 7
+  },
+  {
+    "path": "scripts/askmeeting_demo.py",
+    "lines": 205,
+    "definitions": [
+      "scripted_turns",
+      "FixtureProvider",
+      "load_turns",
+      "demo_app",
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "fastapi.responses",
+      "meeting_asr.api",
+      "meeting_asr.ask",
+      "meeting_asr.data_gen.demo",
+      "meeting_asr.evaluation.ask",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/audit_pilot_speech.py",
+    "lines": 335,
+    "definitions": [
+      "runs",
+      "conservative_ranges",
+      "mask_for",
+      "project_ranges",
+      "write_json",
+      "write_csv",
+      "analyze_clip",
+      "audit",
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "collections",
+      "dataclasses",
+      "datetime",
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.evaluation.metrics",
+      "meeting_asr.evaluation.overlap",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "meeting_asr.runtime",
+      "pathlib",
+      "pyannote.metrics.matcher",
+      "silero_vad"
+    ]
+  },
+  {
+    "path": "scripts/collect_evaluation_data.py",
+    "lines": 99,
+    "definitions": [
+      "checksum",
+      "download",
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "concurrent.futures",
+      "pathlib",
+      "urllib.request"
+    ]
+  },
+  {
+    "path": "scripts/compare_dicow.py",
+    "lines": 58,
+    "definitions": [
+      "describe",
+      "main"
+    ],
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/compare_general_meeting_asr.py",
+    "lines": 228,
+    "definitions": [
+      "prepare",
+      "worker",
+      "score"
+    ],
+    "imports": [
+      "__future__",
+      "collections",
+      "dataclasses",
+      "meeting_asr.asr",
+      "meeting_asr.diarization",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "pathlib",
+      "run_asr_dev_baseline"
+    ]
+  },
+  {
+    "path": "scripts/compare_improvement.py",
+    "lines": 851,
+    "definitions": [
+      "save",
+      "effective_config",
+      "backend_config",
+      "infer",
+      "dev",
+      "validate",
+      "pilot",
+      "context_dev",
+      "context_pilot"
+    ],
+    "imports": [
+      "__future__",
+      "dataclasses",
+      "meeting_asr.asr",
+      "meeting_asr.confidence",
+      "meeting_asr.diarization",
+      "meeting_asr.evaluation.confidence",
+      "meeting_asr.evaluation.experiments",
+      "meeting_asr.evaluation.metrics",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "meeting_asr.postprocess",
+      "meeting_asr.preprocess",
+      "meeting_asr.runtime",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/compare_llm_correction.py",
+    "lines": 269,
+    "definitions": [
+      "reference_unit_changes",
+      "aggregate",
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "collections",
+      "concurrent.futures",
+      "meeting_asr.correction",
+      "meeting_asr.evaluation.metrics",
+      "pathlib",
+      "run_asr_dev_baseline"
+    ]
+  },
+  {
+    "path": "scripts/evaluate_general_meetings.py",
+    "lines": 667,
+    "definitions": [
+      "digest",
+      "write_json",
+      "read_rows",
+      "ordering",
+      "prepare",
+      "_add_legacy_sources",
+      "folder_for",
+      "annotation",
+      "score",
+      "run_pipeline_rows",
+      "prepare_diarization",
+      "diarization_worker",
+      "collect",
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "collections",
+      "datetime",
+      "diarizen.pipelines.inference",
+      "huggingface_hub",
+      "meeting_asr.evaluation.experiments",
+      "meeting_asr.evaluation.paper",
+      "meeting_asr.io",
+      "meeting_asr.preprocess",
+      "meeting_asr.settings",
+      "pathlib",
+      "pyannote.audio.core.task",
+      "pyannote.core",
+      "pyannote.metrics.diarization",
+      "run_asr_dev_baseline",
+      "scipy.io.wavfile"
+    ]
+  },
+  {
+    "path": "scripts/evaluate_qmsum_retrieval.py",
+    "lines": 124,
+    "definitions": [
+      "evaluate"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.ask",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/export_evaluation_audio.py",
+    "lines": 86,
+    "definitions": [
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "collections",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/package_dicow_colab.py",
+    "lines": 48,
+    "definitions": [
+      "main"
+    ],
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/prepare_asr_improvement.py",
+    "lines": 298,
+    "definitions": [
+      "download_sources",
+      "digest",
+      "ordering",
+      "read_rows",
+      "pick_clips",
+      "ami_excerpt",
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "pathlib",
+      "urllib.request"
+    ]
+  },
+  {
+    "path": "scripts/prepare_evaluation_data.py",
+    "lines": 573,
+    "definitions": [
+      "digest",
+      "file_digest",
+      "write_json",
+      "write_jsonl",
+      "wav_info",
+      "pcm_wav",
+      "Collection",
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "collections",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/prepare_general_meeting_sources.py",
+    "lines": 147,
+    "definitions": [
+      "sha256",
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "datetime",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/release_improvement.py",
+    "lines": 206,
+    "definitions": [
+      "read",
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "dataclasses",
+      "meeting_asr.confidence",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "meeting_asr.postprocess",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/report_asr_improvement.py",
+    "lines": 177,
+    "definitions": [
+      "build_evidence",
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "collections",
+      "evaluate_general_meetings",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/report_general_meeting_evaluation.py",
+    "lines": 424,
+    "definitions": [
+      "percentage",
+      "bootstrap_der",
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "collections",
+      "meeting_asr.evaluation.overlap",
+      "meeting_asr.io",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/report_improvement.py",
+    "lines": 318,
+    "definitions": [
+      "read",
+      "mean",
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.runtime",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/report_llm_correction.py",
+    "lines": 286,
+    "definitions": [
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "compare_llm_correction",
+      "meeting_asr.correction",
+      "pathlib",
+      "run_asr_dev_baseline"
+    ]
+  },
+  {
+    "path": "scripts/run_asr_dev_baseline.py",
+    "lines": 309,
+    "definitions": [
+      "write_json",
+      "read_rows",
+      "select_dev",
+      "error_counts",
+      "aggregate",
+      "summarize",
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "collections",
+      "datetime",
+      "meeting_asr.evaluation.metrics",
+      "meeting_asr.pipeline",
+      "meeting_asr.runtime",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/score_dicow_quality.py",
+    "lines": 202,
+    "definitions": [
+      "texts",
+      "errors",
+      "permuted_score",
+      "main"
+    ],
+    "imports": [
+      "collections",
+      "meeting_asr.evaluation.metrics",
+      "meeting_asr.io",
+      "pathlib",
+      "scipy.optimize"
+    ]
+  },
+  {
+    "path": "scripts/score_paper_metrics.py",
+    "lines": 33,
+    "definitions": [
+      "main"
+    ],
+    "imports": [
+      "meeting_asr.evaluation.paper",
+      "meeting_asr.io",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/setup_dicow.py",
+    "lines": 77,
+    "definitions": [
+      "call",
+      "main"
+    ],
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/smoke_demo.py",
+    "lines": 105,
+    "definitions": [
+      "checked",
+      "smoke"
+    ],
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "scripts/tune_diarization.py",
+    "lines": 248,
+    "definitions": [
+      "save",
+      "continuous_result",
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.checkpoints",
+      "meeting_asr.diarization",
+      "meeting_asr.ecapa",
+      "meeting_asr.evaluation.experiments",
+      "meeting_asr.evaluation.metrics",
+      "meeting_asr.evaluation.overlap",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "meeting_asr.preprocess",
+      "meeting_asr.runtime",
+      "meeting_asr.settings",
+      "pathlib",
+      "pyannote.audio",
+      "silero_vad",
+      "speechbrain.inference.classifiers"
+    ]
+  },
+  {
+    "path": "scripts/tune_dicow_decoding.py",
+    "lines": 211,
+    "definitions": [
+      "validate_dev_rows",
+      "choose_candidate",
+      "freeze",
+      "run",
+      "report"
+    ],
+    "imports": [
+      "__future__",
+      "evaluate_general_meetings",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/__init__.py",
+    "lines": 3,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "src/meeting_asr/api.py",
+    "lines": 278,
+    "definitions": [
+      "TurnEdit",
+      "SpeakerMerge",
+      "SummaryRequest",
+      "AskRequest",
+      "public_job",
+      "create_app"
+    ],
+    "imports": [
+      "__future__",
+      "contextlib",
+      "fastapi",
+      "fastapi.middleware.cors",
+      "fastapi.responses",
+      "meeting_asr.ask",
+      "meeting_asr.export",
+      "meeting_asr.jobs",
+      "meeting_asr.pipeline",
+      "meeting_asr.settings",
+      "pathlib",
+      "pydantic",
+      "typing"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/ask.py",
+    "lines": 212,
+    "definitions": [
+      "tokens",
+      "retrieve",
+      "validate_answer",
+      "AskMeeting",
+      "transcript_hash"
+    ],
+    "imports": [
+      "__future__",
+      "collections",
+      "meeting_asr.settings",
+      "meeting_asr.summarize",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/asr.py",
+    "lines": 374,
+    "definitions": [
+      "Decoded",
+      "Decoder",
+      "no_speech_probability",
+      "join_overlap",
+      "chunk_ranges",
+      "merge_asr_context",
+      "WhisperDecoder",
+      "transcribe"
+    ],
+    "imports": [
+      "__future__",
+      "dataclasses",
+      "meeting_asr.diarization",
+      "meeting_asr.models",
+      "transformers",
+      "typing"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/benchmark.py",
+    "lines": 148,
+    "definitions": [
+      "benchmark",
+      "benchmark_suite"
+    ],
+    "imports": [
+      "__future__",
+      "datetime",
+      "meeting_asr.diarization",
+      "meeting_asr.evaluation.log",
+      "meeting_asr.io",
+      "meeting_asr.pipeline",
+      "meeting_asr.runtime",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/cache.py",
+    "lines": 83,
+    "definitions": [
+      "stage_key",
+      "save_audio_bundle",
+      "load_audio_bundle"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.models",
+      "meeting_asr.runtime",
+      "meeting_asr.settings",
+      "pathlib",
+      "typing"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/checkpoints.py",
+    "lines": 28,
+    "definitions": [
+      "pyannote_checkpoint_context"
+    ],
+    "imports": [
+      "contextlib",
+      "pyannote.audio.core.task",
+      "threading"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/cli.py",
+    "lines": 602,
+    "definitions": [
+      "_project_path",
+      "_run_preprocess",
+      "_run_simulate",
+      "_run_rttm_validate",
+      "_run_prepare",
+      "_run_pipeline",
+      "_run_dataset",
+      "_run_experiments",
+      "_run_rq3",
+      "_run_calibrate",
+      "_run_doctor",
+      "_run_serve",
+      "_run_benchmark",
+      "main"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.api",
+      "meeting_asr.benchmark",
+      "meeting_asr.cache",
+      "meeting_asr.correction",
+      "meeting_asr.data_gen.annotations",
+      "meeting_asr.data_gen.dataset",
+      "meeting_asr.data_gen.demo",
+      "meeting_asr.data_gen.prepare",
+      "meeting_asr.data_gen.propose",
+      "meeting_asr.data_gen.review",
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.dicow",
+      "meeting_asr.doctor",
+      "meeting_asr.evaluation.acceptance",
+      "meeting_asr.evaluation.confidence",
+      "meeting_asr.evaluation.experiments",
+      "meeting_asr.evaluation.readiness",
+      "meeting_asr.io",
+      "meeting_asr.pipeline",
+      "meeting_asr.preprocess",
+      "meeting_asr.runtime",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/confidence.py",
+    "lines": 128,
+    "definitions": [
+      "clip",
+      "normalized_signals",
+      "select_review",
+      "score_confidence",
+      "review_coverage"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.models"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/correction.py",
+    "lines": 304,
+    "definitions": [
+      "source_hash",
+      "CorrectionError",
+      "KimiProvider",
+      "_protected",
+      "validate_proposal",
+      "propose_correction",
+      "correct_document"
+    ],
+    "imports": [
+      "__future__",
+      "dataclasses",
+      "difflib",
+      "meeting_asr.io",
+      "pathlib",
+      "urllib.error",
+      "urllib.parse",
+      "urllib.request"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/data_gen/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "src/meeting_asr/data_gen/annotations.py",
+    "lines": 95,
+    "definitions": [
+      "validate_speech_labels",
+      "import_speech_labels"
+    ],
+    "imports": [
+      "__future__",
+      "collections",
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.io",
+      "meeting_asr.runtime",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/data_gen/dataset.py",
+    "lines": 109,
+    "definitions": [
+      "build_dataset"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.io",
+      "meeting_asr.runtime",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/data_gen/demo.py",
+    "lines": 218,
+    "definitions": [
+      "compose_demo",
+      "generate_demo"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.evaluation.overlap",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/data_gen/prepare.py",
+    "lines": 95,
+    "definitions": [
+      "prepare_dataset"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.data_gen.annotations",
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.io",
+      "meeting_asr.runtime",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/data_gen/propose.py",
+    "lines": 95,
+    "definitions": [
+      "conservative_intervals",
+      "propose_speech"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.io",
+      "meeting_asr.runtime",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/data_gen/review.py",
+    "lines": 85,
+    "definitions": [
+      "build_speech_review"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.data_gen.annotations",
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.io",
+      "meeting_asr.runtime",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/data_gen/simulate.py",
+    "lines": 679,
+    "definitions": [
+      "Condition",
+      "Clip",
+      "SimulatedSession",
+      "order_turns",
+      "mix_at_snr",
+      "peak_normalize",
+      "simulate_matrix",
+      "render_condition",
+      "load_clips",
+      "write_session",
+      "read_mono_wav",
+      "write_mono_wav",
+      "_seed",
+      "_reject_consecutive",
+      "_place",
+      "_project_speech",
+      "_speech_intersection",
+      "_place_speech",
+      "_allocate_overlaps",
+      "_select_boundaries",
+      "_boundary_cap",
+      "_snap",
+      "_render_speech",
+      "_active_mask",
+      "_noise_for_length",
+      "_snr_db",
+      "_validate_timeline",
+      "_atomic_json"
+    ],
+    "imports": [
+      "__future__",
+      "collections.abc",
+      "dataclasses",
+      "itertools",
+      "meeting_asr.data_gen.annotations",
+      "meeting_asr.evaluation.overlap",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "meeting_asr.runtime",
+      "meeting_asr.settings",
+      "pathlib",
+      "typing"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/diarization.py",
+    "lines": 137,
+    "definitions": [
+      "DiarizationResult",
+      "DiarizationBackend",
+      "resolve_device",
+      "release_gpu",
+      "PyannoteBackend",
+      "make_backend"
+    ],
+    "imports": [
+      "__future__",
+      "dataclasses",
+      "meeting_asr.checkpoints",
+      "meeting_asr.ecapa",
+      "meeting_asr.evaluation.overlap",
+      "meeting_asr.models",
+      "pyannote.audio",
+      "typing"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/dicow.py",
+    "lines": 176,
+    "definitions": [
+      "timestamped_utterances",
+      "author_runtime",
+      "recognize_author"
+    ],
+    "imports": [
+      "__future__",
+      "itertools",
+      "meeting_asr.diarization",
+      "meeting_asr.evaluation.overlap",
+      "meeting_asr.models",
+      "meeting_asr.settings",
+      "pathlib",
+      "scipy.io.wavfile"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/dicow_runner.py",
+    "lines": 231,
+    "definitions": [
+      "runtime_information",
+      "event",
+      "run"
+    ],
+    "imports": [
+      "diarizen.pipelines.inference",
+      "huggingface_hub",
+      "inference",
+      "pathlib",
+      "pipeline",
+      "pyannote.audio.core.task",
+      "pyannote.core",
+      "transformers"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/doctor.py",
+    "lines": 129,
+    "definitions": [
+      "probe_llm",
+      "environment_report"
+    ],
+    "imports": [
+      "__future__",
+      "huggingface_hub",
+      "meeting_asr.dicow",
+      "meeting_asr.evaluation.acceptance",
+      "meeting_asr.settings",
+      "meeting_asr.summarize",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/ecapa.py",
+    "lines": 301,
+    "definitions": [
+      "Window",
+      "cluster_embeddings",
+      "cluster_clean_embeddings",
+      "diarization_from_features",
+      "assign_overlaps",
+      "EcapaBackend"
+    ],
+    "imports": [
+      "__future__",
+      "dataclasses",
+      "itertools",
+      "meeting_asr.checkpoints",
+      "meeting_asr.diarization",
+      "meeting_asr.evaluation.overlap",
+      "meeting_asr.models",
+      "meeting_asr.settings",
+      "pyannote.audio",
+      "pyannote.audio.pipelines",
+      "scipy.cluster.hierarchy",
+      "silero_vad",
+      "speechbrain.inference.classifiers"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/evaluation/__init__.py",
+    "lines": 1,
+    "definitions": [],
+    "imports": []
+  },
+  {
+    "path": "src/meeting_asr/evaluation/acceptance.py",
+    "lines": 302,
+    "definitions": [
+      "llm_readiness",
+      "meeting_manifest",
+      "evaluate_meetings",
+      "review_case",
+      "response_hash",
+      "score_semantic_reviews"
+    ],
+    "imports": [
+      "__future__",
+      "dataclasses",
+      "meeting_asr.ask",
+      "meeting_asr.evaluation.ask",
+      "meeting_asr.evaluation.experiments",
+      "meeting_asr.evaluation.metrics",
+      "meeting_asr.io",
+      "meeting_asr.pipeline",
+      "meeting_asr.runtime",
+      "meeting_asr.settings",
+      "meeting_asr.summarize",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/evaluation/ask.py",
+    "lines": 85,
+    "definitions": [
+      "provider_provenance",
+      "evaluate_questions"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.ask"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/evaluation/confidence.py",
+    "lines": 354,
+    "definitions": [
+      "TurnError",
+      "_words",
+      "_overlap",
+      "_exclusive_counts",
+      "speaker_mapping",
+      "meeting_word_sequences",
+      "_hypothesis_words",
+      "_slice_errors",
+      "_remaining_rate",
+      "remaining_meeting_wer",
+      "label_turns",
+      "variant_metrics",
+      "evaluate_confidence",
+      "calibrate_margin",
+      "run_confidence_evaluation"
+    ],
+    "imports": [
+      "__future__",
+      "dataclasses",
+      "matplotlib",
+      "meeting_asr.confidence",
+      "meeting_asr.evaluation.metrics",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "pathlib",
+      "pyannote.metrics.matcher",
+      "scipy.integrate"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/evaluation/detection.py",
+    "lines": 36,
+    "definitions": [
+      "overlap_regions",
+      "overlap_detection_score"
+    ],
+    "imports": [
+      "__future__",
+      "itertools"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/evaluation/experiments.py",
+    "lines": 223,
+    "definitions": [
+      "speaker_text",
+      "transcript_scores",
+      "paired_bootstrap",
+      "experiment_manifest",
+      "_prediction_rtf",
+      "experiment_log_rows",
+      "run_experiments"
+    ],
+    "imports": [
+      "__future__",
+      "collections",
+      "dataclasses",
+      "datetime",
+      "meeting_asr.evaluation.detection",
+      "meeting_asr.evaluation.log",
+      "meeting_asr.evaluation.metrics",
+      "meeting_asr.io",
+      "meeting_asr.pipeline",
+      "meeting_asr.runtime",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/evaluation/log.py",
+    "lines": 55,
+    "definitions": [
+      "experiment_log_path",
+      "append_experiment_rows"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/evaluation/metrics.py",
+    "lines": 152,
+    "definitions": [
+      "normalize_for_wer",
+      "word_error_rate",
+      "cp_word_error_rate",
+      "DerScore",
+      "score_diarization",
+      "diarization_error_rate",
+      "_annotation",
+      "_word_errors"
+    ],
+    "imports": [
+      "__future__",
+      "collections.abc",
+      "dataclasses",
+      "itertools",
+      "meeting_asr.evaluation.overlap",
+      "meeting_asr.models",
+      "pyannote.core",
+      "pyannote.metrics.diarization"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/evaluation/overlap.py",
+    "lines": 80,
+    "definitions": [
+      "measure_overlap_ratio",
+      "utterance_overlap_fractions",
+      "_overlap_times",
+      "_covered_duration"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.models"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/evaluation/paper.py",
+    "lines": 117,
+    "definitions": [
+      "transcript_segments",
+      "validate_segments",
+      "score_segments",
+      "score_transcripts"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.evaluation.metrics",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/evaluation/paper_runner.py",
+    "lines": 70,
+    "definitions": [
+      "run"
+    ],
+    "imports": [
+      "__future__",
+      "dataclasses",
+      "decimal",
+      "meeteval.wer.wer.cp",
+      "meeteval.wer.wer.time_constrained",
+      "meeteval.wer.wer.time_constrained_orc",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/evaluation/readiness.py",
+    "lines": 187,
+    "definitions": [
+      "write_report",
+      "plan_data",
+      "audit_experiments"
+    ],
+    "imports": [
+      "__future__",
+      "collections",
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.evaluation.experiments",
+      "meeting_asr.evaluation.overlap",
+      "meeting_asr.io",
+      "meeting_asr.runtime",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/export.py",
+    "lines": 133,
+    "definitions": [
+      "timestamp",
+      "evidence_text",
+      "export_markdown",
+      "export_srt",
+      "export_pdf",
+      "export_result"
+    ],
+    "imports": [
+      "__future__",
+      "pathlib",
+      "reportlab.lib.styles",
+      "reportlab.pdfbase",
+      "reportlab.pdfbase.ttfonts",
+      "reportlab.platypus"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/io.py",
+    "lines": 119,
+    "definitions": [
+      "_atomic_text",
+      "write_rttm",
+      "read_rttm",
+      "write_transcript_json",
+      "read_transcript_json",
+      "minutes_from_dict",
+      "write_minutes_json"
+    ],
+    "imports": [
+      "__future__",
+      "dataclasses",
+      "meeting_asr.models",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/jobs.py",
+    "lines": 480,
+    "definitions": [
+      "RevisionConflict",
+      "JobStore",
+      "JobWorker",
+      "new_job_id"
+    ],
+    "imports": [
+      "__future__",
+      "contextlib",
+      "filelock",
+      "meeting_asr.io",
+      "meeting_asr.pipeline",
+      "meeting_asr.summarize",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/models.py",
+    "lines": 132,
+    "definitions": [
+      "AudioBundle",
+      "Segment",
+      "DiarSignals",
+      "ASRSignals",
+      "Utterance",
+      "TranscriptDocument",
+      "Turn",
+      "MeetingMinutes"
+    ],
+    "imports": [
+      "__future__",
+      "dataclasses",
+      "math",
+      "typing"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/pipeline.py",
+    "lines": 302,
+    "definitions": [
+      "project_path",
+      "dependency_versions",
+      "run_pipeline",
+      "_recognize_cascaded",
+      "_recognize_dicow"
+    ],
+    "imports": [
+      "__future__",
+      "collections.abc",
+      "meeting_asr.asr",
+      "meeting_asr.cache",
+      "meeting_asr.confidence",
+      "meeting_asr.diarization",
+      "meeting_asr.dicow",
+      "meeting_asr.evaluation.overlap",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "meeting_asr.postprocess",
+      "meeting_asr.preprocess",
+      "meeting_asr.runtime",
+      "meeting_asr.settings",
+      "meeting_asr.summarize",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/postprocess.py",
+    "lines": 65,
+    "definitions": [
+      "spoken_number",
+      "normalize_dates",
+      "postprocess"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.models"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/preprocess.py",
+    "lines": 157,
+    "definitions": [
+      "_probe_audio",
+      "_decode",
+      "_normalize",
+      "preprocess"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.models",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/runtime.py",
+    "lines": 67,
+    "definitions": [
+      "set_seed",
+      "file_sha256",
+      "git_commit",
+      "write_run_manifest"
+    ],
+    "imports": [
+      "__future__",
+      "datetime",
+      "meeting_asr.settings",
+      "pathlib",
+      "typing"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/settings.py",
+    "lines": 72,
+    "definitions": [
+      "load_config",
+      "load_environment",
+      "config_hash"
+    ],
+    "imports": [
+      "__future__",
+      "dotenv",
+      "pathlib",
+      "typing"
+    ]
+  },
+  {
+    "path": "src/meeting_asr/summarize.py",
+    "lines": 362,
+    "definitions": [
+      "validate_summary",
+      "resolve_evidence",
+      "LLMRequestError",
+      "_provider_error_code",
+      "HTTPProvider",
+      "Summarizer"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.io",
+      "meeting_asr.settings",
+      "pathlib",
+      "urllib.error",
+      "urllib.request"
+    ]
+  },
+  {
+    "path": "tests/fixtures/askmeeting.json",
+    "lines": 35
+  },
+  {
+    "path": "tests/fixtures/askmeeting_holdout.json",
+    "lines": 21
+  },
+  {
+    "path": "tests/test_acceptance.py",
+    "lines": 203,
+    "definitions": [
+      "fixture_manifest",
+      "Answerer",
+      "Summary",
+      "test_acceptance_defaults_to_retrieval_and_retains_provenance",
+      "test_acceptance_uses_edited_snapshot_and_review_state",
+      "test_semantic_scores_require_explicit_reviews_and_matching_responses",
+      "test_acceptance_rejects_wrong_gold_ids_and_duplicate_meetings",
+      "test_unanswerable_questions_allow_missing_gold_answer",
+      "test_llm_check_does_not_expose_secrets_or_send_requests"
+    ],
+    "imports": [
+      "meeting_asr.evaluation.acceptance",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "meeting_asr.settings"
+    ]
+  },
+  {
+    "path": "tests/test_api.py",
+    "lines": 105,
+    "definitions": [
+      "test_upload_result_edit_conflict_and_retry",
+      "test_oversized_upload_does_not_leave_partial_audio",
+      "test_speaker_review_api_and_template_validation"
+    ],
+    "imports": [
+      "fastapi.testclient",
+      "meeting_asr.api",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "meeting_asr.settings"
+    ]
+  },
+  {
+    "path": "tests/test_ask.py",
+    "lines": 219,
+    "definitions": [
+      "point",
+      "Provider",
+      "make_app",
+      "test_reject_ungrounded_answers",
+      "test_retrieval_diacritics_aliases_neighbors_long_turn_and_prompt_budget",
+      "test_api_answers_review_sources_history_persistence_cache_and_edit",
+      "test_api_missing_answers_and_invalid_retry",
+      "test_concurrent_edit_discards_answer_and_does_not_store_wrong_revision",
+      "test_provider_failure_is_sanitized_and_disabled_service_remains_readable",
+      "test_invalid_provider_response_twice_is_not_saved",
+      "test_result_revision_and_edits_share_one_database_snapshot",
+      "test_repeated_question_reuses_provider_and_moves_to_recent_history"
+    ],
+    "imports": [
+      "fastapi.testclient",
+      "meeting_asr.api",
+      "meeting_asr.ask",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "tests/test_ask_evaluation.py",
+    "lines": 28,
+    "definitions": [
+      "test_synthetic_suite_retrieves_gold_and_does_not_claim_semantic_accuracy",
+      "test_independent_conversation_retrieves_owner_correction_and_open_status"
+    ],
+    "imports": [
+      "meeting_asr.evaluation.ask",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "tests/test_asr.py",
+    "lines": 106,
+    "definitions": [
+      "test_chunking_and_reassembly_keep_signals_and_raw_text",
+      "test_oom_retries_smaller_batch",
+      "test_silence_boundary_does_not_delete_legitimate_repeated_words",
+      "test_no_speech_probability_and_rejected_masking",
+      "test_asr_recovers_short_fragments_without_changing_diarization",
+      "test_asr_merge_does_not_join_across_an_active_other_speaker"
+    ],
+    "imports": [
+      "meeting_asr.asr",
+      "meeting_asr.diarization",
+      "meeting_asr.models"
+    ]
+  },
+  {
+    "path": "tests/test_asr_improvement.py",
+    "lines": 92,
+    "definitions": [
+      "load_script",
+      "test_tuning_rejects_non_dev_or_non_pipeline_inputs",
+      "test_source_verification_rejects_changed_cached_audio",
+      "test_source_download_budget_is_checked_before_network",
+      "test_candidate_selection_keeps_each_domain_and_temporal_quality_gate"
+    ],
+    "imports": [
+      "pathlib"
+    ]
+  },
+  {
+    "path": "tests/test_benchmark.py",
+    "lines": 104,
+    "definitions": [
+      "test_cpu_benchmark_does_not_report_vram_from_an_idle_gpu",
+      "test_provenance_works_without_git_in_runtime_images",
+      "test_dicow_benchmark_uses_child_gpu_and_does_not_reuse_cached_peaks"
+    ],
+    "imports": [
+      "meeting_asr.benchmark",
+      "meeting_asr.runtime",
+      "meeting_asr.settings",
+      "types"
+    ]
+  },
+  {
+    "path": "tests/test_cache.py",
+    "lines": 52,
+    "definitions": [
+      "test_cache_roundtrip_and_content_invalidation",
+      "test_preprocess_cache_ignores_later_stage_weights",
+      "test_broken_cache_metadata_is_a_miss"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.cache",
+      "meeting_asr.models",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "tests/test_checkpoints.py",
+    "lines": 51,
+    "definitions": [
+      "UntrustedMetadata",
+      "test_pyannote_metadata_loads_without_disabling_weights_only",
+      "test_untrusted_metadata_still_rejected_and_allowlist_restored",
+      "test_context_preserves_existing_allowlist_and_nested_scopes"
+    ],
+    "imports": [
+      "meeting_asr.checkpoints",
+      "pyannote.audio.core.task"
+    ]
+  },
+  {
+    "path": "tests/test_cli.py",
+    "lines": 66,
+    "definitions": [
+      "test_experiment_count_gate_stops_inference_without_requiring_manual_labels",
+      "test_cli_reuses_cache_and_writes_run_manifest"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.cli",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "tests/test_confidence.py",
+    "lines": 66,
+    "definitions": [
+      "turn",
+      "test_missing_signals_renormalize_and_monotonicity",
+      "test_budget_skips_long_turns_and_breaks_ties_by_id",
+      "test_each_weak_signal_has_its_vietnamese_reason",
+      "test_blacklist_keeps_text_and_random_is_reproducible"
+    ],
+    "imports": [
+      "meeting_asr.confidence",
+      "meeting_asr.models"
+    ]
+  },
+  {
+    "path": "tests/test_confidence_evaluation.py",
+    "lines": 142,
+    "definitions": [
+      "test_turn_labels_include_all_matching_reference_and_report_unreviewable_speech",
+      "_turn",
+      "test_split_reference_is_counted_once_and_missed_words_remain",
+      "test_reviewing_a_turn_cannot_increase_remaining_error",
+      "test_calibration_rejects_test_data",
+      "test_dev_calibration_fits_and_loads_frozen_weights"
+    ],
+    "imports": [
+      "meeting_asr.evaluation.confidence",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "meeting_asr.settings"
+    ]
+  },
+  {
+    "path": "tests/test_correction.py",
+    "lines": 171,
+    "definitions": [
+      "proposal",
+      "test_exact_unicode_patch_offsets_and_immutable_source",
+      "test_unsafe_or_ambiguous_patch_is_kept_for_review",
+      "test_overlaps_rejected_and_wrong_id_or_metadata_cannot_be_accepted",
+      "test_cache_keeps_sources_separate_and_never_sends_reference",
+      "test_csv_provider_errors_do_not_expose_key_or_private_response",
+      "test_cli_writes_suggestions_preserving_audio_and_speaker_metadata",
+      "test_partial_provider_response_is_not_a_usable_suggestion"
+    ],
+    "imports": [
+      "meeting_asr.cli",
+      "meeting_asr.correction",
+      "urllib.error"
+    ]
+  },
+  {
+    "path": "tests/test_dataset.py",
+    "lines": 52,
+    "definitions": [
+      "test_dataset_uses_distinct_clips_and_supports_partial_dev_matrix",
+      "test_overlap_detector_scores_time_and_dates_keep_unknown_months"
+    ],
+    "imports": [
+      "meeting_asr.data_gen.dataset",
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.evaluation.detection",
+      "meeting_asr.models",
+      "meeting_asr.postprocess",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "tests/test_default_engine.py",
+    "lines": 83,
+    "definitions": [
+      "test_default_upload_uses_dicow_and_preserves_pipeline_artifacts",
+      "test_runtime_paths_override_dicow_without_changing_baseline",
+      "test_cli_rejects_baseline_backend_with_default_dicow"
+    ],
+    "imports": [
+      "fastapi.testclient",
+      "meeting_asr.api",
+      "meeting_asr.cli",
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.diarization",
+      "meeting_asr.models",
+      "meeting_asr.settings"
+    ]
+  },
+  {
+    "path": "tests/test_demo.py",
+    "lines": 34,
+    "definitions": [
+      "test_demo_conditions_preserve_turn_text_and_speakers"
+    ],
+    "imports": [
+      "meeting_asr.data_gen.demo",
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.io"
+    ]
+  },
+  {
+    "path": "tests/test_diarization.py",
+    "lines": 16,
+    "definitions": [
+      "test_diarization_signal_roundtrip_preserves_identical_boundaries"
+    ],
+    "imports": [
+      "meeting_asr.diarization",
+      "meeting_asr.models"
+    ]
+  },
+  {
+    "path": "tests/test_dicow.py",
+    "lines": 83,
+    "definitions": [
+      "test_generated_target_timestamps_keep_overlap_and_missing_confidence",
+      "test_untimed_text_is_not_assigned_an_invented_span",
+      "test_generated_timestamps_reject_outside_audio_and_allow_rounding",
+      "test_joint_cache_preserves_raw_diarization_and_invalidates_model_revision"
+    ],
+    "imports": [
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.diarization",
+      "meeting_asr.dicow",
+      "meeting_asr.models",
+      "meeting_asr.pipeline",
+      "meeting_asr.settings"
+    ]
+  },
+  {
+    "path": "tests/test_ecapa.py",
+    "lines": 45,
+    "definitions": [
+      "test_cluster_and_margin_with_speaker_bounds",
+      "test_overlap_assignment_uses_only_nearby_predicted_anchors",
+      "test_short_and_overlap_windows_do_not_create_extra_clean_clusters",
+      "test_clean_clustering_falls_back_without_enough_clean_evidence"
+    ],
+    "imports": [
+      "meeting_asr.ecapa",
+      "meeting_asr.models"
+    ]
+  },
+  {
+    "path": "tests/test_experiments.py",
+    "lines": 121,
+    "definitions": [
+      "test_transcript_comparison_and_paired_bootstrap_keep_negative_gaps",
+      "test_experiment_log_appends_without_replacing_earlier_rows",
+      "test_oracle_asr_context_is_separate_from_speech_reference"
+    ],
+    "imports": [
+      "meeting_asr.evaluation.experiments",
+      "meeting_asr.evaluation.log",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "tests/test_export.py",
+    "lines": 68,
+    "definitions": [
+      "view",
+      "test_exports_use_reviewed_text_and_disclose_stale_summary",
+      "test_pdf_embeds_unicode_font_and_escapes_markup",
+      "test_grounded_export_resolves_audio_times_and_includes_decisions"
+    ],
+    "imports": [
+      "meeting_asr.export",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "tests/test_general_meeting_evaluation.py",
+    "lines": 185,
+    "definitions": [
+      "test_failed_inference_counts_as_deletions",
+      "test_diarization_uses_uem_and_keeps_raw_padding",
+      "test_reference_timeline_outside_audio_is_rejected",
+      "test_full_text_uses_source_hash_and_decoded_duration",
+      "test_explicit_dev_manifest_freezes_inputs_and_beam_config",
+      "test_completed_inference_is_rescored_without_another_gpu_run"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "meeting_asr.settings",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "tests/test_io.py",
+    "lines": 57,
+    "definitions": [
+      "test_rttm_roundtrip_uses_duration_and_keeps_overlap",
+      "test_transcript_json_preserves_signals_and_unicode",
+      "test_rttm_reader_interprets_field_as_duration"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "tests/test_jobs.py",
+    "lines": 171,
+    "definitions": [
+      "test_edits_persist_without_overwriting_original_and_mark_summary_stale",
+      "test_worker_records_failure_and_retries_from_same_source",
+      "test_worker_recovers_interrupted_job_on_restart",
+      "review_fixture",
+      "test_reassign_merge_history_and_revision_conflicts_persist",
+      "test_review_only_edit_updates_evidence_without_invalidating_summary",
+      "test_legacy_database_migration_preserves_jobs",
+      "test_summary_worker_uses_corrected_turns_and_keeps_concurrent_edit_stale"
+    ],
+    "imports": [
+      "meeting_asr.io",
+      "meeting_asr.jobs",
+      "meeting_asr.models",
+      "meeting_asr.settings"
+    ]
+  },
+  {
+    "path": "tests/test_llm_probe.py",
+    "lines": 110,
+    "definitions": [
+      "options",
+      "test_probe_is_one_bounded_request_without_transcript",
+      "test_permission_failure_exposes_only_status_and_code",
+      "test_missing_configuration_never_sends_request",
+      "test_invalid_json_is_not_ready_even_when_api_responds",
+      "test_cli_default_is_configuration_only_and_probe_writes_failure"
+    ],
+    "imports": [
+      "meeting_asr.cli",
+      "meeting_asr.doctor",
+      "meeting_asr.summarize",
+      "urllib.error"
+    ]
+  },
+  {
+    "path": "tests/test_metrics.py",
+    "lines": 89,
+    "definitions": [
+      "test_overlap_ratio_calc",
+      "test_wer_nfc_normalization",
+      "test_cpwer_permutation",
+      "test_der_reports_both_modes",
+      "test_der_keeps_speakers_with_identical_boundaries"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.evaluation.metrics",
+      "meeting_asr.evaluation.overlap",
+      "meeting_asr.models"
+    ]
+  },
+  {
+    "path": "tests/test_paper_metrics.py",
+    "lines": 58,
+    "definitions": [
+      "scorer",
+      "segment",
+      "test_temporal_errors_are_not_reported_as_plain_cpwer",
+      "test_global_speaker_permutation_and_empty_predictions",
+      "test_orc_does_not_penalize_merging_speaker_streams",
+      "test_invalid_scoring_timestamps_are_rejected"
+    ],
+    "imports": [
+      "meeting_asr.evaluation.paper",
+      "meeting_asr.settings"
+    ]
+  },
+  {
+    "path": "tests/test_pipeline.py",
+    "lines": 61,
+    "definitions": [
+      "test_turn_merge_keeps_raw_utterances",
+      "test_pipeline_resumes_after_asr_failure_and_invalidates_upstream"
+    ],
+    "imports": [
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.diarization",
+      "meeting_asr.io",
+      "meeting_asr.models",
+      "meeting_asr.pipeline",
+      "meeting_asr.postprocess",
+      "meeting_asr.settings"
+    ]
+  },
+  {
+    "path": "tests/test_prepare.py",
+    "lines": 37,
+    "definitions": [
+      "test_audit_splits_original_speakers_and_rejects_duplicates"
+    ],
+    "imports": [
+      "meeting_asr.data_gen.prepare",
+      "meeting_asr.data_gen.simulate"
+    ]
+  },
+  {
+    "path": "tests/test_preprocess.py",
+    "lines": 98,
+    "definitions": [
+      "write_wav",
+      "test_stereo_is_averaged_and_resampled",
+      "test_normalization_keeps_audio_within_range",
+      "test_compressed_inputs_are_decoded",
+      "test_rejects_short_or_silent_audio"
+    ],
+    "imports": [
+      "__future__",
+      "meeting_asr.preprocess",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "tests/test_readiness.py",
+    "lines": 97,
+    "definitions": [
+      "dataset",
+      "test_capacity_reports_missing_labels_and_duration_before_inference",
+      "test_matrix_audit_checks_verification_leakage_and_missing_conditions",
+      "test_verified_dataset_gate_rejects_automatic_labels",
+      "test_verified_build_selects_reviewed_clips_and_excludes_pending_pool"
+    ],
+    "imports": [
+      "meeting_asr.data_gen.dataset",
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.evaluation.readiness",
+      "test_speech_labels"
+    ]
+  },
+  {
+    "path": "tests/test_simulate.py",
+    "lines": 192,
+    "definitions": [
+      "_tone",
+      "_clips",
+      "_boundary_gap",
+      "test_simulate_overlap_ratio",
+      "test_simulate_no_clipping",
+      "test_no_consecutive_same_speaker",
+      "test_clean_gaps_stay_silent_and_noise_does_not",
+      "test_simulate_snr_matches_the_requested_level",
+      "test_simulate_is_reproducible",
+      "test_cli_simulate_writes_reference_files",
+      "_write_pcm"
+    ],
+    "imports": [
+      "__future__",
+      "itertools",
+      "meeting_asr.cli",
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.evaluation.overlap",
+      "meeting_asr.io",
+      "pathlib"
+    ]
+  },
+  {
+    "path": "tests/test_speech_labels.py",
+    "lines": 128,
+    "definitions": [
+      "test_conservative_proposals_keep_padding_and_short_internal_pauses",
+      "test_invalid_speech_intervals_are_rejected",
+      "test_human_verification_requires_reviewer_provenance",
+      "labelled_clips",
+      "test_real_speech_overlap_snr_and_oracle_context_are_separate",
+      "test_infeasible_speech_target_and_mixed_label_modes_fail",
+      "test_import_preserves_text_and_checks_audio_identity"
+    ],
+    "imports": [
+      "dataclasses",
+      "meeting_asr.data_gen.annotations",
+      "meeting_asr.data_gen.propose",
+      "meeting_asr.data_gen.review",
+      "meeting_asr.data_gen.simulate",
+      "meeting_asr.evaluation.overlap",
+      "meeting_asr.io",
+      "meeting_asr.runtime"
+    ]
+  },
+  {
+    "path": "tests/test_summarize.py",
+    "lines": 213,
+    "definitions": [
+      "test_json_retry_and_cache_preserve_uncertain_action_items",
+      "test_provider_request_and_response_protocol",
+      "test_provider_timeout_is_sanitized_and_output_limit_is_configurable",
+      "test_http_thinking_option_is_sent_explicitly",
+      "test_thinking_environment_overrides_config_and_changes_cache_identity",
+      "test_thinking_requires_boolean",
+      "test_thinking_option_does_not_apply_to_anthropic_protocol",
+      "grounded",
+      "test_unknown_or_empty_evidence_is_rejected_and_not_cached",
+      "test_long_transcript_keeps_source_ids_and_decisions_across_chunks",
+      "test_evidence_timestamps_and_review_status_come_from_transcript"
+    ],
+    "imports": [
+      "meeting_asr.evaluation.ask",
+      "meeting_asr.models",
+      "meeting_asr.summarize"
+    ]
+  },
+  {
+    "path": "web/app/layout.tsx",
+    "lines": 17
+  },
+  {
+    "path": "web/app/page.tsx",
+    "lines": 5
+  },
+  {
+    "path": "web/components/AskMeetingPanel.tsx",
+    "lines": 297
+  },
+  {
+    "path": "web/components/Icon.tsx",
+    "lines": 50
+  },
+  {
+    "path": "web/components/MeetingApp.tsx",
+    "lines": 1026
+  },
+  {
+    "path": "web/components/MeetingPlayer.tsx",
+    "lines": 162
+  },
+  {
+    "path": "web/components/MinutesPanel.tsx",
+    "lines": 210
+  },
+  {
+    "path": "web/components/ReviewControls.tsx",
+    "lines": 437
+  },
+  {
+    "path": "web/lib/api.ts",
+    "lines": 120
+  }
+]

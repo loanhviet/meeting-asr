@@ -1,0 +1,38 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam dpi 160
+skinparam ArrowColor #334155
+skinparam packageBackgroundColor #FFFFFF
+skinparam classBackgroundColor #F8FAFC
+skinparam componentBackgroundColor #F8FAFC
+skinparam usecaseBackgroundColor #F8FAFC
+skinparam activityBackgroundColor #F8FAFC
+skinparam noteBackgroundColor #FFFFFF
+skinparam sequenceMessageAlign center
+hide empty members
+hide footbox
+skinparam ParticipantPadding 8
+skinparam BoxPadding 4
+participant "Giao diện" as UI
+participant "API" as API
+database "Kho dữ liệu" as S
+participant "Worker" as W
+participant "LLM" as L
+UI -> API : Yêu cầu tóm tắt
+API -> S : Tạo việc\ntóm tắt
+API --> UI : Đã tiếp nhận
+W -> S : Lấy việc và\ntranscript đã sửa
+S --> W : Nội dung, mã lượt\nvà phiên bản
+W -> L : Tóm tắt,\ntrích công việc
+L --> W : JSON và mã lượt
+W -> W : Kiểm tra JSON\nvà mã lượt
+W -> S : Lưu biên bản\nvà phiên bản nguồn
+UI -> API : Đọc kết quả\nkhi xử lý xong
+API -> S : Lấy kết quả
+S --> API : Transcript\nvà biên bản
+API --> UI : Kết quả,\ntrạng thái
+@enduml

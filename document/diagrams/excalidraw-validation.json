@@ -1,0 +1,27 @@
+{
+  "url": "https://excalidraw.com/#json=jfklMYorjMJWUvicva_U9,nJz9sfcRpGCSKqyKaVehIA",
+  "verifiedAt": "2026-10-29T03:48:27.134Z",
+  "elements": 841,
+  "frames": [
+    "MEETING ASR  |  LUỒNG SẢN PHẨM",
+    "01  |  TẢI BẢN GHI & THEO DÕI XỬ LÝ",
+    "02  |  NGHE, SOÁT & SỬA TRANSCRIPT",
+    "03  |  BIÊN BẢN CÓ DẪN CHỨNG",
+    "04  |  HỎI ĐÁP TRONG CUỘC HỌP",
+    "05  |  XUẤT FILE & DÙNG LẠI KẾT QUẢ",
+    "06  |  XỬ LÝ HẬU TRƯỜNG & DỮ LIỆU",
+    "DỰ ÁN THỰC TẾ  |  CÁC LUỒNG CẦN HOÀN THIỆN",
+    "07  |  TÀI KHOẢN & PHÂN QUYỀN",
+    "08  |  VÒNG ĐỜI CUỘC HỌP",
+    "09  |  HÀNG ĐỢI, RETRY & HỦY XỬ LÝ",
+    "10  |  LUỒNG DỮ LIỆU & RANH GIỚI TRUY CẬP",
+    "11  |  SAO LƯU, KHÔI PHỤC & XÓA DỮ LIỆU",
+    "12  |  GIÁM SÁT & XỬ LÝ SỰ CỐ",
+    "13  |  CI, PHÁT HÀNH & ROLLBACK",
+    "14  |  ĐÁNH GIÁ & CHỐT MODEL / CẤU HÌNH",
+    "15  |  NGHIỆM THU NGƯỜI DÙNG & BÀN GIAO"
+  ],
+  "textLabels": 446,
+  "images": 0,
+  "proposedNodes": 71
+}

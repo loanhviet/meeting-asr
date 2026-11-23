@@ -29,7 +29,9 @@ web/test-results/
 
 # Generated project artifacts
 .cache/
-docs/
+docs/*
+!docs/architecture/
+!docs/submission/
 data/
 results/*
 !results/experiments.csv

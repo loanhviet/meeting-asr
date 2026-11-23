@@ -1,0 +1,95 @@
+{
+  "passed": true,
+  "checks": {
+    "Exactly one chapter": true,
+    "Both team members": true,
+    "All eight figures": true,
+    "All eleven tables": true,
+    "Exactly eleven table captions": true,
+    "No outline instructions or empty placeholders": true,
+    "Body font and spacing": true,
+    "A4 and template margins": true,
+    "Diagram text at least approximately 9 pt": true
+  },
+  "pdf_pages": 23,
+  "source_sha256": "da18d3371c8468131f0d85787ac46839e7b0b81721ecc5b01d38fc8028a54f3c",
+  "team": {
+    "topic_number": "004",
+    "members": [
+      {
+        "name": "Lỗ Anh Việt",
+        "student_id": "2351260695"
+      },
+      {
+        "name": "Phan Anh",
+        "student_id": "2351260639"
+      }
+    ]
+  },
+  "template_sha256": "b527e3565cd7278771c254327d31a0c60defee6b78b75ea6458dfbbad10440ea",
+  "outputs": {
+    "01_CHUONG_3_PHAN_TICH_THIET_KE_HE_THONG.docx": "ee2af15d214024f7d18868a3b7224945ffe5f4951189bad27c5eb81363386fba",
+    "01_CHUONG_3_PHAN_TICH_THIET_KE_HE_THONG.pdf": "4576bd80f79a0d80f03e3f816a8092e789c78d93ee5c2562c670c6a41fcac41b"
+  },
+  "diagrams": {
+    "diagrams/01-use-case.png": "c8ad47a88f5d19737d27f6c83b88757963baff6608b2f01ccef1f875ce906482",
+    "diagrams/01-use-case.puml": "0a1387b7ab2d5cda21e8a2bbf9d9239e91aecd8d09d06928a6e39e516abbc92b",
+    "diagrams/01-use-case.svg": "b58405364fce8c416b82f778356be933fb5392ea0373f8d21112fddbc60e8a81",
+    "diagrams/02-activity.png": "da2e9d5aaf61e69c67cea3a3944beefedf07b08bbfd6120519a6a1b6aaa2bb53",
+    "diagrams/02-activity.puml": "9241bcd92346bef903f516abab2a2a573833688c31f7635d95ab22afba87a093",
+    "diagrams/02-activity.svg": "52a143d8798cf21b9aa318f0b7bc4e4836cad50a37e69373026a5748af989cd5",
+    "diagrams/03-components.png": "661872e0ff01235e9cc0586a3dfe94c3345d2cc0bf6d4518a4905b3a015c6601",
+    "diagrams/03-components.puml": "d34158b78bfa6757d4befca5833f859ba516f444bc8a5f4d7510b089d485ec0c",
+    "diagrams/03-components.svg": "11bed1b4c470388ffa8f7322faf8b629729fe4146f22dc2247ce04b5b4ffd7bf",
+    "diagrams/04-domain.png": "a0f40341bb07754049157041da38707eb24f352bbec21d57643936c567104c1b",
+    "diagrams/04-domain.puml": "50cc614763f1af2ae31e3f453db4c052243c5965169c5f44eb1460b33688cfd2",
+    "diagrams/04-domain.svg": "3315cd83c2f3a067a8eed9f6e2b630dc93a51ad1a7602b7e315d44e5c519e61b",
+    "diagrams/05-sequence-processing.png": "3fc52ee88684daceb5dcdfce62d5ef3169ebec0a45cc56893fc8e4ad51328ec7",
+    "diagrams/05-sequence-processing.puml": "f4fb215c54b5e805fff84fa72ddb3c4db7d48308fd61170ba871f04a60ef60f0",
+    "diagrams/05-sequence-processing.svg": "9aeac77c4661246d866d87d3def1abd521c86fd2187d4356be561b1b18317c3f",
+    "diagrams/06-sequence-review.png": "4d1234f155b9704800b6a48026921319ac8613e3c8ab37f40e44879ae7bf6de6",
+    "diagrams/06-sequence-review.puml": "3b4771cec0b02fb8adcef38e45e3762fefda79416c09eb1f1dbeccd175d48d8f",
+    "diagrams/06-sequence-review.svg": "37857884071ae3bcebec26298599f812ba867022d08eab714e404a59e07c2e06",
+    "diagrams/07-sequence-summary.png": "1a6dd76273d21d705beb3485cbef1c3e35bf2795cf44e1c61adabb905fbf9c6c",
+    "diagrams/07-sequence-summary.puml": "ba2704a979f437d175500f34a8fae752565b512ed95214d26ea13e0cf30b13c9",
+    "diagrams/07-sequence-summary.svg": "eeaf9d008da8ba667d200e68c1021ade7aa8be4efd69281707433c77f35022a4",
+    "diagrams/08-data.png": "cc0ee76bdf4274d46153f5e749bae11c513d0ed9dce897eedc3e929eb6b2040a",
+    "diagrams/08-data.puml": "7758b7b1d53092c8c40ec60370aa987567a40045869e58d146b51f0567cb01d2",
+    "diagrams/08-data.svg": "5835dc5b38d8d891f3ace63f4d458e63a1cb979bdcf304a6c89f09e7eea4fc6d"
+  },
+  "diagram_fonts": [
+    {
+      "diagram": "01-use-case",
+      "minimum_font_pt": 15.93
+    },
+    {
+      "diagram": "02-activity",
+      "minimum_font_pt": 9.36
+    },
+    {
+      "diagram": "03-components",
+      "minimum_font_pt": 13.01
+    },
+    {
+      "diagram": "04-domain",
+      "minimum_font_pt": 11.7
+    },
+    {
+      "diagram": "05-sequence-processing",
+      "minimum_font_pt": 9.5
+    },
+    {
+      "diagram": "06-sequence-review",
+      "minimum_font_pt": 11.69
+    },
+    {
+      "diagram": "07-sequence-summary",
+      "minimum_font_pt": 10.46
+    },
+    {
+      "diagram": "08-data",
+      "minimum_font_pt": 11.27
+    }
+  ],
+  "scope": "Document/layout checks; implementation contracts remain recorded in validation.json; no new model/provider quality claim"
+}

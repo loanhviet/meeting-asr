@@ -1,5 +1,36 @@
 # Context để tiếp tục triển khai — 12/10/2026
 
+## Thử DeepSeek V4.1 Flash — 29/10/2026
+
+Người dùng yêu cầu thử `deepseek-v4.1-flash`. Model gọi thành công qua endpoint
+Alibaba/credential hiện có. Giữ nguyên prompt; thử hai transcript tổng hợp:
+14/14 và 6/6 status đúng, từ chối đúng 9/9 câu thiếu dữ kiện. Một câu được
+retrieval từ chối tại local, không gửi API. Chưa có semantic score họp thật.
+
+Thinking mặc định dùng hết 1.800 token cho suy luận, output biên bản rỗng;
+cả ba template thất bại validation. Đối chứng tắt thinking trả JSON hợp lệ.
+Đã thêm tùy chọn `llm.enable_thinking` / `MEETING_LLM_ENABLE_THINKING` vào
+HTTP adapter, cache identity và metadata. Chạy lại với giá trị `false`: cả
+ba mẫu biên bản hợp lệ JSON/ID nguồn, bộ hỏi đáp vẫn đạt status 20/20.
+176 tests đạt, 3 skip; Ruff đạt. Lượt thử ban đầu không đổi `.env` hoặc server.
+
+Sau đó, theo yêu cầu người dùng, đã lưu `.env` thật: bật LLM, provider HTTP,
+model `deepseek-v4.1-flash`, `MEETING_LLM_ENABLE_THINKING=false`; giữ endpoint,
+credential và các cấu hình khác, quyền file 0600. `configs/default.yaml` và
+`.env.example` cũng chọn DeepSeek và tắt thinking. YAML/template vẫn để LLM
+tắt khi chưa điền endpoint/key; `.env` local đã bật. Chạy CLI/API bình thường
+sẽ dùng cấu hình này, không cần gõ lại override. Không khởi động server.
+
+Sau đó người dùng chạy `meeting-asr serve` và mở `/` cổng 8000 nên thấy 404.
+Lệnh này chỉ khởi động API. Đã chạy thêm `cd web && npm run dev`, xác nhận
+giao diện `http://127.0.0.1:3000/` HTTP 200 và proxy `/api/health` hoạt động.
+Khi khởi động lại ứng dụng local cần cả API và web ở hai terminal.
+
+Báo cáo và lệnh chạy: `document/DEEPSEEK_TRIAL_2026-10-29.md`.
+Artifact: `results/deepseek-v4.1-flash-trial-20261029/`, giữ cả kết quả
+mặc định thất bại và lượt `thinking-disabled/` đạt. Lỗi quota Qwen ngày
+26/10 bên dưới là kết quả lịch sử, không áp sang DeepSeek vừa thử.
+
 ## Vòng cải thiện 1 đã hoàn tất — 26/10/2026
 
 Người dùng đã duyệt tự triển khai trên branch mới `feat/asr-quality-improvement`.

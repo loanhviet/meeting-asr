@@ -1,0 +1,34 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam dpi 160
+skinparam ArrowColor #334155
+skinparam packageBackgroundColor #FFFFFF
+skinparam classBackgroundColor #F8FAFC
+skinparam componentBackgroundColor #F8FAFC
+skinparam usecaseBackgroundColor #F8FAFC
+skinparam activityBackgroundColor #F8FAFC
+skinparam noteBackgroundColor #FFFFFF
+skinparam sequenceMessageAlign center
+hide empty members
+left to right direction
+actor "Người sử dụng" as U
+actor "Người thực hiện\nnghiên cứu" as R
+rectangle "Trợ lý biên bản họp" {
+ usecase "UC01. Tải ghi âm và\ntheo dõi xử lý" as A
+ usecase "UC02. Xem, nghe và\nsoát sửa bản chép lời" as B
+ usecase "UC03. Tạo tóm tắt\nvà việc cần làm" as C
+ usecase "UC04. Xuất kết quả" as D
+ usecase "UC05. Chuẩn bị\ndữ liệu đánh giá" as E
+ usecase "UC06. Đánh giá\nhệ thống" as F
+}
+U -- A
+U -- B
+U -- C
+U -- D
+R -- E
+R -- F
+@enduml

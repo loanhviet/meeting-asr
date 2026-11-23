@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 204" role="img" aria-labelledby="title desc">
+<title id="title">onboarding-flow-vi</title>
+<desc id="desc">Bản ghi → Tìm người nói → Viết thành chữ → Nghe và sửa → Dùng kết quả. Các bước đã có trong ứng dụng; biên bản và hỏi đáp cần bật dịch vụ AI.</desc>
+<!-- Bản rút gọn từ sơ đồ kiến trúc 04, 11, 15; chỉ thể hiện luồng chính đã triển khai. -->
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#497087"/></marker></defs>
+<rect width="1120" height="204" fill="white"/>
+
+<rect x="8" y="18" width="198.4" height="124" rx="11" fill="#eaf3fa" stroke="#5584a4" stroke-width="2"/>
+<text x="107.2" y="55" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#183c54">Bản ghi</text>
+<text x="107.2" y="87" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#314d61">WAV · MP3 · M4A</text>
+<path d="M 210.4 80 H 229.4" stroke="#497087" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="234.4" y="18" width="198.4" height="124" rx="11" fill="#eaf3fa" stroke="#5584a4" stroke-width="2"/>
+<text x="333.6" y="55" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#183c54">Tìm người nói</text>
+<text x="333.6" y="87" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#314d61">DiariZen</text>
+<path d="M 436.8 80 H 455.8" stroke="#497087" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="460.8" y="18" width="198.4" height="124" rx="11" fill="#eaf3fa" stroke="#5584a4" stroke-width="2"/>
+<text x="560" y="55" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#183c54">Viết thành chữ</text>
+<text x="560" y="87" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#314d61">DiCoW</text>
+<text x="560" y="114" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#314d61">Kèm mốc thời gian</text>
+<path d="M 663.2 80 H 682.2" stroke="#497087" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="687.2" y="18" width="198.4" height="124" rx="11" fill="#eaf3fa" stroke="#5584a4" stroke-width="2"/>
+<text x="786.4" y="55" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#183c54">Nghe và sửa</text>
+<text x="786.4" y="87" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#314d61">Người dùng kiểm tra</text>
+<path d="M 889.6 80 H 908.6" stroke="#497087" stroke-width="2.6" marker-end="url(#arrow)"/>
+<rect x="913.6" y="18" width="198.4" height="124" rx="11" fill="#e6f4ef" stroke="#39816a" stroke-width="2"/>
+<text x="1012.8" y="55" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="23" font-weight="700" fill="#183c54">Dùng kết quả</text>
+<text x="1012.8" y="87" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#314d61">Biên bản · Hỏi đáp</text>
+<text x="1012.8" y="114" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="21" fill="#314d61">PDF · Phụ đề</text>
+<text x="560" y="184" text-anchor="middle" font-family="Arial, DejaVu Sans, sans-serif" font-size="22" fill="#4b6475">Các bước đã có trong ứng dụng; biên bản và hỏi đáp cần bật dịch vụ AI.</text></svg>
