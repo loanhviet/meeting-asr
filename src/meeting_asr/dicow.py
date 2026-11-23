@@ -33,6 +33,22 @@ def _segment_score(scores, start, end, tolerance=0.05):
     return None, None
 
 
+def target_activity(start, end, speaker, segments):
+    """Fraction of [start, end] where diarization marks `speaker` active (STNO target or overlap)."""
+    spans = sorted(
+        (max(start, s.start), min(end, s.end))
+        for s in segments
+        if s.speaker == speaker and s.end > start and s.start < end
+    )
+    covered, reach = 0.0, start
+    for left, right in spans:
+        left = max(left, reach)
+        if right > left:
+            covered += right - left
+            reach = right
+    return min(1.0, covered / (end - start))
+
+
 def timestamped_utterances(outputs, speakers, duration, segment_scores=None):
     """Keep genuine generated timestamps; never invent a whole-file text span."""
     if len(outputs) != len(speakers) or len(set(speakers)) != len(speakers):
@@ -185,6 +201,10 @@ def recognize_author(audio, config, destination, *, oracle_rttm=None, progress=N
         audio.duration,
         result.get("segment_scores"),
     )
+    for utterance in utterances:
+        utterance.diar.target_ratio = target_activity(
+            utterance.start, utterance.end, utterance.speaker, segments
+        )
     metadata = {**result["provenance"], "rejected_timestamp_spans": rejected}
     metadata["limitations"] = [
         "Pretrained author checkpoint, not a retraining of the v1 paper.",

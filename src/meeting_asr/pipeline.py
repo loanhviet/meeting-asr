@@ -247,7 +247,7 @@ def _recognize_dicow(
             "runtime_sha256": file_sha256(runtime_manifest) if runtime_manifest.exists() else None,
             "oracle": file_sha256(oracle_rttm) if oracle_rttm else None,
             **common,
-            "implementation": 2,
+            "implementation": 3,
         }
     )
     joint_path = cache / "dicow" / f"{key}.json"

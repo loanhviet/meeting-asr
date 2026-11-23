@@ -6,7 +6,7 @@ import pytest
 
 from meeting_asr.data_gen.simulate import write_mono_wav
 from meeting_asr.diarization import DiarizationResult
-from meeting_asr.dicow import timestamped_utterances
+from meeting_asr.dicow import target_activity, timestamped_utterances
 from meeting_asr.models import DiarSignals, Segment, Utterance
 from meeting_asr.pipeline import run_pipeline
 from meeting_asr.settings import load_config
@@ -96,3 +96,20 @@ def test_segment_logprobs_attach_by_matching_timestamps():
     assert utterances[0].asr.avg_logprob == pytest.approx(-0.2)
     assert utterances[0].asr.min_token_logprob == pytest.approx(-1.5)
     assert utterances[1].asr.avg_logprob is None
+
+
+def test_target_activity_counts_only_the_utterance_speaker_once():
+    segments = [
+        Segment(0.0, 1.0, "A"),
+        Segment(0.5, 1.5, "A"),  # overlapping own segments are not double counted
+        Segment(1.0, 3.0, "B"),
+    ]
+    assert target_activity(0.0, 4.0, "A", segments) == pytest.approx(1.5 / 4)
+    assert target_activity(2.0, 3.0, "A", segments) == 0.0
+
+
+def test_stno_target_activity_feeds_the_speaker_signal():
+    from meeting_asr.confidence import normalized_signals
+
+    utterance = Utterance(0, 2, "A", "xin chào", diar=DiarSignals(0.0, target_ratio=0.25))
+    assert normalized_signals(utterance)["spk"] == pytest.approx(0.25)
