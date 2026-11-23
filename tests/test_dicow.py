@@ -81,3 +81,18 @@ def test_joint_cache_preserves_raw_diarization_and_invalidates_model_revision(
     config["dicow"]["model_revision"] = "fixture-two"
     run_pipeline(source, config, out)
     assert calls == ["fixture-one", "fixture-two"]
+
+
+def test_segment_logprobs_attach_by_matching_timestamps():
+    scores = [
+        [
+            {"start": 0.0, "end": 2.0, "avg_logprob": -0.2, "min_logprob": -1.5},
+            {"start": 3.0, "end": 4.0, "avg_logprob": None, "min_logprob": None},
+        ]
+    ]
+    utterances, _ = timestamped_utterances(
+        ["<|0.00|>xin chào<|2.00|><|3.00|>hẹn gặp lại<|4.00|>"], ["A"], 5, scores
+    )
+    assert utterances[0].asr.avg_logprob == pytest.approx(-0.2)
+    assert utterances[0].asr.min_token_logprob == pytest.approx(-1.5)
+    assert utterances[1].asr.avg_logprob is None
