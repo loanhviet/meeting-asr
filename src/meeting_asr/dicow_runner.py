@@ -186,6 +186,7 @@ def run(request):
     timestamped = []
     raw_outputs = []
     segment_scores = []
+    logprob_fallbacks = []
     # Capture long-form segments (with window scores) before the author code flattens them.
     # ponytail: audio <= 30 s takes the short-form path and gets no logprobs; beams > 1 skip too.
     captured = []
@@ -202,7 +203,9 @@ def run(request):
     )
     if speakers:
         samples = next(pipeline.preprocess(request["audio"]))
-        for index, speaker in enumerate(speakers):
+
+        def decode(index, extra):
+            # _forward pops keys from its input, so every attempt needs a fresh target dict.
             target = {
                 key: value[index : index + 1].to(device=device, dtype=dtype)
                 if torch.is_tensor(value) and key in {"input_features", "stno_mask"}
@@ -212,7 +215,7 @@ def run(request):
                 for key, value in samples.items()
             }
             with torch.inference_mode():
-                decoded = pipeline._forward(
+                return pipeline._forward(
                     target,
                     return_timestamps=True,
                     language=request["language"],
@@ -225,8 +228,18 @@ def run(request):
                         if request.get("no_repeat_ngram_size")
                         else {}
                     ),
-                    **score_kwargs,
+                    **extra,
                 )
+
+        for index, speaker in enumerate(speakers):
+            try:
+                decoded = decode(index, score_kwargs)
+            except IndexError:
+                # transformers 4.42 indexes an empty sequence when a non-final window decodes to
+                # EOS only with scores requested; decode this target again without logprobs.
+                captured.clear()
+                decoded = decode(index, {})
+                logprob_fallbacks.append(speaker)
             text = tokenizer.batch_decode(
                 decoded["tokens"], decode_with_timestamps=True, skip_special_tokens=True
             )[0]
@@ -254,6 +267,7 @@ def run(request):
         "num_beams": request["num_beams"],
         "ctc_weight": request["ctc_weight"],
         "no_repeat_ngram_size": request.get("no_repeat_ngram_size", 0),
+        "logprob_fallback_speakers": logprob_fallbacks,
         "target_batch_size": 1,
         "diarization_elapsed_sec": diarization_elapsed,
         "asr_elapsed_sec": time.perf_counter() - asr_started,
