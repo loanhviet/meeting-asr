@@ -242,10 +242,11 @@ def calibrate_margin(manifest, out, percentile=90, fit_weights=False, trials=64,
             if u.diar and u.diar.cluster_margin is not None
         )
     positive = [v for v in values if np.isfinite(v) and v > 0]
-    if not positive:
+    # DiCoW/DiariZen has no clustering margin (its speaker signal is STNO), so only weights fit.
+    if not positive and not fit_weights:
         raise ValueError("dev predictions have no positive ECAPA cluster margins")
     result = {
-        "margin_ref": float(np.percentile(positive, percentile)),
+        "margin_ref": float(np.percentile(positive, percentile)) if positive else None,
         "percentile": percentile,
         "split": "dev",
         "source_manifest": str(Path(manifest).resolve()),

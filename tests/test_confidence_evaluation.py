@@ -140,3 +140,23 @@ def test_dev_calibration_fits_and_loads_frozen_weights(tmp_path, monkeypatch):
     config = load_config()
     assert config["confidence"]["weights"] == result["weights"]
     assert config["confidence"]["margin_ref"] == result["margin_ref"]
+
+
+def test_dev_calibration_fits_weights_without_cluster_margins(tmp_path):
+    reference = TranscriptDocument(
+        "x", 4, 16000, "fixture", [Utterance(i, i + 1, "A", "xin chào") for i in range(4)]
+    )
+    utterances = [
+        Utterance(
+            i, i + 1, "A", "sai" if i == 0 else "xin chào", diar=DiarSignals(0, target_ratio=1.0)
+        )
+        for i in range(4)
+    ]
+    turns = [Turn(str(i), u.start, u.end, u.speaker, u.text, [u]) for i, u in enumerate(utterances)]
+    write_minutes_json(tmp_path / "minutes.json", MeetingMinutes("x", 4, 1, turns))
+    write_transcript_json(tmp_path / "reference.json", reference)
+    manifest = tmp_path / "dev.json"
+    session = {"split": "dev", "minutes": "minutes.json", "reference_json": "reference.json"}
+    manifest.write_text(json.dumps({"split": "dev", "sessions": [session]}))
+    result = calibrate_margin(manifest, tmp_path / "calibration.json", fit_weights=True, trials=2)
+    assert result["margin_ref"] is None and "weights" in result
