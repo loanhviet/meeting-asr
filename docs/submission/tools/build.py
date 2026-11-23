@@ -93,7 +93,8 @@ def text(p, value):
     p.add_run(value.replace('**', '').replace('`', ''))
 
 
-def make_document(template, source_stem=STEM, standalone_chapter=False):
+def make_document(template, source_stem=STEM, standalone_chapter=False, cover_title=None):
+    # cover_title: title line for a full report; keeps the lecturer line and skips outline instructions.
     doc = Document(template)
     for item in list(doc._element.body):
         if item.tag != qn('w:sectPr'):
@@ -152,7 +153,7 @@ def make_document(template, source_stem=STEM, standalone_chapter=False):
     bullet = doc.styles['Bullet']
     bullet.paragraph_format.line_spacing = 1.5
     bullet.paragraph_format.space_before = bullet.paragraph_format.space_after = Pt(0)
-    if standalone_chapter:
+    if standalone_chapter or cover_title:
         for style in doc.styles:
             if style.name.lower().startswith('toc '):
                 style.font.name, style.font.size = 'Times New Roman', Pt(13)
@@ -169,7 +170,7 @@ def make_document(template, source_stem=STEM, standalone_chapter=False):
         ('ĐỒ ÁN CUỐI KỲ — CSE457', 14, True, 42),
         ('TRỢ LÝ BIÊN BẢN HỌP TIẾNG VIỆT', 18, True, 30),
         ('Phân người nói, phiên âm và đánh dấu đoạn cần soát', 14, False, 6),
-        ('CHƯƠNG 3. PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG' if standalone_chapter else 'KHUNG ĐỀ CƯƠNG VÀ SƠ ĐỒ PHÂN TÍCH THIẾT KẾ', 14, True, 24),
+        (cover_title or ('CHƯƠNG 3. PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG' if standalone_chapter else 'KHUNG ĐỀ CƯƠNG VÀ SƠ ĐỒ PHÂN TÍCH THIẾT KẾ'), 14, True, 24),
         ('NHÓM SINH VIÊN THỰC HIỆN', 13, True, 30),
         *[(f'{member["name"]} — MSSV: {member["student_id"]}', 13, False, 6) for member in TEAM['members']],
         *([] if standalone_chapter else [('Giảng viên hướng dẫn: [Bổ sung]', 13, False, 8)]),
@@ -184,7 +185,7 @@ def make_document(template, source_stem=STEM, standalone_chapter=False):
     front = doc.add_section(WD_SECTION_START.NEW_PAGE)
     setup(front)
     page_number(front, 'lowerRoman')
-    if not standalone_chapter:
+    if not standalone_chapter and not cover_title:
         doc.add_paragraph('HƯỚNG DẪN SỬ DỤNG KHUNG ĐỀ CƯƠNG', 'Front Title')
         doc.add_paragraph('Đây là khung nội dung để phát triển đồ án cuối kỳ, chưa phải báo cáo kết quả hoàn chỉnh. Các gạch đầu dòng ghi nội dung cần viết; tám sơ đồ đã được dựng để dùng trong chương phân tích và thiết kế.', 'Content')
         doc.add_paragraph('Bố cục và định dạng tham khảo “Hướng dẫn trình bày ĐATN (26-2-2020)” do người học cung cấp. Tên loại báo cáo được đổi thành đồ án cuối kỳ. Không sao chép phần nội dung minh họa, lời cam đoan hoặc thông tin cơ quan trên bìa mẫu cũ.', 'Content')
@@ -227,7 +228,7 @@ def make_document(template, source_stem=STEM, standalone_chapter=False):
                     p = cell.paragraphs[0]
                     p.paragraph_format.line_spacing = 1
                     p.paragraph_format.space_before = p.paragraph_format.space_after = Pt(3)
-                    if standalone_chapter:
+                    if standalone_chapter or cover_title:
                         p.paragraph_format.keep_with_next = n < len(rows) - 1
                     run = p.add_run(value)
                     run.font.name, run.font.size, run.bold = 'Times New Roman', Pt(10), n == 0
@@ -285,7 +286,7 @@ def make_document(template, source_stem=STEM, standalone_chapter=False):
         else:
             text(doc.add_paragraph(style='Content'), line)
         i += 1
-    doc.core_properties.title = ('Chương 3. Phân tích và thiết kế hệ thống' if standalone_chapter else 'Khung đề cương') + ' — Trợ lý biên bản họp tiếng Việt'
+    doc.core_properties.title = (cover_title.capitalize() if cover_title else 'Chương 3. Phân tích và thiết kế hệ thống' if standalone_chapter else 'Khung đề cương') + ' — Trợ lý biên bản họp tiếng Việt'
     doc.core_properties.author = '; '.join(member['name'] for member in TEAM['members'])
     doc.core_properties.subject = 'CSE457 — Phân tích và thiết kế hệ thống'
     path = ROOT / f'{source_stem}.docx'
