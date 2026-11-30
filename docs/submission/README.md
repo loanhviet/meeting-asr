@@ -1,6 +1,6 @@
 # Hồ sơ phân tích và thiết kế để nộp
 
-**Báo cáo đầy đủ 5 chương:** [PDF](BAO_CAO_DO_AN.pdf) · [Word](BAO_CAO_DO_AN.docx), dựng bằng `.venv/bin/python docs/submission/tools/build_report.py` từ `02_CHUONG_1_2_*.md`, `01_CHUONG_3_*.md`, `03_CHUONG_4_5_*.md`. Số liệu Chương 4: `document/RQ_DICOW_2026-11-23.md`. Bìa còn trống tên giảng viên hướng dẫn; lời cam đoan/cảm ơn do nhóm tự viết.
+**Báo cáo đầy đủ 5 chương:** [PDF](BAO_CAO_DO_AN.pdf) · [Word](BAO_CAO_DO_AN.docx), dựng bằng `.venv/bin/python docs/submission/tools/build_report.py` từ `02_CHUONG_1_2_*.md`, `01_CHUONG_3_*.md`, `03_CHUONG_4_5_*.md`. Số liệu Chương 4: `document/RQ_DICOW_2026-11-23.md` và `document/BASELINE_CASCADED_2026-11-30.md`; hình Chương 4 dựng bằng `tools/build_figures.py`; công thức dựng bằng pandoc trong `.cache/submission-tools/pandoc` (`uv pip install --target .cache/submission-tools/pandoc pypandoc_binary`). Bìa còn trống tên giảng viên hướng dẫn; lời cam đoan/cảm ơn do nhóm tự viết.
 
 **Bản gửi giảng viên ở giai đoạn hiện tại:** [Chương 3 — PDF](01_CHUONG_3_PHAN_TICH_THIET_KE_HE_THONG.pdf) · [Word](01_CHUONG_3_PHAN_TICH_THIET_KE_HE_THONG.docx). Đây là chương được biên soạn riêng, có nội dung cụ thể và đủ tám sơ đồ; không phải bản trích các ghi chú outline. File đề cương năm chương bên dưới được giữ để nhóm phát triển báo cáo tổng thể.
 

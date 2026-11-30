@@ -13,7 +13,7 @@ import subprocess
 from docx import Document
 from docx.enum.section import WD_SECTION_START
 from docx.enum.style import WD_STYLE_TYPE
-from docx.enum.text import WD_ALIGN_PARAGRAPH
+from docx.enum.text import WD_ALIGN_PARAGRAPH, WD_TAB_ALIGNMENT
 from docx.oxml import OxmlElement
 from docx.oxml.ns import qn
 from docx.shared import Cm, Pt
@@ -91,6 +91,33 @@ def page_number(section, fmt):
 def text(p, value):
     # Only simple emphasis is needed by this deliberately plain outline.
     p.add_run(value.replace('**', '').replace('`', ''))
+
+
+PANDOC = PROJECT / '.cache/submission-tools/pandoc/pypandoc/files/pandoc'
+MATH_NS = 'http://schemas.openxmlformats.org/officeDocument/2006/math'
+
+
+def equation(doc, latex, number):
+    # Pandoc turns LaTeX into a native Word equation (OMML); keep it editable in Word.
+    import tempfile
+    import zipfile
+    from lxml import etree
+    with tempfile.TemporaryDirectory() as tmp:
+        out = Path(tmp) / 'eq.docx'
+        subprocess.run([str(PANDOC), '-f', 'markdown', '-o', str(out)],
+                       input=f'$${latex}$$', text=True, check=True)
+        xml = etree.fromstring(zipfile.ZipFile(out).read('word/document.xml'))
+    math = xml.find(f'.//{{{MATH_NS}}}oMath')
+    assert math is not None, f'pandoc produced no equation for {latex!r}'
+    p = doc.add_paragraph(style='Content')
+    p.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.LEFT
+    stops = p.paragraph_format.tab_stops
+    stops.add_tab_stop(Cm(8), WD_TAB_ALIGNMENT.CENTER)
+    stops.add_tab_stop(Cm(16), WD_TAB_ALIGNMENT.RIGHT)
+    p.add_run('\t')
+    p._p.append(math)
+    if number:
+        p.add_run(f'\t({number})')
 
 
 def make_document(template, source_stem=STEM, standalone_chapter=False, cover_title=None):
@@ -238,7 +265,10 @@ def make_document(template, source_stem=STEM, standalone_chapter=False, cover_ti
                     prop.append(OxmlElement('w:tblHeader'))
             continue
         image = re.fullmatch(r'!\[(.*?)\]\((.*?)\)', line)
-        if image:
+        math = re.fullmatch(r'\$\$(.+)\$\$\s*(?:\((\d+\.\d+)\))?', line)
+        if math:
+            equation(doc, *math.groups())
+        elif image:
             caption, relative = image.groups()
             path = ROOT / relative
             with Image.open(path) as pic:

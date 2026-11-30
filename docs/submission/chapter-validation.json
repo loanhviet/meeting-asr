@@ -11,8 +11,8 @@
     "A4 and template margins": true,
     "Diagram text at least approximately 9 pt": true
   },
-  "pdf_pages": 23,
-  "source_sha256": "da18d3371c8468131f0d85787ac46839e7b0b81721ecc5b01d38fc8028a54f3c",
+  "pdf_pages": 20,
+  "source_sha256": "a08b3f5094b53e4a975a8694fff7913644a517fbd4d734f054e8b6b8896eb6ee",
   "team": {
     "topic_number": "004",
     "members": [
@@ -28,8 +28,8 @@
   },
   "template_sha256": "b527e3565cd7278771c254327d31a0c60defee6b78b75ea6458dfbbad10440ea",
   "outputs": {
-    "01_CHUONG_3_PHAN_TICH_THIET_KE_HE_THONG.docx": "ee2af15d214024f7d18868a3b7224945ffe5f4951189bad27c5eb81363386fba",
-    "01_CHUONG_3_PHAN_TICH_THIET_KE_HE_THONG.pdf": "4576bd80f79a0d80f03e3f816a8092e789c78d93ee5c2562c670c6a41fcac41b"
+    "01_CHUONG_3_PHAN_TICH_THIET_KE_HE_THONG.docx": "4d81875c0208f6274bde5792ece5b9741352797319c956f729dbbd3f418be0e9",
+    "01_CHUONG_3_PHAN_TICH_THIET_KE_HE_THONG.pdf": "7f58224e2f3777b75a14d2c19623b519ee7f0fe138e19cb202034b716a1c2566"
   },
   "diagrams": {
     "diagrams/01-use-case.png": "c8ad47a88f5d19737d27f6c83b88757963baff6608b2f01ccef1f875ce906482",
