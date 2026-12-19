@@ -1,20 +1,11 @@
-# Hồ sơ phân tích và thiết kế để nộp
+# Báo cáo và tài liệu thiết kế
 
-**Báo cáo đầy đủ 5 chương:** [PDF](BAO_CAO_DO_AN.pdf) · [Word](BAO_CAO_DO_AN.docx), dựng bằng `.venv/bin/python docs/submission/tools/build_report.py` từ `02_CHUONG_1_2_*.md`, `01_CHUONG_3_*.md`, `03_CHUONG_4_5_*.md`. Số liệu Chương 4: `document/RQ_DICOW_2026-11-23.md` và `document/BASELINE_CASCADED_2026-11-30.md`; hình Chương 4 dựng bằng `tools/build_figures.py`; công thức dựng bằng pandoc trong `.cache/submission-tools/pandoc` (`uv pip install --target .cache/submission-tools/pandoc pypandoc_binary`). Bìa còn trống tên giảng viên hướng dẫn; lời cam đoan/cảm ơn do nhóm tự viết.
+- [Báo cáo đầy đủ (PDF)](BAO_CAO_DO_AN.pdf) · [Word](BAO_CAO_DO_AN.docx) · [Markdown](BAO_CAO_DO_AN.md)
+- [Đánh giá DiCoW](../../document/RQ_DICOW_2026-11-23.md) · [So sánh với ECAPA và Pyannote](../../document/BASELINE_CASCADED_2026-11-30.md)
+- [Chương phân tích và thiết kế (PDF)](01_CHUONG_3_PHAN_TICH_THIET_KE_HE_THONG.pdf) · [Bộ sơ đồ thiết kế](diagrams/index.html)
+- [Đề cương (PDF)](DE_CUONG_PHAN_TICH_THIET_KE.pdf) · [Word](DE_CUONG_PHAN_TICH_THIET_KE.docx) · [Giới thiệu đề tài](00_GIOI_THIEU_DE_TAI.pdf)
 
-**Bản gửi giảng viên ở giai đoạn hiện tại:** [Chương 3 — PDF](01_CHUONG_3_PHAN_TICH_THIET_KE_HE_THONG.pdf) · [Word](01_CHUONG_3_PHAN_TICH_THIET_KE_HE_THONG.docx). Đây là chương được biên soạn riêng, có nội dung cụ thể và đủ tám sơ đồ; không phải bản trích các ghi chú outline. File đề cương năm chương bên dưới được giữ để nhóm phát triển báo cáo tổng thể.
-
-Đây là **khung outline chi tiết và bộ sơ đồ chính**, thay thế vai trò trình bày chính của bộ 17 sơ đồ kiến trúc kỹ thuật. Phạm vi bám đề tài CSE457-FP: phân người nói, phiên âm tiếng Việt, đánh dấu đoạn cần soát, sửa transcript và tạo biên bản. Đối chiếu mã nguồn ngày 12/11/2026.
-
-- [Outline PDF](DE_CUONG_PHAN_TICH_THIET_KE.pdf) — bản đọc/in.
-- [Outline Word](DE_CUONG_PHAN_TICH_THIET_KE.docx) — bản chỉnh sửa.
-- [Nội dung Markdown](DE_CUONG_PHAN_TICH_THIET_KE.md) — nguồn nội dung.
-- [Audit và quyết định thu gọn](AUDIT.md) — tài liệu làm việc, không cần đưa vào bài nộp.
-- [Bằng chứng kiểm tra](validation.json) — kết quả kiểm tra của lần dựng gần nhất.
-- [Xem toàn bộ 8 sơ đồ](diagrams/index.html) — mở hình đầy đủ và tải từng định dạng.
-- [Giới thiệu đề tài — PDF](00_GIOI_THIEU_DE_TAI.pdf) · [Word](00_GIOI_THIEU_DE_TAI.docx) — bản giới thiệu hai trang để gửi cùng đề cương.
-
-Nhóm đề tài 004: **Lỗ Anh Việt — 2351260695** và **Phan Anh — 2351260639**, theo ảnh đăng ký người dùng cung cấp. Bìa và metadata Word đã cập nhật nhóm hai sinh viên.
+Bản báo cáo được dựng từ nguồn Markdown của các chương bằng [script dựng báo cáo](tools/build_report.py). [Tài liệu kiến trúc](../architecture/README.md) mô tả hệ thống ở mức triển khai.
 
 ## Tám sơ đồ chính
 

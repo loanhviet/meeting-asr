@@ -1,52 +1,46 @@
-# Vietnamese Meeting Minutes ASR
+# Meeting Minutes ASR
 
-A local application that turns Vietnamese meeting recordings into speaker-attributed transcripts, prioritizes segments for review, and creates cited minutes and meeting answers. It combines pretrained models with a CLI, research evaluation tools, a FastAPI/SQLite backend and a Next.js interface.
+A local workspace for Vietnamese meeting recordings. See **who said what and when**, replay turns flagged for review, and correct the transcript. With an LLM endpoint configured, generate minutes and ask questions with citations you can play back from the recording.
 
-## Features
+[Quick start](#quick-start) · [Documentation](#documentation) · [Tiếng Việt](README.md)
 
-- Default CLI/API/Docker: DiariZen diarization, STNO/FDDT conditioning and the author's multilingual DiCoW checkpoint.
-- Pyannote/ECAPA + PhoWhisper remain explicit experimental baselines in `configs/baseline-phowhisper.yaml` and `configs/improved-ecapa.yaml`.
-- Confidence scoring with ASR-only, no-diarization, full and random ablations.
-- Audio playback, per-turn transcript/speaker edits, speaker merging, review history and revision conflict detection.
-- Cited summaries, decisions and action items; meeting questions with audio sources. Changed transcripts make previous outputs stale.
-- Markdown, SRT and Unicode PDF exports; stage caching and restartable jobs.
-- Versioned speech annotations, an offline listening/review page, speech-based simulation and dataset readiness checks.
-- RQ1–RQ3 evaluation and benchmark reports including per-stage time and peak allocated GPU memory.
+![Meeting Minutes ASR workspace with a transcript, minutes, and timestamped citations](web/design/workspace.png)
 
-See the [architecture](ARCHITECTURE.md), [DiCoW setup](DICOW.md), [quality evidence and limitations](DICOW_COMPARISON.md), and [acceptance workflow](ACCEPTANCE.md). `RELEASE_STATUS.md` records the earlier baseline release.
+*Running application with sample data.*
 
-## Run locally
+## From recording to minutes
 
-Python 3.11/3.12, uv and FFmpeg are required. Configure `.env` from `.env.example`; accept the gated Pyannote model terms and supply a Hugging Face read token. LLM summaries/questions require a separately selected provider, model, endpoint and key.
+1. **Upload** a WAV, MP3, or M4A recording and follow transcription progress.
+2. **Review** flagged turns. Replay and edit the text, rename or merge speakers, and keep the original recognition output alongside your edits.
+3. **Verify the minutes** by opening sources for decisions and action items. Update assignees, due dates, and completion status. Regenerate the minutes from the edited transcript when needed.
+4. **Export** Markdown or PDF to share, or SRT for subtitles.
+
+## Quick start
+
+Install Python 3.11 or 3.12, uv, Git, FFmpeg, and Node.js 24 on Linux. Set `HF_TOKEN` in `.env` with read access to the model checkpoints, including WeSpeaker. The first transcription downloads model weights. An NVIDIA GPU speeds up processing.
 
 ```bash
-uv sync --locked --extra dev --extra api --extra demo --extra annotation
+test -f .env || cp .env.example .env
+# Set HF_TOKEN in .env before continuing.
+uv sync --locked --extra api
 uv run --no-sync python scripts/setup_dicow.py
 uv run --no-sync meeting-asr doctor
-uv run --no-sync meeting-asr serve
-# In a second terminal:
-cd web
-npm ci
-npm run dev
+(cd web && npm ci)
+./scripts/dev.sh
 ```
 
-Open `http://127.0.0.1:3000`. DiCoW decodes one target at a time; DiariZen is released before loading DiCoW to fit the local 4 GB GPU. For containers, run `docker compose up --build -d`; the default image uses DiCoW with CPU Torch wheels in an isolated `/opt/dicow` runtime. It installs the pinned author checkout during build; model weights download on first inference. NVIDIA GPU deployment uses `docker compose -f compose.yaml -f compose.gpu.yaml up --build -d` and requires NVIDIA Container Toolkit. Model downloads and the GPU image require additional disk space. Verify `/api/health` reports `asr_engine: dicow` and `diarization_backend: diarizen`; `docker compose exec api meeting-asr doctor` checks the author runtime. Existing jobs retain their results; upload a new job to transcribe again.
+Open `http://127.0.0.1:3000` and upload a recording. You can also [generate sample audio](TESTING.md#audio-demo-tổng-hợp-không-cần-tự-thu-âm). The `doctor` command checks the DiCoW runtime. Checkpoint access is exercised during transcription. [Docker CPU and GPU setup](DICOW.md#docker)
 
-For legacy experiments only, install `--extra inference` locally and pass `--config configs/baseline-phowhisper.yaml` or `--config configs/improved-ecapa.yaml`. The application Docker images do not install the legacy inference environment.
+### Enable minutes and meeting questions
 
-## Validation and scope
+Transcription, review, and exports work with the default configuration. To add minutes and meeting questions, set `MEETING_LLM_ENABLED=true` and configure `MEETING_LLM_BASE_URL`, `MEETING_LLM_API_KEY`, and `MEETING_LLM_MODEL` in `.env`. The application sends the required transcript content to the configured LLM endpoint. [LLM configuration](TESTING.md#3-tóm-tắt)
 
-```bash
-MEETING_LLM_ENABLED=false uv run --no-sync pytest -q
-uv run --no-sync ruff check src/meeting_asr tests
-uv build
-cd web
-npm run format:check
-npm run typecheck
-npm run build
-npm run test:e2e
-```
+## Documentation
 
-Software tests use deterministic fixtures; they do not establish model quality. The speech labels and main experimental matrices generated locally are drafts pending listening review and adequate recording durations. Synthetic conversations support functional evaluation, while real meeting acceptance remains necessary. The project uses pretrained inference rather than model fine-tuning; it currently serves a local, single-worker demo without multi-user authentication.
+DiariZen provides speaker activity and DiCoW transcribes each target speaker. The stack uses Next.js, FastAPI, and SQLite. This version runs locally with a single worker and has no sign-in.
 
-Audio, model caches, credentials and generated reports remain outside Git. Local `docs/` also requires a separate backup. The Vietnamese [testing guide](TESTING.md) provides environment and reproduction details.
+- [Architecture](ARCHITECTURE.md) · [API](docs/architecture/api-reference.md) · [DiCoW runtime](DICOW.md)
+- [Setup and testing](TESTING.md) · [Meeting questions](ASKMEETING.md)
+- [Report and design](docs/submission/README.md) · [DiCoW results](document/RQ_DICOW_2026-11-23.md) · [Baseline comparison](document/BASELINE_CASCADED_2026-11-30.md)
+
+Developed by Lỗ Anh Việt and Phan Anh as part of CSE457.
