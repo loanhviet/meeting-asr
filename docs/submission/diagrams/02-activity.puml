@@ -15,25 +15,37 @@ skinparam noteBackgroundColor #FFFFFF
 skinparam sequenceMessageAlign center
 hide empty members
 start
-:Chọn và tải ghi âm;
-if (Tệp hợp lệ?) then (Không)
+:Chọn và tải bản ghi;
+if (WAV, MP3, M4A và ≤ 200 MB?) then (Không)
  :Thông báo lý do;
  stop
 else (Có)
 endif
-:Tạo bản chép lời có người nói\nvà đánh dấu đoạn cần soát;
+:Hệ thống chuẩn hóa âm thanh, phân người nói,\nchép lời, gộp lượt và chọn đoạn cần nghe lại;
 if (Xử lý thành công?) then (Không)
  :Báo lỗi, cho phép thử lại;
  stop
 else (Có)
 endif
-:Xem và nghe lại;
-:Soát sửa và lưu;
-if (Cần tạo biên bản?) then (Có)
- :Yêu cầu tóm tắt\nvà việc cần làm;
- :Xem kết quả hoặc báo lỗi;
+if (Đã bật LLM?) then (Có)
+ :Tạo biên bản có dẫn chứng;
+else (Không)
+ :Chỉ có transcript;
+endif
+:Nghe thử từng giọng, đặt tên\nvà gộp người nói bị tách;
+while (Còn đoạn cần nghe lại?) is (Có)
+ :Nghe đoạn kèm 1 giây trước và sau;
+ if (Lời đúng?) then (Đúng)
+  :Xác nhận đã soát;
+ else (Sai)
+  :Sửa lời hoặc người nói;
+ endif
+endwhile (Không)
+if (Transcript đã đổi sau khi tạo biên bản?) then (Có)
+ :Tạo lại biên bản\ntừ bản đã sửa;
 else (Không)
 endif
-:Xuất kết quả;
+:Gán người làm, hạn chót\nvà chốt biên bản;
+:Xuất PDF, Markdown hoặc SRT;
 stop
 @enduml

@@ -15,29 +15,30 @@ skinparam noteBackgroundColor #FFFFFF
 skinparam sequenceMessageAlign center
 hide empty members
 hide footbox
-skinparam ParticipantPadding 8
-skinparam BoxPadding 4
+actor "Người dùng" as U
 participant "Giao diện" as UI
 participant "API" as API
 database "Kho dữ liệu" as S
-participant "Worker / Pipeline" as P
-UI -> API : Gửi tệp
-API -> S : Lưu tệp, tạo phiên\nchờ xử lý
-API --> UI : Mã phiên
+participant "Worker" as P
+U -> UI : Chọn bản ghi
+UI -> API : POST /api/jobs
+API -> S : Lưu tệp, tạo phiên\n(queued)
+API --> UI : 202, mã phiên
 par Xử lý nền
- P -> S : Lấy phiên chờ
- P -> P : Nhận dạng\nvà đánh dấu cần soát
- P -> S : Lưu kết quả\nvà trạng thái
+ P -> S : Lấy phiên chờ (running)
+ P -> P : M1 chuẩn hóa âm thanh
+ P -> P : M2 DiariZen → RTTM
+ P -> P : M3 DiCoW theo từng người nói
+ P -> P : M4 gộp lượt, M5 chấm độ tin cậy
+ P -> P : M6 tạo biên bản (nếu bật LLM)
+ P -> S : Lưu kết quả gốc (complete)
 else Theo dõi tiến trình
- loop Trong lúc chờ
-  UI -> API : Đọc trạng thái
-  API -> S : Lấy trạng thái phiên
-  S --> API : Tiến trình
-  API --> UI : Trạng thái
+ loop Mỗi vài giây
+  UI -> API : GET /api/jobs/{id}
+  API --> UI : Bước hiện tại, % và\nthời gian còn lại
  end
 end
-UI -> API : Lấy bản chép lời
-API -> S : Lấy kết quả\nvà bản sửa
-S --> API : Kết quả
-API --> UI : Transcript và\ncờ cần soát
+UI -> API : GET /api/jobs/{id}/result
+API -> S : Kết quả gốc + bản sửa
+API --> UI : Transcript, cờ cần soát,\nbiên bản
 @enduml

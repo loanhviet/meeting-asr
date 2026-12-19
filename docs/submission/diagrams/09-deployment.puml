@@ -1,0 +1,34 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam dpi 160
+skinparam ArrowColor #334155
+skinparam packageBackgroundColor #FFFFFF
+skinparam classBackgroundColor #F8FAFC
+skinparam componentBackgroundColor #F8FAFC
+skinparam usecaseBackgroundColor #F8FAFC
+skinparam activityBackgroundColor #F8FAFC
+skinparam noteBackgroundColor #FFFFFF
+skinparam sequenceMessageAlign center
+hide empty members
+node "Máy chủ Linux (Docker Engine)" as H {
+ node "Container web\nnode:24 · Next.js standalone\ncổng 3000" as W
+ node "Container api\npython:3.12 · FastAPI + worker\ncổng 8000 (nội bộ)" as A
+ folder "Volume\ndata/ · results/ · .cache/" as V
+ node "GPU NVIDIA\n(NVIDIA Container Toolkit)" as G
+}
+actor "Trình duyệt" as B
+node "Reverse proxy\nHTTPS" as RP
+cloud "Hugging Face Hub\n(tải mô hình lần đầu)" as HF
+cloud "Dịch vụ LLM" as L
+B --> RP : HTTPS 443
+RP --> W : HTTP 127.0.0.1:3000
+W --> A : http://api:8000
+A --> V
+A ..> G : bản GPU
+A ..> HF
+A ..> L
+@enduml

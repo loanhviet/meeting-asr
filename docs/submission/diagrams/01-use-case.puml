@@ -16,19 +16,27 @@ skinparam sequenceMessageAlign center
 hide empty members
 left to right direction
 actor "Người sử dụng" as U
-actor "Người thực hiện\nnghiên cứu" as R
-rectangle "Trợ lý biên bản họp" {
- usecase "UC01. Tải ghi âm và\ntheo dõi xử lý" as A
- usecase "UC02. Xem, nghe và\nsoát sửa bản chép lời" as B
- usecase "UC03. Tạo tóm tắt\nvà việc cần làm" as C
- usecase "UC04. Xuất kết quả" as D
- usecase "UC05. Chuẩn bị\ndữ liệu đánh giá" as E
- usecase "UC06. Đánh giá\nhệ thống" as F
+actor "Dịch vụ LLM" as L
+rectangle "Trợ lý biên bản họp tiếng Việt" {
+ usecase "US01. Tải bản ghi và\ntheo dõi xử lý" as A
+ usecase "US02. Xem transcript\nvà nghe lại" as B
+ usecase "US03. Soát các đoạn\ncần nghe lại" as C
+ usecase "US04. Sửa lời và\nngười nói của lượt" as D
+ usecase "US05. Đặt tên và\ngộp người nói" as E
+ usecase "US06. Xem biên bản\ncó dẫn chứng" as F
+ usecase "US07. Quản lý việc cần làm\nvà chốt biên bản" as G
+ usecase "US08. Hỏi đáp\nvề cuộc họp" as H
+ usecase "US09. Xuất kết quả" as I
 }
 U -- A
 U -- B
 U -- C
 U -- D
-R -- E
-R -- F
+U -- E
+U -- F
+U -- G
+U -- H
+U -- I
+F -- L
+H -- L
 @enduml

@@ -331,7 +331,7 @@ if __name__ == '__main__':
     parser.add_argument('--reuse-diagrams', action='store_true', help='Reuse exports only if all 24 source/export hashes match the previous successful build')
     args = parser.parse_args()
     sources = sorted((ROOT / 'diagrams').glob('*.puml'))
-    assert len(sources) == 8, 'Expected exactly the eight approved diagrams'
+    assert len(sources) == 9, 'Expected exactly the nine approved diagrams'
     if args.reuse_diagrams:
         previous = json.loads((ROOT / 'build-provenance.json').read_text())['diagrams']
         assert len(previous) == 24 and all(sha(ROOT / name) == digest for name, digest in previous.items()), 'Diagram sources/exports changed; render them again without --reuse-diagrams'
