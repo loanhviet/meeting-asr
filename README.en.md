@@ -29,18 +29,18 @@ uv run --no-sync meeting-asr doctor
 ./scripts/dev.sh
 ```
 
-Open `http://127.0.0.1:3000` and upload a recording. You can also [generate sample audio](TESTING.md#audio-demo-tổng-hợp-không-cần-tự-thu-âm). The `doctor` command checks the DiCoW runtime. Checkpoint access is exercised during transcription. [Docker CPU and GPU setup](DICOW.md#docker)
+Open `http://127.0.0.1:3000` and upload a recording. You can also [generate sample audio](docs/TESTING.md#audio-demo-tổng-hợp-không-cần-tự-thu-âm). The `doctor` command checks the DiCoW runtime. Checkpoint access is exercised during transcription. [Docker CPU and GPU setup](docs/DICOW.md#docker)
 
 ### Enable minutes and meeting questions
 
-Transcription, review, and exports work with the default configuration. To add minutes and meeting questions, set `MEETING_LLM_ENABLED=true` and configure `MEETING_LLM_BASE_URL`, `MEETING_LLM_API_KEY`, and `MEETING_LLM_MODEL` in `.env`. The application sends the required transcript content to the configured LLM endpoint. [LLM configuration](TESTING.md#3-tóm-tắt)
+Transcription, review, and exports work with the default configuration. To add minutes and meeting questions, set `MEETING_LLM_ENABLED=true` and configure `MEETING_LLM_BASE_URL`, `MEETING_LLM_API_KEY`, and `MEETING_LLM_MODEL` in `.env`. The application sends the required transcript content to the configured LLM endpoint. [LLM configuration](docs/TESTING.md#3-tóm-tắt)
 
 ## Documentation
 
 DiariZen provides speaker activity and DiCoW transcribes each target speaker. The stack uses Next.js, FastAPI, and SQLite. This version runs locally with a single worker and has no sign-in.
 
-- [Architecture](ARCHITECTURE.md) · [API](docs/architecture/api-reference.md) · [DiCoW runtime](DICOW.md)
-- [Setup and testing](TESTING.md) · [Meeting questions](ASKMEETING.md)
-- [Report and design](docs/submission/README.md) · [DiCoW results](document/RQ_DICOW_2026-11-23.md) · [Baseline comparison](document/BASELINE_CASCADED_2026-11-30.md)
+- [Architecture](docs/ARCHITECTURE.md) · [API](docs/architecture/api-reference.md) · [DiCoW runtime](docs/DICOW.md)
+- [Setup and testing](docs/TESTING.md) · [Meeting questions](docs/ASKMEETING.md)
+- [Report and design](docs/submission/README.md) · [DiCoW results](docs/experiments/RQ_DICOW_2026-11-23.md) · [Baseline comparison](docs/experiments/BASELINE_CASCADED_2026-11-30.md)
 
 Developed by Lỗ Anh Việt and Phan Anh as part of CSE457.

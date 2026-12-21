@@ -29,9 +29,23 @@ web/test-results/
 
 # Generated project artifacts
 .cache/
+# docs/: curated guides, experiments, design, architecture and the submitted report are tracked.
+# Other local material (specs, PDFs, notes) stays untracked.
 docs/*
+!docs/*.md
+!docs/experiments/
+!docs/design/
 !docs/architecture/
 !docs/submission/
+docs/CONTEXT.md
+docs/PLAN.md
+docs/CSE457*
+# Legacy local notes/audio (tracked experiment reports moved to docs/experiments/)
+document/
 data/
 results/*
 !results/experiments.csv
+
+# Local agent instruction files
+AGENTS.md
+CLAUDE.md
