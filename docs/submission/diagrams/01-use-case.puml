@@ -19,7 +19,7 @@ actor "Người sử dụng" as U
 actor "Dịch vụ LLM" as L
 rectangle "Trợ lý biên bản họp tiếng Việt" {
  usecase "US01. Tải bản ghi và\ntheo dõi xử lý" as A
- usecase "US02. Xem transcript\nvà nghe lại" as B
+ usecase "US02. Xem bản chép lời\nvà nghe lại" as B
  usecase "US03. Soát các đoạn\ncần nghe lại" as C
  usecase "US04. Sửa lời và\nngười nói của lượt" as D
  usecase "US05. Đặt tên và\ngộp người nói" as E

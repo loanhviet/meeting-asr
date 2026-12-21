@@ -25,20 +25,20 @@ UI -> API : POST /api/jobs
 API -> S : Lưu tệp, tạo phiên\n(queued)
 API --> UI : 202, mã phiên
 par Xử lý nền
- P -> S : Lấy phiên chờ (running)
- P -> P : M1 chuẩn hóa âm thanh
- P -> P : M2 DiariZen → RTTM
- P -> P : M3 DiCoW theo từng người nói
- P -> P : M4 gộp lượt, M5 chấm độ tin cậy
- P -> P : M6 tạo biên bản (nếu bật LLM)
- P -> S : Lưu kết quả gốc (complete)
+ P -> S : Lấy phiên chờ\n(running)
+ P -> P : 1. Chuẩn hóa âm thanh
+ P -> P : 2. Phân người nói\n(DiariZen) → RTTM
+ P -> P : 3. Phiên âm DiCoW\ntheo từng người nói
+ P -> P : 4. Gộp lượt nói\n5. Đánh dấu lượt cần soát
+ P -> P : 6. Tạo biên bản\n(nếu bật LLM)
+ P -> S : Lưu kết quả gốc\n(complete)
 else Theo dõi tiến trình
  loop Mỗi vài giây
   UI -> API : GET /api/jobs/{id}
-  API --> UI : Bước hiện tại, % và\nthời gian còn lại
+  API --> UI : Bước hiện tại, %,\nthời gian còn lại
  end
 end
 UI -> API : GET /api/jobs/{id}/result
 API -> S : Kết quả gốc + bản sửa
-API --> UI : Transcript, cờ cần soát,\nbiên bản
+API --> UI : Bản chép lời, cờ cần soát,\nbiên bản
 @enduml

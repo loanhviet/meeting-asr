@@ -20,12 +20,12 @@ package "Trợ lý biên bản họp" {
  component "Giao diện web\nNext.js" as UI
  component "API ứng dụng\nFastAPI" as API
  package "Worker xử lý nền" {
-  component "M1\nChuẩn hóa\n16 kHz mono" as M1
-  component "M2\nDiariZen\nphân người nói" as M2
-  component "M3\nDiCoW\nchép lời" as M3
-  component "M4\nGộp lượt nói" as M4
-  component "M5\nĐộ tin cậy,\nđoạn cần soát" as M5
-  component "M6\nBiên bản" as M6
+  component "1. Chuẩn hóa\nâm thanh" as M1
+  component "2. Phân người nói\n(DiariZen)" as M2
+  component "3. Phiên âm\n(DiCoW)" as M3
+  component "4. Gộp lượt nói" as M4
+  component "5. Đánh dấu\nlượt cần soát" as M5
+  component "6. Tạo biên bản" as M6
  }
  database "SQLite\ntrạng thái, bản sửa,\nlịch sử" as DB
  folder "Kho tệp\naudio, kết quả gốc" as FS
@@ -35,13 +35,13 @@ U -- UI
 UI --> API : HTTP/JSON
 API --> DB
 API --> FS
-M1 -> M2
-M2 -> M3 : RTTM →\nmặt nạ STNO
-M3 -> M4
-M4 -> M5
-M5 -> M6
+M1 --> M2
+M2 --> M3 : RTTM →\nmặt nạ STNO
+M3 -right-> M4
+M4 -up-> M5
+M5 -up-> M6
 API ..> M1 : đưa phiên\nvào hàng chờ
-M6 --> L : transcript\nkèm mã lượt
+M6 --> L : bản chép lời\nkèm mã lượt
 API --> L : hỏi đáp
 M6 --> DB
 @enduml

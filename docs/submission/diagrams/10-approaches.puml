@@ -1,0 +1,41 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam dpi 160
+skinparam ArrowColor #334155
+skinparam packageBackgroundColor #FFFFFF
+skinparam classBackgroundColor #F8FAFC
+skinparam componentBackgroundColor #F8FAFC
+skinparam usecaseBackgroundColor #F8FAFC
+skinparam activityBackgroundColor #F8FAFC
+skinparam noteBackgroundColor #FFFFFF
+skinparam sequenceMessageAlign center
+hide empty members
+left to right direction
+rectangle "Hướng 2: nhận dạng có điều kiện theo người nói — hệ chính" {
+ file "Âm thanh\ncuộc họp" as A2
+ component "DiariZen\nWavLM + Conformer\n+ phân cụm" as D2
+ component "Mặt nạ STNO\ncho người s_k" as M2
+ component "DiCoW\nWhisper + FDDT" as R2
+ file "Lời của\nngười s_k" as O2
+ A2 --> D2
+ D2 --> M2 : RTTM
+ M2 --> R2
+ A2 --> R2
+ R2 --> O2
+}
+rectangle "Hướng 1: cắt đoạn rồi nhận dạng — hệ đối chứng" {
+ file "Âm thanh\ncuộc họp" as A1
+ component "Phân người nói\nECAPA + AHC\nhoặc pyannote" as D1
+ component "Cắt đoạn\ntheo nhãn" as C1
+ component "PhoWhisper\ntừng đoạn" as R1
+ file "Lời theo\nngười nói" as O1
+ A1 --> D1
+ D1 --> C1 : RTTM
+ C1 --> R1 : đoạn của\nmỗi người
+ R1 --> O1
+}
+@enduml

@@ -88,16 +88,60 @@ def page_number(section, fmt):
     num.set(qn('w:start'), '1')
 
 
-def text(p, value):
-    # Only simple emphasis is needed by this deliberately plain outline.
-    p.add_run(value.replace('**', '').replace('`', ''))
+# A lone letter with _x / _{xy} (and optional ^y) is a math symbol in prose: s_dur, T_FA, W_c^l.
+SYMBOL = re.compile(r'(?<![A-Za-z])([A-Za-z\u0370-\u03ff\U0001d4af])_(\{[^}]*\}|[A-Za-z0-9]+)(?:\^(\{[^}]*\}|[A-Za-z0-9]+))?')
+
+
+def text(p, value, size=None, bold=False):
+    # Markdown subset: **bold**, inline $latex$ (native Word equation), letter_sub symbols.
+    def run(value, bold, script=None):
+        if not value:
+            return
+        r = p.add_run(value)
+        r.bold = bold or None
+        r.italic = emph or None
+        if size:
+            r.font.name, r.font.size = 'Times New Roman', Pt(size)
+        if script:
+            setattr(r.font, script, True)
+    strong, emph = bold, False
+    for chunk in re.split(r'(\*\*|\*|\$[^$]+\$)', value.replace('`', '')):
+        if chunk == '**':
+            strong = not strong
+        elif chunk == '*':
+            emph = not emph
+        elif len(chunk) > 2 and chunk[0] == chunk[-1] == '$':
+            p._p.append(omml(chunk[1:-1]))
+        else:
+            pos = 0
+            for m in SYMBOL.finditer(chunk):
+                run(chunk[pos:m.start()] + m[1], strong)
+                run(m[2].strip('{}'), strong, 'subscript')
+                if m[3]:
+                    run(m[3].strip('{}'), strong, 'superscript')
+                pos = m.end()
+            run(chunk[pos:], strong)
 
 
 PANDOC = PROJECT / '.cache/submission-tools/pandoc/pypandoc/files/pandoc'
 MATH_NS = 'http://schemas.openxmlformats.org/officeDocument/2006/math'
 
 
-def equation(doc, latex, number):
+FIT = ROOT / 'tools' / 'figure_fit.json'
+
+
+def max_height(relative):
+    # Tall flow diagrams may use most of a page; charts and the use case stay compact.
+    # figure_fit.json (written by reflow_floats.py) shrinks a figure to fit a page gap.
+    fit = json.loads(FIT.read_text()) if FIT.exists() else {}
+    stem = Path(relative).stem
+    default = (20.5 if stem in ('02-activity', '05-sequence-processing')
+               else 14 if stem in ('3-2-luong-su-dung', '1-3-dicow-bai-bao')
+               else 12.5 if relative.startswith('figures/') or stem == '01-use-case' else 16.8)
+    return fit.get(relative, default)
+
+
+def omml(latex):
     # Pandoc turns LaTeX into a native Word equation (OMML); keep it editable in Word.
     import tempfile
     import zipfile
@@ -105,10 +149,15 @@ def equation(doc, latex, number):
     with tempfile.TemporaryDirectory() as tmp:
         out = Path(tmp) / 'eq.docx'
         subprocess.run([str(PANDOC), '-f', 'markdown', '-o', str(out)],
-                       input=f'$${latex}$$', text=True, check=True)
+                       input=f'${latex}$', text=True, check=True)
         xml = etree.fromstring(zipfile.ZipFile(out).read('word/document.xml'))
     math = xml.find(f'.//{{{MATH_NS}}}oMath')
     assert math is not None, f'pandoc produced no equation for {latex!r}'
+    return math
+
+
+def equation(doc, latex, number):
+    math = omml(latex)
     p = doc.add_paragraph(style='Content')
     p.paragraph_format.alignment = WD_ALIGN_PARAGRAPH.LEFT
     stops = p.paragraph_format.tab_stops
@@ -146,6 +195,8 @@ def make_document(template, source_stem=STEM, standalone_chapter=False, cover_ti
         section.left_margin, section.right_margin = Cm(3), Cm(2)
         section.footer_distance = Cm(0.5)
         section.different_first_page_header_footer = False
+        for border in section._sectPr.findall(qn('w:pgBorders')):  # only the cover has a frame
+            section._sectPr.remove(border)
     setup(doc.sections[0])
     for name in ('Normal', 'Content', 'Heading 1', 'Heading 2', 'Heading 3', 'Heading 4', 'Caption', 'Bullet'):
         style = doc.styles[name]
@@ -164,6 +215,7 @@ def make_document(template, source_stem=STEM, standalone_chapter=False, cover_ti
         style.paragraph_format.line_spacing = 1
         style.paragraph_format.space_before, style.paragraph_format.space_after = Pt(before), Pt(after)
         style.paragraph_format.keep_with_next = True
+        style.paragraph_format.left_indent = Cm(0)
     cap = doc.styles['Caption']
     cap.font.size, cap.font.italic = Pt(12), True
     cap.paragraph_format.line_spacing = 1
@@ -192,22 +244,53 @@ def make_document(template, source_stem=STEM, standalone_chapter=False, cover_ti
         part.is_linked_to_previous = False
         for item in list(part._element):
             part._element.remove(item)
-    for value, size, bold, before in [
-        ('TRƯỜNG ĐẠI HỌC THỦY LỢI', 14, True, 12),
-        ('ĐỒ ÁN CUỐI KỲ — CSE457', 14, True, 42),
-        ('TRỢ LÝ BIÊN BẢN HỌP TIẾNG VIỆT', 18, True, 30),
-        ('Phân người nói, phiên âm và đánh dấu đoạn cần soát', 14, False, 6),
-        (cover_title or ('CHƯƠNG 3. PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG' if standalone_chapter else 'KHUNG ĐỀ CƯƠNG VÀ SƠ ĐỒ PHÂN TÍCH THIẾT KẾ'), 14, True, 24),
-        ('NHÓM SINH VIÊN THỰC HIỆN', 13, True, 30),
-        *[(f'{member["name"]} — MSSV: {member["student_id"]}', 13, False, 6) for member in TEAM['members']],
-        *([] if standalone_chapter else [('Giảng viên hướng dẫn: [Bổ sung]', 13, False, 8)]),
-        ('HÀ NỘI, NĂM 2026', 13, False, 70),
-    ]:
+    # Main cover after the school template: ministry, school, logo, authors, title, kind, place/year,
+    # inside a double page border.
+    borders = OxmlElement('w:pgBorders')
+    borders.set(qn('w:offsetFrom'), 'page')
+    for side in ('top', 'left', 'bottom', 'right'):
+        edge = OxmlElement(f'w:{side}')
+        edge.set(qn('w:val'), 'thinThickSmallGap')
+        edge.set(qn('w:sz'), '24')
+        edge.set(qn('w:space'), '24')
+        edge.set(qn('w:color'), '1F3864')
+        borders.append(edge)
+    cover._sectPr.append(borders)
+
+    def line(value, size, bold=False, before=0, italic=False, align=WD_ALIGN_PARAGRAPH.CENTER, indent=0):
         p = doc.add_paragraph()
-        p.alignment = WD_ALIGN_PARAGRAPH.CENTER
+        p.alignment = align
         p.paragraph_format.space_before = Pt(before)
+        p.paragraph_format.space_after = Pt(0)
+        p.paragraph_format.line_spacing = 1.15
+        p.paragraph_format.left_indent = Cm(indent)
         run = p.add_run(value)
-        run.font.name, run.font.size, run.font.bold = 'Times New Roman', Pt(size), bold
+        run.font.name, run.font.size, run.font.bold, run.font.italic = 'Times New Roman', Pt(size), bold, italic
+        return p
+
+    names = ' – '.join(member['name'].upper() for member in TEAM['members'])
+    ministries = line('', 13, True, align=WD_ALIGN_PARAGRAPH.LEFT)
+    stops = ministries.paragraph_format.tab_stops
+    stops.add_tab_stop(Cm(3.9), WD_TAB_ALIGNMENT.CENTER)
+    stops.add_tab_stop(Cm(12.1), WD_TAB_ALIGNMENT.CENTER)
+    run = ministries.add_run('\tBỘ GIÁO DỤC VÀ ĐÀO TẠO\tBỘ NÔNG NGHIỆP VÀ MÔI TRƯỜNG')
+    run.font.name, run.font.size, run.font.bold = 'Times New Roman', Pt(13), True
+    line('TRƯỜNG ĐẠI HỌC THỦY LỢI', 14, True)
+    logo = line('', 12, before=24)
+    logo.add_run().add_picture(str(ROOT / 'figures/logo-tlu.png'), width=Cm(4.6))
+    line(names, 14, before=30)
+    line('XÂY DỰNG HỆ THỐNG PHIÊN ÂM CUỘC HỌP\nTIẾNG VIỆT THEO NGƯỜI NÓI\nSỬ DỤNG MÔ HÌNH DiCoW', 18, True, before=48)
+    line(cover_title or ('CHƯƠNG 3. PHÂN TÍCH VÀ THIẾT KẾ HỆ THỐNG' if standalone_chapter
+                         else 'KHUNG ĐỀ CƯƠNG VÀ SƠ ĐỒ PHÂN TÍCH THIẾT KẾ'), 14, True, before=48)
+    line('HỌC PHẦN: XỬ LÝ ÂM THANH VÀ TIẾNG NÓI', 14, before=4)
+    if not standalone_chapter:
+        line('Giảng viên hướng dẫn:  TS. Nguyễn Trịnh Đông', 13, before=48,
+             align=WD_ALIGN_PARAGRAPH.LEFT, indent=3.2)
+    line('Sinh viên thực hiện:' if len(TEAM['members']) == 1 else 'Nhóm sinh viên thực hiện:', 13, before=6,
+         align=WD_ALIGN_PARAGRAPH.LEFT, indent=3.2)
+    for member in TEAM['members']:
+        line(f'{member["name"]}  –  MSSV: {member["student_id"]}', 13, align=WD_ALIGN_PARAGRAPH.LEFT, indent=4.2)
+    line('HÀ NỘI, NĂM 2026', 14, True, before=96)
 
     front = doc.add_section(WD_SECTION_START.NEW_PAGE)
     setup(front)
@@ -219,6 +302,15 @@ def make_document(template, source_stem=STEM, standalone_chapter=False, cover_ti
         doc.add_paragraph('Khi hoàn thiện phần đầu: bổ sung bìa phụ nếu cần, lời cam đoan, lời cảm ơn và nhiệm vụ đồ án nếu môn học yêu cầu. Chỉ đưa thông tin đã xác nhận; không ký hoặc điền thay người hướng dẫn.', 'Content')
         doc.add_paragraph('Định dạng áp dụng: A4; lề trên/dưới 2,5 cm, trái 3 cm, phải 2 cm; nội dung Times New Roman 13, giãn dòng 1,5; hình đánh số theo chương và có chú thích bên dưới. Phần đầu dùng số La Mã, nội dung bắt đầu lại từ trang 1.', 'Content')
         doc.add_page_break()
+    if cover_title:
+        doc.add_paragraph('LỜI CẢM ƠN', 'Front Title')
+        doc.add_paragraph('Em xin chân thành cảm ơn TS. Nguyễn Trịnh Đông, giảng viên học phần Xử lý âm thanh và tiếng nói, đã tận tình giảng dạy, định hướng và góp ý cho em trong suốt quá trình thực hiện bài tập lớn. Những kiến thức về xử lý tín hiệu và nhận dạng tiếng nói từ học phần là nền tảng để em hoàn thành đề tài này.', 'Content')
+        doc.add_paragraph('Em cũng xin cảm ơn Khoa Công nghệ thông tin, Trường Đại học Thủy lợi đã tạo điều kiện học tập.', 'Content')
+        doc.add_paragraph('Do thời gian và kiến thức còn hạn chế, bài tập lớn không tránh khỏi thiếu sót. Em rất mong nhận được ý kiến đóng góp của thầy cô để hoàn thiện hơn.', 'Content')
+        for value in ('Sinh viên thực hiện', TEAM['members'][0]['name']):
+            p = doc.add_paragraph(value, 'Content')
+            p.alignment = WD_ALIGN_PARAGRAPH.RIGHT
+        doc.add_page_break()
     doc.add_paragraph('MỤC LỤC', 'Front Title')
     field(doc.add_paragraph(), ' TOC \\o "1-3" \\h \\z \\u ')
     doc.add_page_break()
@@ -226,9 +318,26 @@ def make_document(template, source_stem=STEM, standalone_chapter=False, cover_ti
     field(doc.add_paragraph(), ' TOC \\h \\z \\t "Caption,1" ')
     doc.add_paragraph('DANH MỤC BẢNG BIỂU', 'Front Title')
     field(doc.add_paragraph(), ' TOC \\h \\z \\t "Table Caption,1" ')
-    doc.add_paragraph('DANH MỤC TỪ VIẾT TẮT', 'Front Title')
-    for value in ['API: Giao diện lập trình ứng dụng.', 'ASR: Nhận dạng tiếng nói tự động.', 'cpWER: Tỷ lệ lỗi từ sau khi ghép và hoán vị nhãn người nói.', 'DER: Tỷ lệ lỗi phân người nói.', 'LLM: Mô hình ngôn ngữ lớn.', 'RTF: Tỷ số thời gian xử lý trên thời lượng âm thanh.', 'SNR: Tỷ số tín hiệu trên nhiễu.', 'WER: Tỷ lệ lỗi từ.']:
-        doc.add_paragraph(value, 'Normal')
+    doc.add_page_break()
+    doc.add_paragraph('DANH MỤC CÁC TỪ VIẾT TẮT VÀ GIẢI THÍCH CÁC THUẬT NGỮ', 'Front Title')
+    used = (ROOT / f'{source_stem}.md').read_text()
+    terms = sorted((v.split(': ', 1) for v in ['AHC: Phân cụm phân cấp gộp (Agglomerative Hierarchical Clustering).', 'API: Giao diện lập trình ứng dụng (Application Programming Interface).', 'ASR: Nhận dạng tiếng nói tự động (Automatic Speech Recognition).', 'CPU: Bộ xử lý trung tâm.', 'cpWER: Tỷ lệ lỗi từ sau khi ghép lời theo người nói và hoán vị nhãn tối ưu.', 'CR: Tỷ số nén văn bản (Compression Ratio), dùng phát hiện lặp.', 'CTC: Phân loại thời gian kết nối (Connectionist Temporal Classification).', 'DCT: Biến đổi cosine rời rạc.', 'DER: Tỷ lệ lỗi phân người nói (Diarization Error Rate).', 'DiCoW: Whisper có điều kiện theo phân người nói (Diarization-Conditioned Whisper).', 'DTW: So khớp thời gian động (Dynamic Time Warping).', 'EEND: Phân người nói đầu cuối bằng mạng nơ-ron (End-to-End Neural Diarization).', 'EER: Tỷ lệ lỗi cân bằng (Equal Error Rate).', 'FAR: Tỷ lệ chấp nhận nhầm (False Acceptance Rate).', 'FDDT: Biến đổi phụ thuộc phân người nói theo khung (Frame-level Diarization-Dependent Transformation).', 'FRR: Tỷ lệ từ chối nhầm (False Rejection Rate).', 'GMM: Mô hình hỗn hợp Gauss (Gaussian Mixture Model).', 'GPU: Bộ xử lý đồ họa.', 'HMM: Mô hình Markov ẩn (Hidden Markov Model).', 'HTTP: Giao thức truyền siêu văn bản.', 'ICA: Phân tích thành phần độc lập (Independent Component Analysis).', 'JSON: Định dạng dữ liệu JavaScript Object Notation.', 'LLM: Mô hình ngôn ngữ lớn (Large Language Model).', 'LUFS: Đơn vị đo độ to âm thanh theo chuẩn EBU R 128.', 'MFCC: Hệ số cepstral trên thang Mel (Mel-Frequency Cepstral Coefficients).', 'RQ: Câu hỏi nghiên cứu (Research Question).', 'RTF: Tỷ số thời gian xử lý trên thời lượng âm thanh (Real-Time Factor).', 'RTTM: Định dạng tệp ghi khoảng thời gian nói của từng người.', 'SNR: Tỷ số tín hiệu trên nhiễu (Signal-to-Noise Ratio).', 'SRT: Định dạng tệp phụ đề có mốc thời gian.', 'STFT: Biến đổi Fourier thời gian ngắn (Short-Time Fourier Transform).', 'STNO: Mặt nạ bốn trạng thái im lặng, người mục tiêu, người khác, nói chồng (Silence, Target, Non-target, Overlap).', 'tcpWER: Tỷ lệ lỗi từ ghép theo người nói có ràng buộc thời gian.', 'TDNN: Mạng nơ-ron trễ thời gian (Time-Delay Neural Network).', 'TS-ASR: Nhận dạng tiếng nói theo người nói mục tiêu (Target-Speaker ASR).', 'TTS: Tổng hợp tiếng nói từ văn bản (Text-to-Speech).', 'US: Câu chuyện người dùng (User Story).', 'VAD: Phát hiện tiếng nói (Voice Activity Detection).', 'WER: Tỷ lệ lỗi từ (Word Error Rate).'] if re.search(rf'(?<![\w-]){re.escape(v.split(":")[0])}(?![\w-])', used)), key=lambda kv: kv[0].casefold())
+    table = doc.add_table(rows=0, cols=2)
+    table.style = 'Table Grid'
+    table.autofit = False
+    for column, width in zip(table.columns, (Cm(3), Cm(13))):
+        column.width = width
+    for n, (term, meaning) in enumerate([('Từ viết tắt', 'Giải thích')] + terms):
+        row = table.add_row()
+        row._tr.get_or_add_trPr().append(OxmlElement('w:cantSplit'))
+        if n == 0:
+            row._tr.get_or_add_trPr().append(OxmlElement('w:tblHeader'))
+        for cell, value, width in zip(row.cells, (term, meaning.rstrip('.')), (Cm(3), Cm(13))):
+            cell.width = width
+            p = cell.paragraphs[0]
+            p.paragraph_format.line_spacing = 1
+            p.paragraph_format.space_before = p.paragraph_format.space_after = Pt(3)
+            text(p, value, size=12, bold=n == 0)
 
     content = doc.add_section(WD_SECTION_START.NEW_PAGE)
     setup(content)
@@ -249,23 +358,29 @@ def make_document(template, source_stem=STEM, standalone_chapter=False, cover_ti
                 i += 1
             table = doc.add_table(rows=0, cols=len(rows[0]))
             table.style = 'Table Grid'
+            table.autofit = False
+            # Column width follows content length (ID columns narrow, text columns wide).
+            weights = [min(max(max(len(r[c]) for r in rows), 9), 45) for c in range(len(rows[0]))]
+            widths = [Cm(16 * w / sum(weights)) for w in weights]
+            for column, width in zip(table.columns, widths):
+                column.width = width
             for n, values in enumerate(rows):
                 row = table.add_row()
-                for cell, value in zip(row.cells, values):
+                for cell, value, width in zip(row.cells, values, widths):
+                    cell.width = width
                     p = cell.paragraphs[0]
                     p.paragraph_format.line_spacing = 1
                     p.paragraph_format.space_before = p.paragraph_format.space_after = Pt(3)
                     if standalone_chapter or cover_title:
-                        p.paragraph_format.keep_with_next = n < len(rows) - 1
-                    run = p.add_run(value)
-                    run.font.name, run.font.size, run.bold = 'Times New Roman', Pt(10), n == 0
+                        p.paragraph_format.keep_with_next = n < len(rows) - 1 and (len(rows) <= 8 or n < 2)
+                    text(p, value, size=10, bold=n == 0)
                 prop = row._tr.get_or_add_trPr()
                 prop.append(OxmlElement('w:cantSplit'))
                 if n == 0:
                     prop.append(OxmlElement('w:tblHeader'))
             continue
         image = re.fullmatch(r'!\[(.*?)\]\((.*?)\)', line)
-        math = re.fullmatch(r'\$\$(.+)\$\$\s*(?:\((\d+\.\d+)\))?', line)
+        math = re.fullmatch(r"\$\$(.+)\$\$\s*(?:\((\d+-\d+)\))?", line)
         if math:
             equation(doc, *math.groups())
         elif image:
@@ -273,8 +388,8 @@ def make_document(template, source_stem=STEM, standalone_chapter=False, cover_ti
             path = ROOT / relative
             with Image.open(path) as pic:
                 width, height = pic.size
-            max_height = 20.5 if path.stem in ('02-activity', '05-sequence-processing') else 16.8
-            scale = min(16 / width, max_height / height)
+            limit = max_height(relative)
+            scale = min(16 / width, limit / height)
             p = doc.add_paragraph()
             p.alignment = WD_ALIGN_PARAGRAPH.CENTER
             p.paragraph_format.keep_with_next = True
@@ -318,7 +433,7 @@ def make_document(template, source_stem=STEM, standalone_chapter=False, cover_ti
         i += 1
     doc.core_properties.title = (cover_title.capitalize() if cover_title else 'Chương 3. Phân tích và thiết kế hệ thống' if standalone_chapter else 'Khung đề cương') + ' — Trợ lý biên bản họp tiếng Việt'
     doc.core_properties.author = '; '.join(member['name'] for member in TEAM['members'])
-    doc.core_properties.subject = 'CSE457 — Phân tích và thiết kế hệ thống'
+    doc.core_properties.subject = 'Xử lý âm thanh và tiếng nói'
     path = ROOT / f'{source_stem}.docx'
     doc.save(path)
     return path
@@ -331,7 +446,7 @@ if __name__ == '__main__':
     parser.add_argument('--reuse-diagrams', action='store_true', help='Reuse exports only if all 24 source/export hashes match the previous successful build')
     args = parser.parse_args()
     sources = sorted((ROOT / 'diagrams').glob('*.puml'))
-    assert len(sources) == 9, 'Expected exactly the nine approved diagrams'
+    assert len(sources) == 10, 'Expected exactly the ten approved diagrams'
     if args.reuse_diagrams:
         previous = json.loads((ROOT / 'build-provenance.json').read_text())['diagrams']
         assert len(previous) == 24 and all(sha(ROOT / name) == digest for name, digest in previous.items()), 'Diagram sources/exports changed; render them again without --reuse-diagrams'

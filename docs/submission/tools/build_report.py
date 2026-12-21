@@ -1,4 +1,4 @@
-"""Assemble chapters 1-5 into the full report and publish Word + PDF with the TLU template."""
+"""Assemble Mở đầu, chapters 1-3 and Kết luận into the full report; publish Word + PDF with the TLU template."""
 import re
 import subprocess
 
@@ -6,9 +6,11 @@ from build import DEFAULT_TEMPLATE, ROOT, make_document
 
 STEM = 'BAO_CAO_DO_AN'
 SOURCES = [
-    '02_CHUONG_1_2_TONG_QUAN_CO_SO.md',
-    '01_CHUONG_3_PHAN_TICH_THIET_KE_HE_THONG.md',
-    '03_CHUONG_4_5_TRIEN_KHAI_DANH_GIA_KET_LUAN.md',
+    'MO_DAU.md',
+    'CHUONG_1_CO_SO_LY_THUYET.md',
+    'CHUONG_2_GIAI_PHAP.md',
+    'CHUONG_3_THIET_KE_THU_NGHIEM.md',
+    'KET_LUAN.md',
 ]
 REFERENCES = '# TÀI LIỆU THAM KHẢO'
 
@@ -21,8 +23,8 @@ for name in SOURCES:
 assert references.strip(), 'reference list missing'
 (ROOT / f'{STEM}.md').write_text('\n\n'.join(body + [REFERENCES + references.rstrip()]) + '\n')
 headings = re.findall(r'^# (.*)$', (ROOT / f'{STEM}.md').read_text(), re.M)
-assert headings[:5] == [f'CHƯƠNG {i}' + h.split(f'CHƯƠNG {i}', 1)[1] for i, h in enumerate(headings[:5], 1)], headings
-path = make_document(DEFAULT_TEMPLATE, source_stem=STEM, cover_title='BÁO CÁO ĐỒ ÁN')
+assert [h.split('.')[0] for h in headings] == ['MỞ ĐẦU', 'CHƯƠNG 1', 'CHƯƠNG 2', 'CHƯƠNG 3', 'KẾT LUẬN VÀ HƯỚNG PHÁT TRIỂN', 'TÀI LIỆU THAM KHẢO'], headings
+path = make_document(DEFAULT_TEMPLATE, source_stem=STEM, cover_title='BÁO CÁO BÀI TẬP LỚN MÔN HỌC')
 subprocess.run(['/usr/bin/python3', str(ROOT / 'tools/update_office.py'), str(path)], check=True, timeout=300)
 pdf = path.with_suffix('.pdf')
 info = subprocess.run(['pdfinfo', str(pdf)], capture_output=True, text=True, check=True).stdout

@@ -30,7 +30,7 @@ endif
 if (Đã bật LLM?) then (Có)
  :Tạo biên bản có dẫn chứng;
 else (Không)
- :Chỉ có transcript;
+ :Chỉ có bản chép lời;
 endif
 :Nghe thử từng giọng, đặt tên\nvà gộp người nói bị tách;
 while (Còn đoạn cần nghe lại?) is (Có)
@@ -41,7 +41,7 @@ while (Còn đoạn cần nghe lại?) is (Có)
   :Sửa lời hoặc người nói;
  endif
 endwhile (Không)
-if (Transcript đã đổi sau khi tạo biên bản?) then (Có)
+if (Bản chép lời đã đổi sau khi tạo biên bản?) then (Có)
  :Tạo lại biên bản\ntừ bản đã sửa;
 else (Không)
 endif
