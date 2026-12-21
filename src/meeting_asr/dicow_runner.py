@@ -31,6 +31,42 @@ def runtime_information():
     }
 
 
+def segment_logprobs(segments, first_special):
+    """Per generated segment: mean and min log-probability of its text tokens.
+
+    Each long-form segment keeps the window output it was sliced from ("result"), whose
+    "scores" align one-to-one with that window's generated "sequences".
+    """
+    import torch
+
+    offsets, out = {}, []
+    for segment in segments:
+        result = segment.get("result")
+        tokens = segment["tokens"].tolist()
+        entry = {
+            "start": float(segment["start"]),
+            "end": float(segment["end"]),
+            "avg_logprob": None,
+            "min_logprob": None,
+        }
+        if isinstance(result, dict) and result.get("scores"):
+            sequence = result["sequences"].tolist()
+            position = offsets.get(id(result), 0)
+            if sequence[position : position + len(tokens)] == tokens:
+                offsets[id(result)] = position + len(tokens)
+                values = [
+                    torch.log_softmax(result["scores"][position + i].float(), -1)[token].item()
+                    for i, token in enumerate(tokens)
+                    if token < first_special
+                ]
+                values = [v for v in values if v > float("-inf")]
+                if values:
+                    entry["avg_logprob"] = sum(values) / len(values)
+                    entry["min_logprob"] = min(values)
+        out.append(entry)
+    return out
+
+
 def event(stage, progress):
     print("MEETING_DICOW_EVENT " + json.dumps({"stage": stage, "progress": progress}), flush=True)
 
@@ -149,9 +185,27 @@ def run(request):
     )
     timestamped = []
     raw_outputs = []
+    segment_scores = []
+    logprob_fallbacks = []
+    # Capture long-form segments (with window scores) before the author code flattens them.
+    # ponytail: audio <= 30 s takes the short-form path and gets no logprobs; beams > 1 skip too.
+    captured = []
+    flatten = model._fix_timestamps_from_segmentation
+
+    def capture(output):
+        captured.append(output["segments"][0])
+        return flatten(output)
+
+    model._fix_timestamps_from_segmentation = capture
+    first_special = tokenizer.eos_token_id
+    score_kwargs = (
+        {"logprob_threshold": -1e9, "temperature": 0.0} if request["num_beams"] == 1 else {}
+    )
     if speakers:
         samples = next(pipeline.preprocess(request["audio"]))
-        for index, speaker in enumerate(speakers):
+
+        def decode(index, extra):
+            # _forward pops keys from its input, so every attempt needs a fresh target dict.
             target = {
                 key: value[index : index + 1].to(device=device, dtype=dtype)
                 if torch.is_tensor(value) and key in {"input_features", "stno_mask"}
@@ -161,7 +215,7 @@ def run(request):
                 for key, value in samples.items()
             }
             with torch.inference_mode():
-                decoded = pipeline._forward(
+                return pipeline._forward(
                     target,
                     return_timestamps=True,
                     language=request["language"],
@@ -174,12 +228,27 @@ def run(request):
                         if request.get("no_repeat_ngram_size")
                         else {}
                     ),
+                    **extra,
                 )
+
+        for index, speaker in enumerate(speakers):
+            try:
+                decoded = decode(index, score_kwargs)
+            except IndexError:
+                # transformers 4.42 indexes an empty sequence when a non-final window decodes to
+                # EOS only with scores requested; decode this target again without logprobs.
+                captured.clear()
+                decoded = decode(index, {})
+                logprob_fallbacks.append(speaker)
             text = tokenizer.batch_decode(
                 decoded["tokens"], decode_with_timestamps=True, skip_special_tokens=True
             )[0]
             raw_outputs.append(text)
             timestamped.append(pipeline.postprocess_text(text))
+            segment_scores.append(
+                segment_logprobs(captured.pop(), first_special) if captured else []
+            )
+            captured.clear()
             del decoded
     revisions = {
         "author_commit": request["author_commit"],
@@ -198,6 +267,7 @@ def run(request):
         "num_beams": request["num_beams"],
         "ctc_weight": request["ctc_weight"],
         "no_repeat_ngram_size": request.get("no_repeat_ngram_size", 0),
+        "logprob_fallback_speakers": logprob_fallbacks,
         "target_batch_size": 1,
         "diarization_elapsed_sec": diarization_elapsed,
         "asr_elapsed_sec": time.perf_counter() - asr_started,
@@ -218,6 +288,7 @@ def run(request):
                 "segments": segments,
                 "timestamped_outputs": timestamped,
                 "raw_outputs": raw_outputs,
+                "segment_scores": segment_scores,
                 "provenance": revisions,
             },
             ensure_ascii=False,

@@ -42,9 +42,10 @@ def normalized_signals(utterance: Utterance, margin_ref=None) -> dict:
         if asr.compression_ratio
         else (1.0 if asr.compression_ratio == 0 else None),
         "ovl": 1 - diar.overlap_ratio if diar else None,
+        # Cascaded ECAPA has a clustering margin; DiCoW has STNO target activity instead.
         "spk": clip(diar.cluster_margin / margin_ref)
         if diar and diar.cluster_margin is not None and margin_ref
-        else None,
+        else (diar.target_ratio if diar else None),
         "dur": clip(utterance.duration / 1.5),
     }
 

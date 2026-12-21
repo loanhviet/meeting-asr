@@ -1,0 +1,317 @@
+[
+  {
+    "number": 1,
+    "stem": "01-use-case-diagram",
+    "title": "Use Case Diagram",
+    "type": "UML Use Case",
+    "explanation": "Xác định hai nhóm người dùng theo cách sử dụng: người soát biên bản trên web và người vận hành nghiên cứu bằng CLI. Đây là vai trò nghiệp vụ, không phải các quyền được cấp trong ứng dụng.",
+    "refs": [
+      "src/meeting_asr/api.py",
+      "src/meeting_asr/cli.py",
+      "src/meeting_asr/correction.py",
+      "web/components/MeetingApp.tsx"
+    ],
+    "source": "diagrams/plantuml/01-use-case-diagram.puml",
+    "svg": "diagrams/svg/01-use-case-diagram.svg",
+    "png": "diagrams/png/01-use-case-diagram.png",
+    "page": "views/01-use-case-diagram.md",
+    "notes": ""
+  },
+  {
+    "number": 2,
+    "stem": "02-activity-meeting-processing",
+    "title": "Meeting Processing Activity Diagram",
+    "type": "UML Activity",
+    "explanation": "Mô tả hoạt động từ tiếp nhận file đến xử lý nền và hiển thị kết quả. Lỗi LLM thuộc nhóm được bắt trong pipeline chỉ ghi nhận lỗi tóm tắt; các ngoại lệ khác có thể làm job thất bại.",
+    "refs": [
+      "src/meeting_asr/api.py",
+      "src/meeting_asr/jobs.py",
+      "src/meeting_asr/pipeline.py"
+    ],
+    "source": "diagrams/plantuml/02-activity-meeting-processing.puml",
+    "svg": "diagrams/svg/02-activity-meeting-processing.svg",
+    "png": "diagrams/png/02-activity-meeting-processing.png",
+    "page": "views/02-activity-meeting-processing.md",
+    "notes": "Đây là nhánh `kind=pipeline`. Job tạo lại biên bản chỉ chạy M6, được mô tả ở sơ đồ 08 và 14. Các artifact RTTM/transcript được ghi sớm hơn minutes.json. Nhóm M6 được bắt: ValueError, RuntimeError, KeyError, TypeError; không phải mọi Exception."
+  },
+  {
+    "number": 3,
+    "stem": "03-system-context-diagram",
+    "title": "System Context Diagram",
+    "type": "C4 Level 1",
+    "explanation": "Đặt toàn bộ ứng dụng trong một ranh giới và chỉ thể hiện người dùng cùng các hệ thống phụ thuộc bên ngoài. SQLite và filesystem thuộc nội bộ giải pháp, không phải dịch vụ ngoài.",
+    "refs": [
+      "src/meeting_asr/api.py",
+      "src/meeting_asr/cli.py",
+      "src/meeting_asr/dicow_runner.py",
+      "src/meeting_asr/summarize.py"
+    ],
+    "source": "diagrams/mermaid/03-system-context-diagram.mmd",
+    "svg": "diagrams/svg/03-system-context-diagram.svg",
+    "png": "diagrams/png/03-system-context-diagram.png",
+    "page": "views/03-system-context-diagram.md",
+    "notes": " C4 được biểu diễn bằng Mermaid flowchart với vai trò Person, Software System, Container và Data Store ghi rõ; đây không phải sơ đồ UML."
+  },
+  {
+    "number": 4,
+    "stem": "04-container-diagram",
+    "title": "Container Diagram",
+    "type": "C4 Level 2",
+    "explanation": "Thể hiện các ứng dụng và kho dữ liệu ở mức C4 container. Container ở C4 là đơn vị ứng dụng hoặc kho dữ liệu; không đồng nghĩa với một Docker service. Worker và subprocess DiCoW được triển khai bên trong backend, không phải dịch vụ mạng độc lập.",
+    "refs": [
+      "compose.yaml",
+      "web/next.config.ts",
+      "web/lib/api.ts",
+      "src/meeting_asr/api.py",
+      "src/meeting_asr/jobs.py",
+      "src/meeting_asr/cli.py"
+    ],
+    "source": "diagrams/mermaid/04-container-diagram.mmd",
+    "svg": "diagrams/svg/04-container-diagram.svg",
+    "png": "diagrams/png/04-container-diagram.png",
+    "page": "views/04-container-diagram.md",
+    "notes": "Phạm vi sơ đồ là nội bộ; phụ thuộc Hugging Face/LLM xem sơ đồ 03, các lời gọi chi tiết xem sơ đồ 05. Local theo web/.env.example gọi trực tiếp API :8000; Compose đặt NEXT_PUBLIC_API_URL rỗng để dùng rewrite cùng origin. C4 được biểu diễn bằng Mermaid flowchart với vai trò Person, Software System, Container và Data Store ghi rõ; đây không phải sơ đồ UML."
+  },
+  {
+    "number": 5,
+    "stem": "05-component-backend",
+    "title": "Backend Component Diagram",
+    "type": "UML Component",
+    "explanation": "Phân chia trách nhiệm backend và hướng gọi giữa các thành phần. AskMeeting chạy trong request API; JobWorker chỉ điều phối pipeline hoặc tạo lại biên bản. DiCoW runner là tiến trình con trong cùng môi trường triển khai backend.",
+    "refs": [
+      "src/meeting_asr/api.py",
+      "src/meeting_asr/jobs.py",
+      "src/meeting_asr/pipeline.py",
+      "src/meeting_asr/ask.py",
+      "src/meeting_asr/summarize.py",
+      "src/meeting_asr/dicow.py"
+    ],
+    "source": "diagrams/plantuml/05-component-backend.puml",
+    "svg": "diagrams/svg/05-component-backend.svg",
+    "png": "diagrams/png/05-component-backend.png",
+    "page": "views/05-component-backend.md",
+    "notes": "Các mũi tên nét đứt biểu thị phụ thuộc/lifecycle; mũi tên liền có nhãn biểu thị tương tác thực thi. SQLite và filesystem là tài nguyên; chi tiết triển khai xem 12. Summarizer không được gọi qua API HTTP nội bộ riêng."
+  },
+  {
+    "number": 6,
+    "stem": "06-data-flow-diagram",
+    "title": "Meeting Processing Data Flow Diagram",
+    "type": "DFD Level 1",
+    "explanation": "Phân rã dòng dữ liệu của pipeline upload thành ba tiến trình và hai kho lưu trữ. Mỗi mũi tên mang tên dữ liệu; sơ đồ không dùng mũi tên để mô tả điều kiện hoặc thứ tự điều khiển.",
+    "refs": [
+      "src/meeting_asr/api.py",
+      "src/meeting_asr/jobs.py",
+      "src/meeting_asr/pipeline.py",
+      "src/meeting_asr/ask.py",
+      "src/meeting_asr/export.py"
+    ],
+    "source": "diagrams/mermaid/06-data-flow-diagram.mmd",
+    "svg": "diagrams/svg/06-data-flow-diagram.svg",
+    "png": "diagrams/png/06-data-flow-diagram.png",
+    "page": "views/06-data-flow-diagram.md",
+    "notes": "Ký pháp DFD giản lược: chữ nhật = tác nhân ngoài; khối bo tròn = tiến trình; hình trụ = kho dữ liệu. Phạm vi là job pipeline ban đầu; review, export, regenerate và Q&A xem sơ đồ 08, 09, 15. Cache vật lý được lược khỏi DFD logic và trình bày ở 04/12. LLM là tùy chọn và chỉ nhận văn bản trong luồng này. Kết quả được đọc qua API như sơ đồ 07; không có luồng trực tiếp từ kho dữ liệu tới người dùng."
+  },
+  {
+    "number": 7,
+    "stem": "07-sequence-meeting-processing",
+    "title": "Meeting Processing Sequence Diagram",
+    "type": "UML Sequence",
+    "explanation": "Thể hiện upload trả về trước khi xử lý AI kết thúc và UI poll song song với worker. Mọi phản hồi HTTP đều đi từ backend qua lớp API; SQLite không trả kết quả trực tiếp cho trình duyệt.",
+    "refs": [
+      "src/meeting_asr/api.py",
+      "src/meeting_asr/jobs.py",
+      "src/meeting_asr/pipeline.py",
+      "web/components/MeetingApp.tsx"
+    ],
+    "source": "diagrams/mermaid/07-sequence-meeting-processing.mmd",
+    "svg": "diagrams/svg/07-sequence-meeting-processing.svg",
+    "png": "diagrams/png/07-sequence-meeting-processing.png",
+    "page": "views/07-sequence-meeting-processing.md",
+    "notes": "Sơ đồ mô tả nhánh thành công. UI tiếp tục poll khi job đang được chọn; chỉ nạp lại result ở trạng thái complete/failed khi revision, status hoặc cờ refresh thay đổi. Ngoại lệ và retry xem sơ đồ 14."
+  },
+  {
+    "number": 8,
+    "stem": "08-sequence-ai-summarization",
+    "title": "AI Summarization Sequence Diagram",
+    "type": "UML Sequence",
+    "explanation": "Mô tả tạo lại biên bản trên snapshot transcript đã sửa. Tóm tắt dài được chia phần, kiểm tra JSON và ID nguồn từng phần rồi ghép kết quả xác định; không có lời gọi LLM thứ hai để tóm tắt gộp.",
+    "refs": [
+      "src/meeting_asr/api.py",
+      "src/meeting_asr/jobs.py",
+      "src/meeting_asr/summarize.py",
+      "src/meeting_asr/pipeline.py"
+    ],
+    "source": "diagrams/mermaid/08-sequence-ai-summarization.mmd",
+    "svg": "diagrams/svg/08-sequence-ai-summarization.svg",
+    "png": "diagrams/png/08-sequence-ai-summarization.png",
+    "page": "views/08-sequence-ai-summarization.md",
+    "notes": "Trong lần chạy pipeline đầu, M6 gọi cùng Summarizer nhưng ghi nội dung vào minutes.json; nhóm lỗi được bắt ghi summary_status.json và worker vẫn có thể complete. Regenerate lưu vào jobs.summary_json, không ghi đè minutes.json và không chạy lại ASR. Template: project, standup, customer."
+  },
+  {
+    "number": 9,
+    "stem": "09-sequence-meeting-questions",
+    "title": "Meeting Questions Sequence Diagram",
+    "type": "UML Sequence",
+    "explanation": "Mô tả hỏi đáp từ transcript đã sửa, có cache câu trả lời và kiểm tra revision cả trước khi gọi model lẫn lúc ghi kết quả. Truy xuất dùng BM25 và lượt lân cận; không có vector database.",
+    "refs": [
+      "src/meeting_asr/api.py",
+      "src/meeting_asr/ask.py",
+      "src/meeting_asr/jobs.py",
+      "web/components/AskMeetingPanel.tsx"
+    ],
+    "source": "diagrams/mermaid/09-sequence-meeting-questions.mmd",
+    "svg": "diagrams/svg/09-sequence-meeting-questions.svg",
+    "png": "diagrams/png/09-sequence-meeting-questions.png",
+    "page": "views/09-sequence-meeting-questions.md",
+    "notes": "GET /questions trả tối đa 20 câu gần nhất; các câu cũ vẫn được lưu trong DB và được gắn stale khi revision khác hiện tại. Câu hỏi tối đa 1000 ký tự. Cache answer nằm ở ask_answers, không phải một cache câu trả lời filesystem đang hoạt động."
+  },
+  {
+    "number": 10,
+    "stem": "10-entity-relationship-diagram",
+    "title": "Entity Relationship Diagram",
+    "type": "Logical ERD over Physical SQLite Tables",
+    "explanation": "Mô tả đúng sáu bảng SQLite và các khóa chính/khóa duy nhất thực tế. Đường quan hệ theo job_id là quan hệ logic do ứng dụng quản lý; DDL không khai báo FOREIGN KEY. Artifact và lượt nói trong JSON không phải bảng SQL.",
+    "refs": [
+      "src/meeting_asr/jobs.py",
+      "src/meeting_asr/models.py",
+      "src/meeting_asr/io.py"
+    ],
+    "source": "diagrams/mermaid/10-entity-relationship-diagram.mmd",
+    "svg": "diagrams/svg/10-entity-relationship-diagram.svg",
+    "png": "diagrams/png/10-entity-relationship-diagram.png",
+    "page": "views/10-entity-relationship-diagram.md",
+    "notes": "Các cột INTEGER/TEXT phản ánh declared type trong SQLite. `UNIQUE(job_id, request_key)` là khóa duy nhất ghép, không phải từng cột độc lập. `speakers` chỉ lưu tên tùy chỉnh nên không phải danh mục đầy đủ của mọi speaker trong transcript."
+  },
+  {
+    "number": 11,
+    "stem": "11-ai-processing-pipeline",
+    "title": "AI Processing Pipeline",
+    "type": "Processing Flowchart",
+    "explanation": "Thể hiện dữ liệu đi qua các bước M1–M6, hai engine đã triển khai và đầu ra chính. DiCoW dùng audio đầy đủ với target masks; chỉ baseline mới cắt audio theo timeline diarization. AskMeeting là luồng theo yêu cầu riêng sau khi có transcript.",
+    "refs": [
+      "configs/default.yaml",
+      "configs/baseline-phowhisper.yaml",
+      "configs/improved-ecapa.yaml",
+      "src/meeting_asr/pipeline.py",
+      "src/meeting_asr/dicow_runner.py",
+      "src/meeting_asr/confidence.py"
+    ],
+    "source": "diagrams/mermaid/11-ai-processing-pipeline.mmd",
+    "svg": "diagrams/svg/11-ai-processing-pipeline.svg",
+    "png": "diagrams/png/11-ai-processing-pipeline.png",
+    "page": "views/11-ai-processing-pipeline.md",
+    "notes": "Oracle RTTM có thể thay M2 ở cả hai engine khi gọi pipeline/CLI; API upload không cung cấp tham số oracle. Cache hợp lệ có thể bỏ qua model work. DiCoW không cung cấp token logprob/cluster margin; confidence chưa hiệu chỉnh, target_coverage=0.20 là ngân sách thời lượng lượt nói dự đoán, không đảm bảo chọn đủ 20%."
+  },
+  {
+    "number": 12,
+    "stem": "12-deployment-diagram",
+    "title": "Deployment Diagram",
+    "type": "UML Deployment",
+    "explanation": "Mô tả topology trong compose.yaml: hai service web và api, chỉ web được publish mặc định trên loopback. Python runtime tác giả và tiến trình DiCoW nằm trong container api; SQLite là tệp trên volume results, không có container DB riêng.",
+    "refs": [
+      "compose.yaml",
+      "compose.gpu.yaml",
+      "Dockerfile",
+      "web/Dockerfile",
+      "web/next.config.ts",
+      "scripts/setup_dicow.py"
+    ],
+    "source": "diagrams/plantuml/12-deployment-diagram.puml",
+    "svg": "diagrams/svg/12-deployment-diagram.svg",
+    "png": "diagrams/png/12-deployment-diagram.png",
+    "page": "views/12-deployment-diagram.md",
+    "notes": "Compose bind mặc định 127.0.0.1:${WEB_PORT:-3000}; WEB_HOST có thể thay đổi. Không có TLS terminator trong Compose. Local development dùng hai process, web :3000 và API :8000; web/.env.example đặt URL gọi trực tiếp. Health chỉ đọc cấu hình, không kiểm chứng đã load model. Đây là topology từ cấu hình, không phải bằng chứng chạy Docker trong đợt audit này."
+  },
+  {
+    "number": 13,
+    "stem": "13-class-domain-model",
+    "title": "Domain Model Class Diagram",
+    "type": "UML Class",
+    "explanation": "Mô tả các dataclass trao đổi dữ liệu trong pipeline, không phải ORM hay bảng SQL. Dùng quan hệ kết hợp để tránh hàm ý sở hữu vòng đời độc quyền, vì Utterance có thể được tham chiếu đồng thời trong transcript và turn.",
+    "refs": [
+      "src/meeting_asr/models.py",
+      "src/meeting_asr/diarization.py",
+      "src/meeting_asr/postprocess.py",
+      "src/meeting_asr/io.py"
+    ],
+    "source": "diagrams/mermaid/13-class-domain-model.mmd",
+    "svg": "diagrams/svg/13-class-domain-model.svg",
+    "png": "diagrams/png/13-class-domain-model.png",
+    "page": "views/13-class-domain-model.md",
+    "notes": "`duration` của AudioBundle/Segment và `num_speakers` của TranscriptDocument là property tính toán. `DiarizationResult` nằm trong diarization.py; các lớp còn lại nằm trong models.py. Optional biểu thị giá trị có thể null."
+  },
+  {
+    "number": 14,
+    "stem": "14-state-job-lifecycle",
+    "title": "Job Lifecycle State Machine",
+    "type": "UML State Machine",
+    "explanation": "Mô tả chính xác bốn trạng thái job và các đường quay lại hàng đợi. status và stage là hai trường khác nhau; summary_stale là giá trị suy ra, không phải trạng thái job.",
+    "refs": [
+      "src/meeting_asr/jobs.py",
+      "src/meeting_asr/api.py",
+      "src/meeting_asr/pipeline.py"
+    ],
+    "source": "diagrams/mermaid/14-state-job-lifecycle.mmd",
+    "svg": "diagrams/svg/14-state-job-lifecycle.svg",
+    "png": "diagrams/png/14-state-job-lifecycle.png",
+    "page": "views/14-state-job-lifecycle.md",
+    "notes": "POST /retry chấp nhận bất kỳ job failed, giữ nguyên kind; vì vậy job summary thất bại được thử lại chỉ M6. POST /summary chấp nhận complete/failed nếu đã có minutes.json và llm.enabled. Worker startup đưa running về queued; không có API cancel, lease hay tự retry/backoff."
+  },
+  {
+    "number": 15,
+    "stem": "15-sequence-transcript-review",
+    "title": "Transcript Review Sequence Diagram",
+    "type": "UML Sequence",
+    "explanation": "Mô tả chỉnh sửa có optimistic concurrency và cách tạo result từ dữ liệu gốc cộng overlay. Chỉ đánh dấu đã soát vẫn tăng revision, nhưng có thể giữ biên bản hiện hành không stale; câu trả lời cũ vẫn stale theo revision.",
+    "refs": [
+      "web/components/ReviewControls.tsx",
+      "src/meeting_asr/api.py",
+      "src/meeting_asr/jobs.py",
+      "src/meeting_asr/export.py"
+    ],
+    "source": "diagrams/mermaid/15-sequence-transcript-review.mmd",
+    "svg": "diagrams/svg/15-sequence-transcript-review.svg",
+    "png": "diagrams/png/15-sequence-transcript-review.png",
+    "page": "views/15-sequence-transcript-review.md",
+    "notes": "Merge speaker dùng POST /speakers/merge: cập nhật assignments của các turn đang thuộc source, tăng revision và lưu speaker_merge event. Nội dung transcript thay đổi không tự tạo lại biên bản. Export Markdown/PDF bỏ summary stale và ghi chú cần tạo lại; SRT luôn lấy edited.turns."
+  },
+  {
+    "number": 16,
+    "stem": "16-sequence-dicow-inference",
+    "title": "DiCoW Inference Sequence Diagram",
+    "type": "UML Sequence",
+    "explanation": "Làm rõ giao thức tiến trình con và thứ tự inference ở trường hợp cache miss. Audio được chuẩn bị một lần trước vòng lặp target speaker; bridge trả diarization, utterances, metadata và raw result, sau đó pipeline mới tạo TranscriptDocument.",
+    "refs": [
+      "src/meeting_asr/dicow.py",
+      "src/meeting_asr/dicow_runner.py",
+      "src/meeting_asr/pipeline.py",
+      "scripts/setup_dicow.py"
+    ],
+    "source": "diagrams/mermaid/16-sequence-dicow-inference.mmd",
+    "svg": "diagrams/svg/16-sequence-dicow-inference.svg",
+    "png": "diagrams/png/16-sequence-dicow-inference.png",
+    "page": "views/16-sequence-dicow-inference.md",
+    "notes": "CPU dùng float32, CUDA dùng float16. Runtime kiểm tra mt_num_speakers=1 và không use_enrollments. Nội bộ thuật toán upstream không được chạy lại trong đợt audit; sơ đồ chỉ khẳng định các lời gọi được quan sát trong adapter. DiCoW cache hit bỏ qua toàn bộ subprocess."
+  },
+  {
+    "number": 17,
+    "stem": "17-component-frontend",
+    "title": "Frontend Component Diagram",
+    "type": "UML Component",
+    "explanation": "Thể hiện các module giao diện thực sự được import và cách chúng dùng HTTP client hoặc đường dẫn audio/export. Các hộp đại diện module React/TypeScript, không phải service được triển khai riêng.",
+    "refs": [
+      "web/app/page.tsx",
+      "web/components/MeetingApp.tsx",
+      "web/components/MeetingPlayer.tsx",
+      "web/components/MinutesPanel.tsx",
+      "web/components/AskMeetingPanel.tsx",
+      "web/components/ReviewControls.tsx",
+      "web/lib/api.ts"
+    ],
+    "source": "diagrams/plantuml/17-component-frontend.puml",
+    "svg": "diagrams/svg/17-component-frontend.svg",
+    "png": "diagrams/png/17-component-frontend.png",
+    "page": "views/17-component-frontend.md",
+    "notes": ""
+  }
+]

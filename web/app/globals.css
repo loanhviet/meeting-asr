@@ -1788,6 +1788,7 @@ progress::-webkit-progress-value {
 
 /* Dialogs and toast */
 .modal {
+  margin: auto; /* the global `* { margin: 0 }` reset otherwise pins the dialog top-left */
   width: min(560px, calc(100vw - 32px));
   max-height: calc(100dvh - 48px);
   padding: 20px;

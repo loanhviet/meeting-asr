@@ -1,0 +1,1913 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="9840" height="8460" viewBox="-30 -30 9840 8460">
+<defs><marker id="tip" markerWidth="10" markerHeight="8" refX="8" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="none" stroke="#868e96" stroke-width="1.5"/></marker></defs>
+<rect x="-30" y="-30" width="9840" height="8460" fill="#f4f6fa"/>
+<rect x="0" y="0" width="3800" height="1170" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="1" y="1" width="3798" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="56" y="34" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="56" dy="0">MEETING ASR  |  LUỒNG SẢN PHẨM</tspan>
+</text>
+<text x="56" y="90" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="56" dy="0">Bản chức năng hiện có • 29/10/2026 • Audio → bản chữ có người nói → nghe sửa → sử dụng kết quả</tspan>
+</text>
+<rect x="70" y="400" width="450" height="170" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="96" y="421" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="96" dy="0">01  Tải bản ghi</tspan>
+</text>
+<text x="96" y="467" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="96" dy="0">WAV / MP3 / M4A</tspan>
+<tspan x="96" dy="27.3">Tối đa 200 MB</tspan>
+</text>
+<rect x="680" y="400" width="520" height="170" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="706" y="421" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="706" dy="0">Hệ thống xử lý</tspan>
+</text>
+<text x="706" y="467" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="706" dy="0">Xác định ai nói → nhận chữ</tspan>
+<tspan x="706" dy="27.3">Tạo biên bản đầu khi LLM bật</tspan>
+</text>
+<rect x="1370" y="400" width="610" height="170" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="1396" y="421" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="1396" dy="0">02  Nghe và soát bản chữ</tspan>
+</text>
+<text x="1396" y="467" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="1396" dy="0">Sửa chữ / người nói / tên nhóm</tspan>
+<tspan x="1396" dy="27.3">Lưu phiên bản hiện tại</tspan>
+</text>
+<rect x="2300" y="200" width="650" height="180" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="2326" y="221" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2326" dy="0">03  Biên bản có dẫn chứng</tspan>
+</text>
+<text x="2326" y="267" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2326" dy="0">Tóm tắt • quyết định • việc cần làm</tspan>
+<tspan x="2326" dy="27.3">Sửa bản chữ → cần tạo lại biên bản</tspan>
+</text>
+<rect x="2300" y="480" width="650" height="180" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="2326" y="501" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2326" dy="0">04  Hỏi đáp về cuộc họp</tspan>
+</text>
+<text x="2326" y="547" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2326" dy="0">Hỏi từ bản chữ đã sửa</tspan>
+<tspan x="2326" dy="27.3">Trả lời kèm nguồn hoặc chưa tìm thấy</tspan>
+</text>
+<rect x="2300" y="760" width="650" height="170" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="2326" y="781" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2326" dy="0">05  Xuất kết quả</tspan>
+</text>
+<text x="2326" y="827" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2326" dy="0">Transcript đã sửa: MD / PDF / SRT</tspan>
+<tspan x="2326" dy="27.3">Biên bản hiện tại: MD / PDF</tspan>
+</text>
+<rect x="3140" y="200" width="580" height="180" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="3166" y="221" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="3166" dy="0">Tài liệu có thể dùng tiếp</tspan>
+</text>
+<text x="3166" y="267" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="3166" dy="0">Đọc biên bản • theo dõi việc</tspan>
+<tspan x="3166" dy="27.3">Tải Markdown hoặc PDF</tspan>
+</text>
+<rect x="3140" y="480" width="580" height="180" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="3166" y="501" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="3166" dy="0">Kiểm tra thông tin tại nguồn</tspan>
+</text>
+<text x="3166" y="547" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="3166" dy="0">Bấm dẫn chứng → đúng lượt nói</tspan>
+<tspan x="3166" dy="27.3">Nghe audio → sửa lại nếu cần</tspan>
+</text>
+<rect x="3140" y="760" width="580" height="170" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="3166" y="781" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="3166" dy="0">Tải file về máy</tspan>
+</text>
+<text x="3166" y="827" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="3166" dy="0">SRT để dùng phụ đề</tspan>
+<tspan x="3166" dy="27.3">MD / PDF để lưu hoặc chia sẻ</tspan>
+</text>
+<polyline points="528,485.0 672,485.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="1208,485.0 1362,485.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="1988,485.0 2130,485.0 2130,290.0 2292,290.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="1988,485.0 2160,485.0 2160,570.0 2292,570.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="1675.0,578 1675.0,845 2292.0,845.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="2958,290.0 3132,290.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="2958,570.0 3132,570.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="2958,845.0 3132,845.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="75" y="990" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="75" dy="0">CÁCH ĐỌC</tspan>
+</text>
+<rect x="270" y="988" width="26" height="26" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="310" y="986" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="310" dy="0">Người dùng</tspan>
+</text>
+<rect x="675" y="988" width="26" height="26" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="715" y="986" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="715" dy="0">Hệ thống</tspan>
+</text>
+<rect x="1080" y="988" width="26" height="26" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="1120" y="986" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="1120" dy="0">Mô hình / LLM</tspan>
+</text>
+<rect x="1485" y="988" width="26" height="26" rx="16" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="1525" y="986" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="1525" dy="0">Điều kiện</tspan>
+</text>
+<rect x="1890" y="988" width="26" height="26" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="1930" y="986" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="1930" dy="0">Lỗi / cần thử lại</tspan>
+</text>
+<rect x="2295" y="988" width="26" height="26" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="2335" y="986" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2335" dy="0">Đầu ra</tspan>
+</text>
+<text x="75" y="1060" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="23" dominant-baseline="hanging">
+<tspan x="75" dy="0">Phóng to các vùng 01–06 bên dưới để đọc chi tiết. Hỏi đáp không yêu cầu phải có biên bản trước.</tspan>
+</text>
+<rect x="0" y="1380" width="1840" height="2150" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="1" y="1381" width="1838" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="56" y="1414" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="56" dy="0">01  |  TẢI BẢN GHI &amp; THEO DÕI XỬ LÝ</tspan>
+</text>
+<text x="56" y="1470" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="56" dy="0">Bắt đầu từ màn hình danh sách cuộc họp hoặc nút tải file mới</tspan>
+</text>
+<rect x="65" y="1600" width="700" height="185" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="91" y="1621" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="91" dy="0">Chọn hoặc kéo thả bản ghi</tspan>
+</text>
+<text x="91" y="1667" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="91" dy="0">WAV / MP3 / M4A</tspan>
+<tspan x="91" dy="27.3">Tệp âm thanh của một cuộc họp</tspan>
+</text>
+<rect x="1040" y="1600" width="700" height="185" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="1066" y="1621" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Kiểm tra khi nhận file</tspan>
+</text>
+<text x="1066" y="1667" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Đúng định dạng • không rỗng</tspan>
+<tspan x="1066" dy="27.3">Dung lượng không vượt 200 MB</tspan>
+</text>
+<rect x="65" y="1980" width="700" height="185" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="91" y="2001" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="91" dy="0">File chưa được nhận</tspan>
+</text>
+<text x="91" y="2047" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="91" dy="0">Thông báo định dạng / dung lượng</tspan>
+<tspan x="91" dy="27.3">Chọn lại file rồi tải lên</tspan>
+</text>
+<rect x="1040" y="1980" width="700" height="185" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="1066" y="2001" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Tạo cuộc họp và xếp hàng</tspan>
+</text>
+<text x="1066" y="2047" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Lưu file gốc + mã cuộc họp</tspan>
+<tspan x="1066" dy="27.3">Trạng thái: đang chờ xử lý</tspan>
+</text>
+<rect x="1040" y="2350" width="700" height="185" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="1066" y="2371" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Đang xử lý tự động</tspan>
+</text>
+<text x="1066" y="2417" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Một worker xử lý tuần tự</tspan>
+<tspan x="1066" dy="27.3">Giao diện cập nhật tiến độ từng bước</tspan>
+</text>
+<rect x="65" y="2350" width="700" height="185" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="91" y="2371" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="91" dy="0">Xử lý bị lỗi</tspan>
+</text>
+<text x="91" y="2417" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="91" dy="0">Ví dụ: audio hỏng, im lặng, quá ngắn</tspan>
+<tspan x="91" dy="27.3">Hoặc runtime / mô hình không chạy được</tspan>
+</text>
+<rect x="65" y="2720" width="700" height="185" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="91" y="2741" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="91" dy="0">Bấm “Thử lại”</tspan>
+</text>
+<text x="91" y="2787" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="91" dy="0">Áp dụng cho cuộc họp xử lý thất bại</tspan>
+<tspan x="91" dy="27.3">Dùng lại những bước cache còn hợp lệ</tspan>
+</text>
+<rect x="1040" y="2720" width="700" height="185" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="1066" y="2741" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Có kết quả để xem</tspan>
+</text>
+<text x="1066" y="2787" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Bản chữ + người nói + mốc thời gian</tspan>
+<tspan x="1066" dy="27.3">Lượt cần soát và biên bản nếu tạo được</tspan>
+</text>
+<polyline points="773,1692.5 1032,1692.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="1032,1692.5 900,1692.0 900,2072.0 773,2072.5" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="785" y="1815" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="785" dy="0">Không đạt</tspan>
+</text>
+<polyline points="1390.0,1793 1390.0,1972" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="1400.0" y="1857.5" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="1400.0" dy="0">Đạt</tspan>
+</text>
+<polyline points="1390.0,2173 1390.0,2342" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="1390.0,2543 1390.0,2712" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="1400.0" y="2602.5" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="1400.0" dy="0">Hoàn tất</tspan>
+</text>
+<polyline points="1032,2442.5 773,2442.5" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="912.5" y="2417.5" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="912.5" dy="0">Lỗi</tspan>
+</text>
+<polyline points="415.0,2543 415.0,2712" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="773,2812.5 900,2812.0 900,2072.0 1032,2072.5" fill="none" stroke="#1971c2" stroke-width="2.5" marker-end="url(#tip)" stroke-dasharray="10 7"/>
+<rect x="65" y="3080" width="1675" height="300" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="91" y="3101" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="91" dy="0">Kết thúc luồng tải lên → mở không gian cuộc họp [02]</tspan>
+</text>
+<text x="91" y="3147" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="91" dy="0">• Trả về bản chữ dù lần tạo biên bản đầu tiên gặp lỗi LLM được xử lý.</tspan>
+<tspan x="91" dy="27.3">• Có thể mở lại cuộc họp đã lưu từ danh sách; không cần tải lại cùng file.</tspan>
+<tspan x="91" dy="27.3">• File gốc và các bản sửa được giữ riêng để người dùng nghe đối chiếu.</tspan>
+<tspan x="91" dy="27.3">• Tiến trình kỹ thuật M1–M6 được mô tả trong vùng [06].</tspan>
+</text>
+<rect x="1960" y="1380" width="1840" height="2150" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="1961" y="1381" width="1838" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="2016" y="1414" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="2016" dy="0">02  |  NGHE, SOÁT &amp; SỬA TRANSCRIPT</tspan>
+</text>
+<text x="2016" y="1470" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2016" dy="0">Bản chữ hiện tại là đầu vào chung cho biên bản, hỏi đáp và xuất file</tspan>
+</text>
+<rect x="2025" y="1600" width="470" height="195" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="2051" y="1621" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Mở bản chữ cuộc họp</tspan>
+</text>
+<text x="2051" y="1667" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Xem lượt nói / người nói</tspan>
+<tspan x="2051" dy="27.3">Mốc thời gian / cờ cần soát</tspan>
+</text>
+<rect x="2630" y="1600" width="470" height="195" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="2656" y="1621" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2656" dy="0">Tìm lượt cần kiểm tra</tspan>
+</text>
+<text x="2656" y="1667" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2656" dy="0">Tìm kiếm • lọc lượt có cờ</tspan>
+<tspan x="2656" dy="27.3">Ưu tiên confidence thấp</tspan>
+</text>
+<rect x="3235" y="1600" width="470" height="195" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="3261" y="1621" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="3261" dy="0">Nghe đoạn đã chọn</tspan>
+</text>
+<text x="3261" y="1667" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="3261" dy="0">Phát đúng mốc thời gian</tspan>
+<tspan x="3261" dy="27.3">Lặp lượt • đổi tốc độ phát</tspan>
+</text>
+<rect x="2025" y="2030" width="470" height="210" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="2051" y="2051" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Quản lý người nói</tspan>
+</text>
+<text x="2051" y="2097" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Đặt tên nhóm người nói</tspan>
+<tspan x="2051" dy="27.3">Gộp nhóm của cùng một người</tspan>
+<tspan x="2051" dy="27.3">Hoặc đổi người cho từng lượt</tspan>
+</text>
+<rect x="2630" y="2030" width="470" height="210" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="2656" y="2051" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2656" dy="0">Có chỗ cần sửa</tspan>
+</text>
+<text x="2656" y="2097" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2656" dy="0">Sửa lời trong bản chữ</tspan>
+<tspan x="2656" dy="27.3">Chọn lại người nói nếu sai</tspan>
+<tspan x="2656" dy="27.3">Lưu &amp; đánh dấu đã soát</tspan>
+</text>
+<rect x="3235" y="2030" width="470" height="210" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="3261" y="2051" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="3261" dy="0">Lượt đã đúng</tspan>
+</text>
+<text x="3261" y="2097" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="3261" dy="0">Đánh dấu đã soát</tspan>
+<tspan x="3261" dy="27.3">Không bắt buộc sửa câu chữ</tspan>
+</text>
+<rect x="2630" y="2450" width="470" height="205" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="2656" y="2471" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2656" dy="0">Lưu thay đổi</tspan>
+</text>
+<text x="2656" y="2517" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2656" dy="0">Kiểm tra phiên bản đang sửa</tspan>
+<tspan x="2656" dy="27.3">Lưu bản sửa + lịch sử thao tác</tspan>
+</text>
+<rect x="2025" y="2450" width="470" height="205" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="2051" y="2471" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Phiên bản đã thay đổi</tspan>
+</text>
+<text x="2051" y="2517" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Báo xung đột khi lưu</tspan>
+<tspan x="2051" dy="27.3">Tải lại dữ liệu rồi sửa tiếp</tspan>
+</text>
+<rect x="2630" y="2860" width="470" height="205" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="2656" y="2881" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2656" dy="0">Có bản chữ hiện tại</tspan>
+</text>
+<text x="2656" y="2927" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2656" dy="0">Bản model gốc vẫn giữ riêng</tspan>
+<tspan x="2656" dy="27.3">Theo dõi tiến độ đã soát</tspan>
+</text>
+<rect x="3235" y="2860" width="470" height="205" rx="16" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="3261" y="2881" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="3261" dy="0">Đầu ra cần cập nhật</tspan>
+</text>
+<text x="3261" y="2927" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="3261" dy="0">Thay chữ / người / tên nhóm:</tspan>
+<tspan x="3261" dy="27.3">Biên bản cũ cần tạo lại</tspan>
+<tspan x="3261" dy="27.3">Câu trả lời cũ cần hỏi lại</tspan>
+</text>
+<polyline points="2503,1697.5 2622,1697.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="3108,1697.5 3227,1697.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="2260.0,1803 2260.0,2022" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="3470.0,1803 3470.0,1910 2865.0,1910 2865.0,2022" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="3030" y="1870" fill="#868e96" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="3030" dy="0">Cần sửa</tspan>
+</text>
+<polyline points="3470.0,1803 3470.0,2022" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="3480.0" y="1887.5" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="3480.0" dy="0">Đã đúng</tspan>
+</text>
+<polyline points="2865.0,2248 2865.0,2442" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="3470.0,2248 3470.0,2552 3108.0,2552.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="2260.0,2248 2260.0,2320 2550.0,2320 2550.0,2552 2622.0,2552.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="2622,2552.5 2503,2552.5" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="2572.5" y="2527.5" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="2572.5" dy="0">Không khớp</tspan>
+</text>
+<polyline points="2865.0,2663 2865.0,2852" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="2875.0" y="2732.5" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="2875.0" dy="0">Khớp</tspan>
+</text>
+<polyline points="3108,2962.5 3227,2962.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="2025" y="3210" width="1680" height="225" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="2051" y="3231" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Quy tắc phiên bản cần phân biệt</tspan>
+</text>
+<text x="2051" y="3277" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Chỉ đánh dấu đã soát: biên bản đang dùng vẫn còn hiệu lực; câu trả lời cũ cần cập nhật nhãn nguồn.</tspan>
+<tspan x="2051" dy="27.3">Sửa chữ / tên / người nói hoặc gộp nhóm: biên bản cũ cần tạo lại.</tspan>
+<tspan x="2051" dy="27.3">Xem lịch sử, so sánh với lời model ban đầu và quay lại nghe audio khi cần.</tspan>
+</text>
+<rect x="0" y="3750" width="1840" height="2460" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="1" y="3751" width="1838" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="56" y="3784" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="56" dy="0">03  |  BIÊN BẢN CÓ DẪN CHỨNG</tspan>
+</text>
+<text x="56" y="3840" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="56" dy="0">Tự động sau phiên âm lần đầu; có thể chọn mẫu và tạo lại sau khi soát</tspan>
+</text>
+<rect x="65" y="3970" width="700" height="195" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="91" y="3991" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="91" dy="0">Chọn mẫu, bấm “Tạo / Tạo lại”</tspan>
+</text>
+<text x="91" y="4037" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="91" dy="0">Ba mẫu hiện có: họp dự án, standup,</tspan>
+<tspan x="91" dy="27.3">họp khách hàng; dùng bản chữ hiện tại</tspan>
+</text>
+<rect x="1040" y="3970" width="700" height="195" rx="16" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="1066" y="3991" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Dịch vụ LLM có sẵn sàng?</tspan>
+</text>
+<text x="1066" y="4037" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Đã bật • đủ model / endpoint / key</tspan>
+<tspan x="1066" dy="27.3">Cuộc họp không đang xử lý</tspan>
+</text>
+<rect x="65" y="4360" width="700" height="195" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="91" y="4381" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="91" dy="0">Chưa thể tạo biên bản</tspan>
+</text>
+<text x="91" y="4427" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="91" dy="0">Thông báo cấu hình hoặc đang bận</tspan>
+<tspan x="91" dy="27.3">Vẫn xem và soát bản chữ được</tspan>
+</text>
+<rect x="1040" y="4360" width="700" height="195" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="1066" y="4381" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Lấy bản chữ đã chỉnh sửa</tspan>
+</text>
+<text x="1066" y="4427" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Giữ ID lượt, người nói, mốc thời gian</tspan>
+<tspan x="1066" dy="27.3">Lượt có cờ chưa soát: ý cần xác nhận</tspan>
+</text>
+<rect x="1040" y="4750" width="700" height="195" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="1066" y="4771" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="1066" dy="0">DeepSeek tạo biên bản</tspan>
+</text>
+<text x="1066" y="4817" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="1066" dy="0">deepseek-v4.1-flash • thinking tắt</tspan>
+<tspan x="1066" dy="27.3">Chia phần nếu bản chữ quá dài</tspan>
+</text>
+<rect x="65" y="4750" width="700" height="195" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="91" y="4771" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="91" dy="0">Không tạo được kết quả hợp lệ</tspan>
+</text>
+<text x="91" y="4817" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="91" dy="0">Lỗi API / quota / timeout / JSON</tspan>
+<tspan x="91" dy="27.3">Thông báo lỗi, cho phép thử lại</tspan>
+</text>
+<rect x="1040" y="5140" width="700" height="195" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="1066" y="5161" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Kiểm tra cấu trúc và ID nguồn</tspan>
+</text>
+<text x="1066" y="5207" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="1066" dy="0">JSON đúng trường, ID có trong đầu vào</tspan>
+<tspan x="1066" dy="27.3">Sai định dạng / ID: yêu cầu lại một lần</tspan>
+</text>
+<rect x="1040" y="5530" width="700" height="230" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="1066" y="5551" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Hiển thị biên bản</tspan>
+</text>
+<text x="1066" y="5597" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Ý chính • chủ đề • quyết định</tspan>
+<tspan x="1066" dy="27.3">Việc cần làm + người phụ trách + hạn</tspan>
+<tspan x="1066" dy="27.3">Thiếu người / hạn: để trống, không đoán</tspan>
+</text>
+<rect x="65" y="5530" width="700" height="230" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="91" y="5551" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="91" dy="0">Bấm nguồn để kiểm chứng</tspan>
+</text>
+<text x="91" y="5597" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="91" dy="0">Mở đúng lượt nói và nghe audio</tspan>
+<tspan x="91" dy="27.3">Nguồn chưa soát / ý chưa rõ có nhãn</tspan>
+<tspan x="91" dy="27.3">Cần sửa lời → về [02], rồi tạo lại</tspan>
+</text>
+<polyline points="773,4067.5 1032,4067.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="1032,4067.5 900,4067.0 900,4457.0 773,4457.5" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="640" y="4235" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="640" dy="0">Chưa sẵn sàng</tspan>
+</text>
+<polyline points="1390.0,4173 1390.0,4352" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="1400.0" y="4237.5" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="1400.0" dy="0">Sẵn sàng</tspan>
+</text>
+<polyline points="1390.0,4563 1390.0,4742" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="1390.0,4953 1390.0,5132" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="1390.0,5343 1390.0,5522" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="1400.0" y="5407.5" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="1400.0" dy="0">Hợp lệ</tspan>
+</text>
+<polyline points="1032,4847.5 773,4847.5" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="912.5" y="4822.5" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="912.5" dy="0">API lỗi</tspan>
+</text>
+<polyline points="1032,5237.5 900,5237.0 900,5030.0 415,5030.0 415.0,4953.0" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)" stroke-dasharray="10 7"/>
+<polyline points="1032,5645.0 773,5645.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="65" y="5900" width="1675" height="220" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="91" y="5921" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="91" dy="0">Hiệu lực và giới hạn của biên bản</tspan>
+</text>
+<text x="91" y="5967" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="91" dy="0">Nếu bản chữ thay đổi trong / sau khi tạo: đánh dấu biên bản thuộc phiên bản trước, cần tạo lại.</tspan>
+<tspan x="91" dy="27.3">Timestamp và người nói của dẫn chứng lấy từ transcript, không lấy số thời gian LLM tự viết.</tspan>
+<tspan x="91" dy="27.3">ID hợp lệ chỉ xác nhận nguồn tồn tại; người dùng vẫn cần kiểm tra ý nghĩa.</tspan>
+</text>
+<rect x="1960" y="3750" width="1840" height="2460" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="1961" y="3751" width="1838" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="2016" y="3784" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="2016" dy="0">04  |  HỎI ĐÁP TRONG CUỘC HỌP</tspan>
+</text>
+<text x="2016" y="3840" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2016" dy="0">Dùng bản chữ đã sửa; không cần tạo biên bản trước khi đặt câu hỏi</tspan>
+</text>
+<rect x="2025" y="3960" width="700" height="180" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="2051" y="3981" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Nhập câu hỏi và gửi</tspan>
+</text>
+<text x="2051" y="4027" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Ví dụ: “Ai phụ trách? Hạn cuối khi nào?”</tspan>
+<tspan x="2051" dy="27.3">Tối đa 1.000 ký tự; LLM cần được bật</tspan>
+</text>
+<rect x="3000" y="3960" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="3026" y="3981" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="3026" dy="0">Đọc bản chữ + phiên bản</tspan>
+</text>
+<text x="3026" y="4027" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="3026" dy="0">Câu hỏi gắn với revision đang xem</tspan>
+<tspan x="3026" dy="27.3">Đọc cùng snapshot để giữ nhất quán</tspan>
+</text>
+<rect x="3000" y="4310" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="3026" y="4331" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="3026" dy="0">Tìm các lượt nói liên quan</tspan>
+</text>
+<text x="3026" y="4377" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="3026" dy="0">Truy xuất từ khóa + lượt lân cận</tspan>
+<tspan x="3026" dy="27.3">Giới hạn phần ngữ cảnh gửi tới LLM</tspan>
+</text>
+<rect x="2025" y="4670" width="700" height="180" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="2051" y="4691" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Chưa tìm thấy đủ thông tin</tspan>
+</text>
+<text x="2051" y="4737" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Không đoán người / số tiền / thời hạn</tspan>
+<tspan x="2051" dy="27.3">Có thể đổi câu hỏi hoặc kiểm tra bản chữ</tspan>
+</text>
+<rect x="3000" y="4670" width="700" height="180" rx="16" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="3026" y="4691" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="3026" dy="0">Có ngữ cảnh liên quan?</tspan>
+</text>
+<text x="3026" y="4737" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="3026" dy="0">Không có: trả chưa tìm thấy</tspan>
+<tspan x="3026" dy="27.3">Có: để LLM đọc nguồn và trả lời</tspan>
+</text>
+<rect x="3000" y="5030" width="700" height="180" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="3026" y="5051" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="3026" dy="0">DeepSeek trả lời từ nguồn</tspan>
+</text>
+<text x="3026" y="5097" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="3026" dy="0">Ưu tiên lời đính chính mới nhất</tspan>
+<tspan x="3026" dy="27.3">Có thể vẫn trả “chưa tìm thấy”</tspan>
+</text>
+<rect x="2025" y="5030" width="700" height="180" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="2051" y="5051" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2051" dy="0">API / câu trả lời không hợp lệ</tspan>
+</text>
+<text x="2051" y="5097" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Báo lỗi và cho phép gửi lại</tspan>
+<tspan x="2051" dy="27.3">Không lưu một câu trả lời sai định dạng</tspan>
+</text>
+<rect x="3000" y="5390" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="3026" y="5411" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="3026" dy="0">Kiểm tra trước khi lưu</tspan>
+</text>
+<text x="3026" y="5457" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="3026" dy="0">JSON và ID nguồn hợp lệ</tspan>
+<tspan x="3026" dy="27.3">Phiên bản bản chữ vẫn còn khớp</tspan>
+</text>
+<rect x="2025" y="5390" width="700" height="180" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="2051" y="5411" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Bản chữ đã đổi trong lúc hỏi</tspan>
+</text>
+<text x="2051" y="5457" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Không lưu vào phiên bản khác (409)</tspan>
+<tspan x="2051" dy="27.3">Tải lại rồi hỏi lại câu hỏi đó</tspan>
+</text>
+<rect x="3000" y="5750" width="700" height="190" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="3026" y="5771" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="3026" dy="0">Câu trả lời kèm dẫn chứng</tspan>
+</text>
+<text x="3026" y="5817" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="3026" dy="0">Trích đoạn + người nói + mốc nghe</tspan>
+<tspan x="3026" dy="27.3">Giữ 20 câu gần nhất; có nút hỏi lại</tspan>
+</text>
+<rect x="2025" y="5750" width="700" height="190" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="2051" y="5771" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Nghe và đối chiếu dẫn chứng</tspan>
+</text>
+<text x="2051" y="5817" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Nguồn chưa soát được gắn nhãn</tspan>
+<tspan x="2051" dy="27.3">Bấm nguồn → quay về lượt nói [02]</tspan>
+</text>
+<polyline points="2733,4050.0 2992,4050.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="3350.0,4148 3350.0,4302" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="3350.0,4498 3350.0,4662" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="2992,4760.0 2733,4760.0" fill="none" stroke="#e67700" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="2872.5" y="4735.0" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="2872.5" dy="0">Không</tspan>
+</text>
+<polyline points="3350.0,4858 3350.0,5022" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="3360.0" y="4915.0" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="3360.0" dy="0">Có</tspan>
+</text>
+<polyline points="2992,5120.0 2860,5120.0 2860,4760.0 2733,4760.0" fill="none" stroke="#e67700" stroke-width="2.5" marker-end="url(#tip)" stroke-dasharray="10 7"/>
+<text x="2745" y="4900" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="2745" dy="0">Chưa có đáp án</tspan>
+</text>
+<polyline points="2992,5120.0 2733,5120.0" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="2872.5" y="5095.0" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="2872.5" dy="0">Lỗi</tspan>
+</text>
+<polyline points="3350.0,5218 3350.0,5382" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="2992,5480.0 2733,5480.0" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="2872.5" y="5455.0" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="2872.5" dy="0">Đã đổi</tspan>
+</text>
+<polyline points="3350.0,5578 3350.0,5742" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="3360.0" y="5635.0" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="3360.0" dy="0">Khớp</tspan>
+</text>
+<polyline points="2992,5845.0 2733,5845.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="2025" y="6050" width="1675" height="110" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="2051" y="6071" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Câu hỏi lặp và lịch sử</tspan>
+</text>
+<text x="2051" y="6117" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Cùng câu hỏi / bản chữ / revision / model: dùng lại kết quả đã kiểm tra. Mỗi câu được hỏi độc lập.</tspan>
+</text>
+<rect x="0" y="6430" width="1840" height="1970" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="1" y="6431" width="1838" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="56" y="6464" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="56" dy="0">05  |  XUẤT FILE &amp; DÙNG LẠI KẾT QUẢ</tspan>
+</text>
+<text x="56" y="6520" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="56" dy="0">Xuất từ bản chữ đã sửa và kiểm tra trạng thái biên bản trước khi đưa vào tài liệu</tspan>
+</text>
+<rect x="65" y="6650" width="700" height="185" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="91" y="6671" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="91" dy="0">Bấm xuất kết quả</tspan>
+</text>
+<text x="91" y="6717" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="91" dy="0">Chọn Markdown, PDF hoặc SRT</tspan>
+<tspan x="91" dy="27.3">Có thể xuất sau khi nghe và chỉnh sửa</tspan>
+</text>
+<rect x="1040" y="6650" width="700" height="185" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="1066" y="6671" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Lấy dữ liệu hiện tại</tspan>
+</text>
+<text x="1066" y="6717" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="1066" dy="0">Nội dung / tên người nói đã sửa</tspan>
+<tspan x="1066" dy="27.3">Kiểm tra biên bản có còn hiệu lực</tspan>
+</text>
+<rect x="65" y="7180" width="470" height="235" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="91" y="7201" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="91" dy="0">Markdown (.md)</tspan>
+</text>
+<text x="91" y="7247" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="91" dy="0">Bản chữ + biên bản hiện tại</tspan>
+<tspan x="91" dy="27.3">Dẫn chứng bằng ID / thời gian</tspan>
+<tspan x="91" dy="27.3">Thuận tiện sửa trong tài liệu</tspan>
+</text>
+<rect x="670" y="7180" width="470" height="235" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="696" y="7201" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="696" dy="0">PDF (.pdf)</tspan>
+</text>
+<text x="696" y="7247" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="696" dy="0">Nội dung như bản Markdown</tspan>
+<tspan x="696" dy="27.3">Phông Unicode tiếng Việt</tspan>
+<tspan x="696" dy="27.3">Dùng đọc, in và gửi tài liệu</tspan>
+</text>
+<rect x="1275" y="7180" width="470" height="235" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="1301" y="7201" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="1301" dy="0">Phụ đề (.srt)</tspan>
+</text>
+<text x="1301" y="7247" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="1301" dy="0">Bản chữ theo mốc thời gian</tspan>
+<tspan x="1301" dy="27.3">Có tên người nói</tspan>
+<tspan x="1301" dy="27.3">Không kèm biên bản / hỏi đáp</tspan>
+</text>
+<rect x="670" y="7690" width="470" height="185" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="696" y="7711" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="696" dy="0">Tải file về máy</tspan>
+</text>
+<text x="696" y="7757" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="696" dy="0">Mở và kiểm tra lại nội dung</tspan>
+<tspan x="696" dy="27.3">Lưu hoặc chia sẻ theo nhu cầu</tspan>
+</text>
+<polyline points="773,6742.5 1032,6742.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="1390.0,6843 1390.0,7005 300.0,7005 300.0,7172" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="1390.0,6843 1390.0,7035 905.0,7035 905.0,7172" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="1390.0,6843 1390.0,7065 1510.0,7065 1510.0,7172" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="300.0,7423 300.0,7782 662.0,7782.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="905.0,7423 905.0,7682" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="1510.0,7423 1510.0,7782 1148.0,7782.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="65" y="8070" width="1675" height="230" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="91" y="8091" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="91" dy="0">Quy tắc nội dung khi xuất</tspan>
+</text>
+<text x="91" y="8137" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="91" dy="0">Biên bản đã cũ: Markdown / PDF bỏ phần biên bản cũ và ghi cần tạo lại; transcript vẫn xuất được.</tspan>
+<tspan x="91" dy="27.3">SRT luôn dựa trên các lượt nói của bản chữ hiện tại.</tspan>
+<tspan x="91" dy="27.3">Lịch sử hỏi đáp hiện xem trong ứng dụng, chưa có nút xuất hỏi đáp riêng.</tspan>
+</text>
+<rect x="1960" y="6430" width="1840" height="1970" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="1961" y="6431" width="1838" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="2016" y="6464" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="2016" dy="0">06  |  XỬ LÝ HẬU TRƯỜNG &amp; DỮ LIỆU</tspan>
+</text>
+<text x="2016" y="6520" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2016" dy="0">Phần giải thích hệ thống hỗ trợ luồng sản phẩm; không phải các bước người dùng phải thao tác</tspan>
+</text>
+<rect x="2025" y="6650" width="470" height="235" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="2051" y="6671" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2051" dy="0">M1  Chuẩn hóa audio</tspan>
+</text>
+<text x="2051" y="6717" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Giải mã → mono 16 kHz</tspan>
+<tspan x="2051" dy="27.3">Kiểm tra độ dài / im lặng</tspan>
+<tspan x="2051" dy="27.3">Lưu cache tiền xử lý</tspan>
+</text>
+<rect x="2630" y="6650" width="470" height="235" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="2656" y="6671" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2656" dy="0">M2  Phân người nói</tspan>
+</text>
+<text x="2656" y="6717" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2656" dy="0">DiariZen tìm hoạt động lời nói</tspan>
+<tspan x="2656" dy="27.3">Theo người và theo thời gian</tspan>
+<tspan x="2656" dy="27.3">Lưu timeline dự đoán</tspan>
+</text>
+<rect x="3235" y="6650" width="470" height="235" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="3261" y="6671" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="3261" dy="0">M3  Phiên âm có người</tspan>
+</text>
+<text x="3261" y="6717" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="3261" dy="0">STNO / FDDT + DiCoW</tspan>
+<tspan x="3261" dy="27.3">Audio đầy đủ + thông tin người</tspan>
+<tspan x="3261" dy="27.3">Chữ + speaker + timestamp</tspan>
+</text>
+<rect x="2025" y="7130" width="470" height="235" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="2051" y="7151" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2051" dy="0">M6  Biên bản đầu tiên</tspan>
+</text>
+<text x="2051" y="7197" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2051" dy="0">DeepSeek V4.1 Flash</tspan>
+<tspan x="2051" dy="27.3">Thinking tắt • JSON có nguồn</tspan>
+<tspan x="2051" dy="27.3">Chạy khi LLM được bật</tspan>
+</text>
+<rect x="2630" y="7130" width="470" height="235" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="2656" y="7151" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2656" dy="0">M5  Chọn lượt cần soát</tspan>
+</text>
+<text x="2656" y="7197" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2656" dy="0">Confidence theo tín hiệu có sẵn</tspan>
+<tspan x="2656" dy="27.3">Ngân sách mặc định ~20%</tspan>
+<tspan x="2656" dy="27.3">Thời lượng các lượt dự đoán</tspan>
+</text>
+<rect x="3235" y="7130" width="470" height="235" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="3261" y="7151" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="3261" dy="0">M4  Nhóm lượt nói</tspan>
+</text>
+<text x="3261" y="7197" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="3261" dy="0">Gộp lượt gần nhau cùng người</tspan>
+<tspan x="3261" dy="27.3">Chuẩn bị bản chữ dễ đọc</tspan>
+<tspan x="3261" dy="27.3">Giữ dữ liệu gốc riêng</tspan>
+</text>
+<polyline points="2503,6767.5 2622,6767.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="3108,6767.5 3227,6767.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="3470.0,6893 3470.0,7122" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="3227,7247.5 3108,7247.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="2622,7247.5 2503,7247.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="2025" y="7590" width="790" height="230" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="2051" y="7611" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Lưu trữ để mở lại và đối chiếu</tspan>
+</text>
+<text x="2051" y="7657" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2051" dy="0">File gốc / transcript model / artifact / cache</tspan>
+<tspan x="2051" dy="27.3">SQLite: công việc xử lý, bản sửa, tên người nói,</tspan>
+<tspan x="2051" dy="27.3">revision, lịch sử thay đổi và lịch sử hỏi đáp</tspan>
+</text>
+<rect x="2915" y="7590" width="790" height="230" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="2941" y="7611" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2941" dy="0">Phạm vi hiện có trên website</tspan>
+</text>
+<text x="2941" y="7657" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2941" dy="0">Upload file và xử lý sau cuộc họp</tspan>
+<tspan x="2941" dy="27.3">Một worker; demo local, chưa có phân quyền</tspan>
+<tspan x="2941" dy="27.3">Chưa nhận MP4; gợi ý Kimi mới có CLI</tspan>
+</text>
+<polyline points="2260.0,7373 2420.0,7582" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="2025" y="8030" width="1680" height="270" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="2051" y="8051" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Cấu hình hiện tại và giới hạn cần hiểu</tspan>
+</text>
+<text x="2051" y="8097" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="2051" dy="0">Web: localhost:3000  •  API: localhost:8000  •  DiariZen + DiCoW, beam 1.</tspan>
+<tspan x="2051" dy="27.3">DeepSeek dùng endpoint đã cấu hình, thinking=false. Không có key / credential trong sơ đồ.</tspan>
+<tspan x="2051" dy="27.3">Confidence chưa được hiệu chỉnh đầy đủ; cờ chỉ giúp ưu tiên nghe, không đảm bảo câu còn lại đúng.</tspan>
+<tspan x="2051" dy="27.3">Biên bản / trả lời có nguồn vẫn cần kiểm chứng ý nghĩa; chất lượng trên họp thật còn đang nghiệm thu.</tspan>
+</text>
+<rect x="4020" y="0" width="5760" height="1170" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="4021" y="1" width="5758" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="4076" y="34" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="4076" dy="0">DỰ ÁN THỰC TẾ  |  CÁC LUỒNG CẦN HOÀN THIỆN</tspan>
+</text>
+<text x="4076" y="90" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4076" dy="0">07–15 • Thiết kế bổ sung cho vận hành, dữ liệu và phát hành • Chưa phải các chức năng đã được triển khai đầy đủ</tspan>
+</text>
+<rect x="4085" y="210" width="1785" height="185" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="4111" y="231" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">07  Tài khoản và quyền truy cập</tspan>
+</text>
+<text x="4111" y="277" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Đăng nhập → vai trò → đúng cuộc họp → cho phép thao tác</tspan>
+</text>
+<rect x="6005" y="210" width="1785" height="185" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="6031" y="231" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6031" dy="0">08  Vòng đời cuộc họp</tspan>
+</text>
+<text x="6031" y="277" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6031" dy="0">Xử lý → soát → chốt → chia sẻ → lưu trữ / xóa</tspan>
+</text>
+<rect x="7925" y="210" width="1785" height="185" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="7951" y="231" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7951" dy="0">09  Điều phối công việc xử lý</tspan>
+</text>
+<text x="7951" y="277" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7951" dy="0">Chống trùng → claim job → xử lý → retry / hủy / xử lý lỗi</tspan>
+</text>
+<rect x="4085" y="480" width="1785" height="185" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="4111" y="501" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">10  Luồng dữ liệu và ranh giới truy cập</tspan>
+</text>
+<text x="4111" y="547" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Audio → API → worker → bản chữ → LLM → đầu ra</tspan>
+</text>
+<rect x="6005" y="480" width="1785" height="185" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="6031" y="501" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6031" dy="0">11  Sao lưu, phục hồi và xóa dữ liệu</tspan>
+</text>
+<text x="6031" y="547" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6031" dy="0">Snapshot nhất quán → kiểm tra khôi phục → giữ / xóa</tspan>
+</text>
+<rect x="7925" y="480" width="1785" height="185" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="7951" y="501" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7951" dy="0">12  Giám sát và xử lý sự cố</tspan>
+</text>
+<text x="7951" y="547" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7951" dy="0">Tín hiệu → cảnh báo → phân loại → khôi phục → theo dõi</tspan>
+</text>
+<rect x="4085" y="750" width="1785" height="185" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="4111" y="771" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">13  Kiểm thử, phát hành và rollback</tspan>
+</text>
+<text x="4111" y="817" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Pull request → CI → staging → phát hành → xác minh</tspan>
+</text>
+<rect x="6005" y="750" width="1785" height="185" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="6031" y="771" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6031" dy="0">14  Đánh giá và phát hành mô hình</tspan>
+</text>
+<text x="6031" y="817" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6031" dy="0">Nhãn đã soát → dev/test → đo chất lượng → chốt cấu hình</tspan>
+</text>
+<rect x="7925" y="750" width="1785" height="185" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="7951" y="771" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7951" dy="0">15  Nghiệm thu và bàn giao</tspan>
+</text>
+<text x="7951" y="817" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7951" dy="0">Tiêu chí → UAT họp thật → sửa lỗi → bàn giao vận hành</tspan>
+</text>
+<text x="4085" y="1050" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="24" dominant-baseline="hanging">
+<tspan x="4085" dy="0">VIỀN LIỀN + “CÓ TRONG REPO”: cơ chế đã có.  VIỀN NÉT ĐỨT + “ĐỀ XUẤT”: thiết kế bổ sung, chưa triển khai.</tspan>
+</text>
+<text x="4085" y="1100" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4085" dy="0">Các nhánh và bước mới mô tả cách hoàn thiện sản phẩm; sơ đồ không thay đổi mã ứng dụng, hạ tầng hoặc quyền truy cập.</tspan>
+</text>
+<rect x="4020" y="1380" width="1840" height="2150" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="4021" y="1381" width="1838" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="4076" y="1414" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="4076" dy="0">07  |  TÀI KHOẢN &amp; PHÂN QUYỀN</tspan>
+</text>
+<text x="4076" y="1470" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4076" dy="0">THIẾT KẾ ĐỀ XUẤT • Áp dụng cho xem, sửa, audio, hỏi đáp, xuất file và quản lý cuộc họp</tspan>
+</text>
+<rect x="4085" y="1600" width="700" height="185" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="4111" y="1621" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">ĐỀ XUẤT · Truy cập ứng dụng</tspan>
+</text>
+<text x="4111" y="1667" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Đăng nhập bằng email / tài khoản tổ chức</tspan>
+<tspan x="4111" dy="27.3">Chọn không gian làm việc của nhóm</tspan>
+</text>
+<rect x="5060" y="1600" width="700" height="185" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="5086" y="1621" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">ĐỀ XUẤT · Kiểm tra danh tính / phiên</tspan>
+</text>
+<text x="5086" y="1667" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">Tài khoản còn hoạt động, phiên hợp lệ</tspan>
+<tspan x="5086" dy="27.3">Hết hạn → yêu cầu đăng nhập lại</tspan>
+</text>
+<rect x="4085" y="1970" width="700" height="185" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="4111" y="1991" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">ĐỀ XUẤT · Không xác thực được</tspan>
+</text>
+<text x="4111" y="2037" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Báo lỗi phù hợp; không trả nội dung cuộc họp</tspan>
+<tspan x="4111" dy="27.3">Cho phép đăng nhập hoặc khôi phục tài khoản</tspan>
+</text>
+<rect x="5060" y="1970" width="700" height="185" rx="16" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="5086" y="1991" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">ĐỀ XUẤT · Có quyền trong nhóm?</tspan>
+</text>
+<text x="5086" y="2037" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">Xác nhận thành viên + vai trò phía server</tspan>
+<tspan x="5086" dy="27.3">Không tin vai trò do trình duyệt gửi lên</tspan>
+</text>
+<rect x="4085" y="2340" width="700" height="185" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="4111" y="2361" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">ĐỀ XUẤT · Từ chối truy cập</tspan>
+</text>
+<text x="4111" y="2407" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Không cho đọc / tải audio / xem nguồn</tspan>
+<tspan x="4111" dy="27.3">Không trả dữ liệu của người hoặc nhóm khác</tspan>
+</text>
+<rect x="5060" y="2340" width="700" height="185" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="5086" y="2361" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">ĐỀ XUẤT · Kiểm tra tài nguyên cụ thể</tspan>
+</text>
+<text x="5086" y="2407" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">Đúng workspace và đúng cuộc họp</tspan>
+<tspan x="5086" dy="27.3">Kiểm tra lại trước mọi thao tác dữ liệu</tspan>
+</text>
+<rect x="5060" y="2710" width="700" height="185" rx="16" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="5086" y="2731" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">ĐỀ XUẤT · Thao tác có được phép?</tspan>
+</text>
+<text x="5086" y="2777" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">Người xem: xem; người sửa: chỉnh nội dung</tspan>
+<tspan x="5086" dy="27.3">Chủ sở hữu / quản trị: quản lý chia sẻ, xóa</tspan>
+</text>
+<rect x="5060" y="3080" width="700" height="185" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="5086" y="3101" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">ĐỀ XUẤT · Thực hiện và ghi nhận</tspan>
+</text>
+<text x="5086" y="3147" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">Thao tác theo quyền, lưu audit tối thiểu</tspan>
+<tspan x="5086" dy="27.3">Mất quyền → chặn các request tiếp theo</tspan>
+</text>
+<rect x="4085" y="3080" width="700" height="185" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="4111" y="3101" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">ĐỀ XUẤT · Kết thúc phiên / thu hồi quyền</tspan>
+</text>
+<text x="4111" y="3147" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Đăng xuất hoặc khóa tài khoản, thu hồi phiên</tspan>
+<tspan x="4111" dy="27.3">Liên kết tải có hạn cũng cần được kiểm soát</tspan>
+</text>
+<polyline points="4793,1692.5 5052,1692.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="5410.0,1793 5410.0,1962" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="5420.0" y="1852.5" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="5420.0" dy="0">Phiên hợp lệ</tspan>
+</text>
+<polyline points="5052,1692.5 4920,1692.0 4920,2062.0 4793,2062.5" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="4805" y="1820" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="4805" dy="0">Không hợp lệ</tspan>
+</text>
+<polyline points="5052,2062.5 4920,2062.0 4920,2432.0 4793,2432.5" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="4840" y="2190" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="4840" dy="0">Không</tspan>
+</text>
+<polyline points="5410.0,2163 5410.0,2332" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="5420.0" y="2222.5" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="5420.0" dy="0">Có</tspan>
+</text>
+<polyline points="5410.0,2533 5410.0,2702" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="5410.0,2903 5410.0,3072" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="5420.0" y="2962.5" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="5420.0" dy="0">Cho phép</tspan>
+</text>
+<polyline points="5052,2802.5 4920,2802.0 4920,2432.0 4793,2432.5" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)" stroke-dasharray="10 7"/>
+<polyline points="5052,3172.5 4793,3172.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="4085" y="3350" width="1675" height="145" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="4111" y="3371" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Khoảng trống hiện tại</tspan>
+</text>
+<text x="4111" y="3417" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Repo đang phục vụ demo local, chưa có tài khoản / workspace / ownership.</tspan>
+<tspan x="4111" dy="27.3">Luồng này cần triển khai cả ở API và đường tải audio/file; ẩn nút trên web không thay cho kiểm tra quyền.</tspan>
+</text>
+<rect x="5980" y="1380" width="1840" height="2150" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="5981" y="1381" width="1838" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="6036" y="1414" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="6036" dy="0">08  |  VÒNG ĐỜI CUỘC HỌP</tspan>
+</text>
+<text x="6036" y="1470" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6036" dy="0">KẾT HỢP HIỆN CÓ + ĐỀ XUẤT • Tách trạng thái xử lý kỹ thuật khỏi trạng thái nghiệp vụ</tspan>
+</text>
+<rect x="6045" y="1600" width="700" height="185" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="6071" y="1621" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">CÓ TRONG REPO · Tạo cuộc họp từ file</tspan>
+</text>
+<text x="6071" y="1667" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Lưu âm thanh gốc và mã cuộc họp</tspan>
+<tspan x="6071" dy="27.3">Sau upload có thể theo dõi tiến độ</tspan>
+</text>
+<rect x="7020" y="1600" width="700" height="185" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="7046" y="1621" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">CÓ TRONG REPO · Đang chờ xử lý</tspan>
+</text>
+<text x="7046" y="1667" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">Trạng thái job: queued</tspan>
+<tspan x="7046" dy="27.3">Không coi là đã có transcript để nghiệm thu</tspan>
+</text>
+<rect x="6045" y="1970" width="700" height="185" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="6071" y="1991" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">CÓ TRONG REPO · Xử lý thất bại / thử lại</tspan>
+</text>
+<text x="6071" y="2037" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Trạng thái job: failed; giữ lý do lỗi</tspan>
+<tspan x="6071" dy="27.3">Người dùng chủ động gửi lại việc xử lý</tspan>
+</text>
+<rect x="7020" y="1970" width="700" height="185" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="7046" y="1991" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">CÓ TRONG REPO · Đang xử lý → hoàn tất</tspan>
+</text>
+<text x="7046" y="2037" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">running → complete khi pipeline kết thúc</tspan>
+<tspan x="7046" dy="27.3">Hoàn tất xử lý chưa đảm bảo nội dung đúng</tspan>
+</text>
+<rect x="6045" y="2340" width="700" height="185" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="6071" y="2361" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">CÓ TRONG REPO · Nghe và sửa kết quả</tspan>
+</text>
+<text x="6071" y="2407" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Chỉnh text / speaker; giữ lịch sử phiên bản</tspan>
+<tspan x="6071" dy="27.3">Tạo lại biên bản nếu nội dung đã thay đổi</tspan>
+</text>
+<rect x="7020" y="2340" width="700" height="185" rx="16" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="7046" y="2361" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">ĐỀ XUẤT · Chờ duyệt nội dung</tspan>
+</text>
+<text x="7046" y="2407" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">Đánh giá theo tiêu chí nghiệp vụ</tspan>
+<tspan x="7046" dy="27.3">Tách khỏi job status đang là complete</tspan>
+</text>
+<rect x="6045" y="2710" width="700" height="185" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="6071" y="2731" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">ĐỀ XUẤT · Yêu cầu chỉnh sửa</tspan>
+</text>
+<text x="6071" y="2777" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Ghi rõ đoạn, lý do và người cần xử lý</tspan>
+<tspan x="6071" dy="27.3">Bản nội dung trước vẫn có dấu phiên bản</tspan>
+</text>
+<rect x="7020" y="2710" width="700" height="185" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="7046" y="2731" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">ĐỀ XUẤT · Chốt một phiên bản</tspan>
+</text>
+<text x="7046" y="2777" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">Người có quyền xác nhận nội dung đã duyệt</tspan>
+<tspan x="7046" dy="27.3">Sửa sau chốt → tạo bản mới cần duyệt lại</tspan>
+</text>
+<rect x="6045" y="3080" width="700" height="185" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="6071" y="3101" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">ĐỀ XUẤT · Lưu trữ / khôi phục / xóa</tspan>
+</text>
+<text x="6071" y="3147" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Theo quyền và thời hạn giữ đã chọn</tspan>
+<tspan x="6071" dy="27.3">Xử lý file, cache, liên kết theo luồng [11]</tspan>
+</text>
+<rect x="7020" y="3080" width="700" height="185" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="7046" y="3101" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">ĐỀ XUẤT · Chia sẻ bản đã chốt</tspan>
+</text>
+<text x="7046" y="3147" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">Chỉ người được phép; có thể thu hồi quyền</tspan>
+<tspan x="7046" dy="27.3">Liên kết gắn với phiên bản cụ thể</tspan>
+</text>
+<polyline points="6753,1692.5 7012,1692.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="7370.0,1793 7370.0,1962" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="7012,2062.5 6753,2062.5" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="6892.5" y="2037.5" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="6892.5" dy="0">Lỗi</tspan>
+</text>
+<polyline points="6753,2062.5 6880,2062.0 6880,1692.0 7012,1692.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)" stroke-dasharray="10 7"/>
+<polyline points="7370.0,2163 7370.0,2332" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="7012,2432.5 6753,2432.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="6892.5" y="2407.5" fill="#868e96" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="6892.5" dy="0">Nghe sửa / gửi duyệt</tspan>
+</text>
+<polyline points="7370.0,2533 7370.0,2702" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="7380.0" y="2592.5" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="7380.0" dy="0">Được duyệt</tspan>
+</text>
+<polyline points="7012,2432.5 6910,2432.0 6910,2802.0 6753,2802.5" fill="none" stroke="#e67700" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="6780" y="2590" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="6780" dy="0">Chưa đạt</tspan>
+</text>
+<polyline points="6395.0,2702 6395.0,2533" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)" stroke-dasharray="10 7"/>
+<polyline points="7370.0,2903 7370.0,3072" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="7012,3172.5 6753,3172.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="6045" y="3350" width="1675" height="145" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="6071" y="3371" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Đừng nhầm “complete” với “đã được người dùng duyệt”</tspan>
+</text>
+<text x="6071" y="3417" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Queued / running / complete / failed và soát sửa đã có. Duyệt, chia sẻ có quyền, lưu trữ và xóa là đề xuất.</tspan>
+<tspan x="6071" dy="27.3">Revision hiện có giúp phát hiện kết quả cũ; trạng thái nghiệp vụ cần thêm trường và quy tắc chuyển riêng.</tspan>
+</text>
+<rect x="7940" y="1380" width="1840" height="2150" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="7941" y="1381" width="1838" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="7996" y="1414" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="7996" dy="0">09  |  HÀNG ĐỢI, RETRY &amp; HỦY XỬ LÝ</tspan>
+</text>
+<text x="7996" y="1470" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7996" dy="0">KẾT HỢP HIỆN CÓ + ĐỀ XUẤT • Tránh chạy trùng và đảm bảo trạng thái nhất quán khi có sự cố</tspan>
+</text>
+<rect x="8005" y="1600" width="700" height="185" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="8031" y="1621" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">CÓ TRONG REPO · API nhận yêu cầu xử lý</tspan>
+</text>
+<text x="8031" y="1667" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Nhận file / yêu cầu từ người dùng</tspan>
+<tspan x="8031" dy="27.3">Job hiện được lưu trong SQLite</tspan>
+</text>
+<rect x="8980" y="1600" width="700" height="185" rx="16" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="9006" y="1621" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">ĐỀ XUẤT · Chặn yêu cầu trùng</tspan>
+</text>
+<text x="9006" y="1667" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">Idempotency key theo người / request</tspan>
+<tspan x="9006" dy="27.3">Trùng: trả job cũ; mới: tạo job và xếp hàng</tspan>
+</text>
+<rect x="8005" y="1970" width="700" height="185" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="8031" y="1991" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">ĐỀ XUẤT · Yêu cầu hủy</tspan>
+</text>
+<text x="8031" y="2037" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Kiểm tra quyền; đánh dấu cancel_requested</tspan>
+<tspan x="8031" dy="27.3">Worker dừng tại điểm an toàn, dọn tài nguyên</tspan>
+</text>
+<rect x="8980" y="1970" width="700" height="185" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="9006" y="1991" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">CÓ TRONG REPO · Lưu và lấy việc từ hàng đợi</tspan>
+</text>
+<text x="9006" y="2037" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">SQLite lưu job; một worker xử lý tuần tự</tspan>
+<tspan x="9006" dy="27.3">Khởi động lại đưa job running về queued</tspan>
+</text>
+<rect x="8005" y="2340" width="700" height="185" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="8031" y="2361" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">ĐỀ XUẤT · Dừng tự chạy / hàng đợi lỗi</tspan>
+</text>
+<text x="8031" y="2407" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Lỗi cố định hoặc hết số lần retry</tspan>
+<tspan x="8031" dy="27.3">Giữ chẩn đoán để người vận hành xử lý</tspan>
+</text>
+<rect x="8980" y="2340" width="700" height="185" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="9006" y="2361" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">ĐỀ XUẤT · Claim job bằng lease</tspan>
+</text>
+<text x="9006" y="2407" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">Khi cần nhiều worker: nhận việc nguyên tử</tspan>
+<tspan x="9006" dy="27.3">Heartbeat / lease để phục hồi worker mất kết nối</tspan>
+</text>
+<rect x="8005" y="2710" width="700" height="185" rx="16" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="8031" y="2731" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">ĐỀ XUẤT · Phân loại lỗi trước khi retry</tspan>
+</text>
+<text x="8031" y="2777" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Tạm thời: mạng / tài nguyên → có thể thử lại</tspan>
+<tspan x="8031" dy="27.3">Dữ liệu hỏng / quyền sai → cần xử lý nguyên nhân</tspan>
+</text>
+<rect x="8980" y="2710" width="700" height="185" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="9006" y="2731" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">CÓ TRONG REPO · Chạy các stage và cache</tspan>
+</text>
+<text x="9006" y="2777" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">M1–M6; cập nhật tiến độ</tspan>
+<tspan x="9006" dy="27.3">Dùng lại cache khớp audio / config / runtime</tspan>
+</text>
+<rect x="8005" y="3080" width="700" height="185" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="8031" y="3101" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">ĐỀ XUẤT · Retry có giới hạn</tspan>
+</text>
+<text x="8031" y="3147" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Backoff + giới hạn lượt; log từng lần thử</tspan>
+<tspan x="8031" dy="27.3">Không retry vô hạn hay chạy trùng một job</tspan>
+</text>
+<rect x="8980" y="3080" width="700" height="185" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="9006" y="3101" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">CÓ TRONG REPO · Lưu kết quả / trạng thái cuối</tspan>
+</text>
+<text x="9006" y="3147" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">Cập nhật complete hoặc failed</tspan>
+<tspan x="9006" dy="27.3">Giao diện đọc lại tiến độ và kết quả</tspan>
+</text>
+<polyline points="8713,1692.5 8972,1692.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="9330.0,1793 9330.0,1962" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="9330.0,2163 9330.0,2332" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="9330.0,2533 9330.0,2702" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="9330.0,2903 9330.0,3072" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="9340.0" y="2962.5" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="9340.0" dy="0">Thành công</tspan>
+</text>
+<polyline points="8972,2062.5 8713,2062.5" fill="none" stroke="#1971c2" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="8852.5" y="2037.5" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="8852.5" dy="0">Người dùng hủy</tspan>
+</text>
+<polyline points="8972,2802.5 8713,2802.5" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="8852.5" y="2777.5" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="8852.5" dy="0">Lỗi</tspan>
+</text>
+<polyline points="8355.0,2702 8355.0,2533" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="8365.0" y="2592.5" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="8365.0" dy="0">Không retry</tspan>
+</text>
+<polyline points="8355.0,2903 8355.0,3072" fill="none" stroke="#e67700" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="8365.0" y="2962.5" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="8365.0" dy="0">Có thể retry</tspan>
+</text>
+<polyline points="8713,3172.5 8840,3172.0 8840,2062.0 8972,2062.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)" stroke-dasharray="10 7"/>
+<rect x="8005" y="3350" width="1675" height="145" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="8031" y="3371" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Phân biệt với hệ đang chạy</tspan>
+</text>
+<text x="8031" y="3417" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Hiện một worker có khóa process; chưa có lease, tự retry/backoff, hủy hoặc dead-letter queue.</tspan>
+<tspan x="8031" dy="27.3">Lỗi tạo biên bản được xử lý riêng để có thể giữ transcript; không bắt buộc chạy lại ASR cho mọi lỗi LLM.</tspan>
+</text>
+<rect x="4020" y="3750" width="1840" height="2460" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="4021" y="3751" width="1838" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="4076" y="3784" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="4076" dy="0">10  |  LUỒNG DỮ LIỆU &amp; RANH GIỚI TRUY CẬP</tspan>
+</text>
+<text x="4076" y="3840" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4076" dy="0">KẾT HỢP HIỆN CÓ + ĐỀ XUẤT • Dữ liệu nào đi qua đâu và thành phần nào được phép đọc</tspan>
+</text>
+<rect x="4085" y="3960" width="700" height="180" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="4111" y="3981" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">CÓ TRONG REPO · Trình duyệt người dùng</tspan>
+</text>
+<text x="4111" y="4027" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Gửi audio, câu hỏi và bản chỉnh sửa</tspan>
+<tspan x="4111" dy="27.3">Nhận bản chữ, dẫn chứng, tài liệu xuất</tspan>
+</text>
+<rect x="5060" y="3960" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="5086" y="3981" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">ĐỀ XUẤT · API kiểm tra quyền dữ liệu</tspan>
+</text>
+<text x="5086" y="4027" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">Xác thực + workspace + quyền của hành động</tspan>
+<tspan x="5086" dy="27.3">Từ chối truy cập chéo người / nhóm</tspan>
+</text>
+<rect x="4085" y="4310" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="4111" y="4331" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">CÓ TRONG REPO · Kho file local</tspan>
+</text>
+<text x="4111" y="4377" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Audio gốc, artifact và cache</tspan>
+<tspan x="4111" dy="27.3">Đường dẫn nội bộ không cần gửi cho client</tspan>
+</text>
+<rect x="5060" y="4310" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="5086" y="4331" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">CÓ TRONG REPO · Nhận file và lưu job</tspan>
+</text>
+<text x="5086" y="4377" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">Upload → lưu file → ghi job trong SQLite</tspan>
+<tspan x="5086" dy="27.3">Chỉ phản hồi trạng thái qua API</tspan>
+</text>
+<rect x="4085" y="4670" width="700" height="180" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="4111" y="4691" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">CÓ TRONG REPO · Dữ liệu gửi tới LLM</tspan>
+</text>
+<text x="4111" y="4737" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Biên bản: transcript; hỏi đáp: phần liên quan</tspan>
+<tspan x="4111" dy="27.3">Gửi chữ / ID nguồn, không gửi audio gốc</tspan>
+</text>
+<rect x="5060" y="4670" width="700" height="180" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="5086" y="4691" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">CÓ TRONG REPO · Worker đọc audio và tạo bản chữ</tspan>
+</text>
+<text x="5086" y="4737" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">DiariZen + DiCoW xử lý audio</tspan>
+<tspan x="5086" dy="27.3">Lưu text / speaker / timestamp dự đoán</tspan>
+</text>
+<rect x="4085" y="5030" width="700" height="180" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="4111" y="5051" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">CÓ TRONG REPO · LLM trả JSON, kiểm tra nguồn</tspan>
+</text>
+<text x="4111" y="5097" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Kiểm tra trường / ID, lấy thời gian từ transcript</tspan>
+<tspan x="4111" dy="27.3">API key ở server; client nhận kết quả đã kiểm tra</tspan>
+</text>
+<rect x="5060" y="5030" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="5086" y="5051" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">CÓ TRONG REPO · Bản gốc và bản sửa tách riêng</tspan>
+</text>
+<text x="5086" y="5097" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">SQLite: sửa text/speaker, revision, lịch sử</tspan>
+<tspan x="5086" dy="27.3">Artifact gốc dùng để đối chiếu lại</tspan>
+</text>
+<rect x="4085" y="5390" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="4111" y="5411" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">ĐỀ XUẤT · Kiểm soát egress và audit</tspan>
+</text>
+<text x="4111" y="5457" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Chọn phần dữ liệu được gửi ra provider</tspan>
+<tspan x="4111" dy="27.3">Ghi metadata cần thiết, không log credential</tspan>
+</text>
+<rect x="5060" y="5390" width="700" height="180" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="5086" y="5411" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">CÓ TRONG REPO · Kết quả và xuất tài liệu</tspan>
+</text>
+<text x="5086" y="5457" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">Trả bản chữ/biên bản/QA từ bản sửa hiện tại</tspan>
+<tspan x="5086" dy="27.3">Audio được phát qua endpoint của API</tspan>
+</text>
+<rect x="5060" y="5750" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="5086" y="5771" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">ĐỀ XUẤT · Tải file có quyền và thời hạn</tspan>
+</text>
+<text x="5086" y="5817" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">Nếu chuyển object storage: URL có TTL</tspan>
+<tspan x="5086" dy="27.3">Thu hồi truy cập theo quyền, hạn và phiên bản</tspan>
+</text>
+<rect x="4085" y="5750" width="700" height="180" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="4111" y="5771" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">ĐỀ XUẤT · Người dùng đọc / nghe / tải</tspan>
+</text>
+<text x="4111" y="5817" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Chỉ tài nguyên được phép</tspan>
+<tspan x="4111" dy="27.3">Quay lại nghe nguồn khi chưa chắc nội dung</tspan>
+</text>
+<polyline points="4793,4050.0 5052,4050.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="5410.0,4148 5410.0,4302" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="5052,4400.0 4793,4400.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="5410.0,4498 5410.0,4662" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="4435.0,4498 4435.0,4570 4920.0,4570 4920.0,4760 5052.0,4760.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="5410.0,4858 5410.0,5022" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="5052,4760.0 4793,4760.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="4435.0,4858 4435.0,5022" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="4793,5120.0 5052,5120.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="5410.0,5218 5410.0,5382" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="4435.0,5218 4435.0,5382" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="5410.0,5578 5410.0,5742" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="5052,5840.0 4793,5840.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="4085" y="6050" width="1675" height="140" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="4111" y="6071" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Ranh giới hiện có và phần cần bổ sung</tspan>
+</text>
+<text x="4111" y="6117" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Lưu file / SQLite / worker / gửi text tới LLM đã có. Quyền theo người, egress policy và URL có TTL chưa có.</tspan>
+<tspan x="4111" dy="27.3">Nếu mở nhiều nhóm dùng chung, quyền cần đi xuyên cả truy xuất bản chữ, audio, dẫn chứng và file xuất.</tspan>
+</text>
+<rect x="5980" y="3750" width="1840" height="2460" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="5981" y="3751" width="1838" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="6036" y="3784" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="6036" dy="0">11  |  SAO LƯU, KHÔI PHỤC &amp; XÓA DỮ LIỆU</tspan>
+</text>
+<text x="6036" y="3840" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6036" dy="0">THIẾT KẾ ĐỀ XUẤT • Hai nhánh: đảm bảo phục hồi và thực hiện vòng đời dữ liệu</tspan>
+</text>
+<rect x="6045" y="3960" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="6071" y="3981" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">ĐỀ XUẤT · Đến lịch / trước thay đổi lớn</tspan>
+</text>
+<text x="6071" y="4027" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Thống nhất mục tiêu mất dữ liệu tối đa (RPO)</tspan>
+<tspan x="6071" dy="27.3">Và thời gian phục hồi mục tiêu (RTO)</tspan>
+</text>
+<rect x="7020" y="3960" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="7046" y="3981" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">ĐỀ XUẤT · Tạo snapshot nhất quán</tspan>
+</text>
+<text x="7046" y="4027" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">Dùng cơ chế backup của SQLite / snapshot phù hợp</tspan>
+<tspan x="7046" dy="27.3">Không sao chép riêng file DB đang ghi WAL</tspan>
+</text>
+<rect x="6045" y="4310" width="700" height="180" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="6071" y="4331" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">ĐỀ XUẤT · Nhận yêu cầu xóa / hết hạn giữ</tspan>
+</text>
+<text x="6071" y="4377" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Xác định người có quyền và phạm vi dữ liệu</tspan>
+<tspan x="6071" dy="27.3">Tệp gốc, bản sửa, câu trả lời và liên kết liên quan</tspan>
+</text>
+<rect x="7020" y="4310" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="7046" y="4331" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">ĐỀ XUẤT · Lưu đủ dữ liệu cần phục hồi</tspan>
+</text>
+<text x="7046" y="4377" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">Database + audio + bản sửa + metadata phiên bản</tspan>
+<tspan x="7046" dy="27.3">Cache có thể tái tạo không thay cho bản gốc</tspan>
+</text>
+<rect x="6045" y="4670" width="700" height="180" rx="16" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="6071" y="4691" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">ĐỀ XUẤT · Kiểm tra và khóa phạm vi xóa</tspan>
+</text>
+<text x="6071" y="4737" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Theo thời hạn giữ đã thống nhất</tspan>
+<tspan x="6071" dy="27.3">Thu hồi link / chặn job mới dùng dữ liệu đang xóa</tspan>
+</text>
+<rect x="7020" y="4670" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="7046" y="4691" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">ĐỀ XUẤT · Checksum và nơi lưu riêng</tspan>
+</text>
+<text x="7046" y="4737" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">Kiểm tra tính toàn vẹn; mã hóa bản sao</tspan>
+<tspan x="7046" dy="27.3">Lưu tách máy / tách vùng lỗi với hệ đang chạy</tspan>
+</text>
+<rect x="6045" y="5030" width="700" height="180" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="6071" y="5051" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">ĐỀ XUẤT · Bản sao không dùng được</tspan>
+</text>
+<text x="6071" y="5097" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Cảnh báo, giữ bản tốt gần nhất</tspan>
+<tspan x="6071" dy="27.3">Sửa nguyên nhân và tạo lại bản sao</tspan>
+</text>
+<rect x="7020" y="5030" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="7046" y="5051" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">ĐỀ XUẤT · Khôi phục trong môi trường riêng</tspan>
+</text>
+<text x="7046" y="5097" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">Dựng lại DB + file + cấu hình tương thích</tspan>
+<tspan x="7046" dy="27.3">Không ghi đè hệ đang phục vụ để thử restore</tspan>
+</text>
+<rect x="6045" y="5390" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="6071" y="5411" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">ĐỀ XUẤT · Xóa theo phạm vi đã xác nhận</tspan>
+</text>
+<text x="6071" y="5457" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Gỡ file / dữ liệu / URL đã chọn</tspan>
+<tspan x="6071" dy="27.3">Chỉ dọn cache không còn tham chiếu</tspan>
+</text>
+<rect x="7020" y="5390" width="700" height="180" rx="16" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="7046" y="5411" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">ĐỀ XUẤT · Kiểm tra sau phục hồi</tspan>
+</text>
+<text x="7046" y="5457" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">Đối chiếu checksum, job, bản sửa và quyền</tspan>
+<tspan x="7046" dy="27.3">Mở thử audio, bản chữ, xuất tài liệu</tspan>
+</text>
+<rect x="6045" y="5750" width="700" height="180" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="6071" y="5771" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">ĐỀ XUẤT · Hoàn tất vòng đời dữ liệu</tspan>
+</text>
+<text x="6071" y="5817" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Lưu dấu vết xóa tối thiểu cần thiết</tspan>
+<tspan x="6071" dy="27.3">Bản sao cũ hết hạn theo chính sách backup</tspan>
+</text>
+<rect x="7020" y="5750" width="700" height="180" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="7046" y="5771" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">ĐỀ XUẤT · Bản sao đã kiểm chứng</tspan>
+</text>
+<text x="7046" y="5817" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">Ghi mốc dữ liệu, kết quả restore, thời gian phục hồi</tspan>
+<tspan x="7046" dy="27.3">Chỉ đánh dấu tốt khi đã kiểm tra dùng lại</tspan>
+</text>
+<polyline points="6753,4050.0 7012,4050.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="7370.0,4148 7370.0,4302" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="7370.0,4498 7370.0,4662" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="7370.0,4858 7370.0,5022" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="7370.0,5218 7370.0,5382" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="7370.0,5578 7370.0,5742" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="7380.0" y="5635.0" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="7380.0" dy="0">Đạt</tspan>
+</text>
+<polyline points="6753,5120.0 6830,5120.0 6830,4050.0 7012,4050.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)" stroke-dasharray="10 7"/>
+<polyline points="7012,5480.0 6880,5480.0 6880,5120.0 6753,5120.0" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="6770" y="5280" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="6770" dy="0">Chưa đạt</tspan>
+</text>
+<polyline points="6395.0,4498 6395.0,4662" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="6395.0,4858 6395.0,4920 6010.0,4920 6010.0,5300 6395.0,5300 6395.0,5382" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="6395.0,5578 6395.0,5742" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="6045" y="6050" width="1675" height="140" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="6071" y="6071" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Trạng thái và quy tắc phục hồi</tspan>
+</text>
+<text x="6071" y="6117" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Project hiện lưu dữ liệu local, chưa có lịch backup/restore hoặc API xóa dữ liệu.</tspan>
+<tspan x="6071" dy="27.3">RPO/RTO và thời hạn giữ phải được nhóm chốt; backup chỉ đáng tin khi restore đã được diễn tập.</tspan>
+</text>
+<rect x="7940" y="3750" width="1840" height="2460" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="7941" y="3751" width="1838" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="7996" y="3784" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="7996" dy="0">12  |  GIÁM SÁT &amp; XỬ LÝ SỰ CỐ</tspan>
+</text>
+<text x="7996" y="3840" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7996" dy="0">THIẾT KẾ ĐỀ XUẤT • Hiện đã có health, tiến độ và log lỗi; cần tổng hợp tín hiệu vận hành</tspan>
+</text>
+<rect x="8005" y="3960" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="8031" y="3981" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">ĐỀ XUẤT · Thu thập tín hiệu</tspan>
+</text>
+<text x="8031" y="4027" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">HTTP lỗi / latency, tuổi hàng đợi, stage thất bại</tspan>
+<tspan x="8031" dy="27.3">GPU/VRAM, provider lỗi/quota, usage LLM</tspan>
+</text>
+<rect x="8980" y="3960" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="9006" y="3981" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">ĐỀ XUẤT · Cảnh báo theo ngưỡng đã chốt</tspan>
+</text>
+<text x="9006" y="4027" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">Gắn job / service / phiên bản, tránh báo lặp</tspan>
+<tspan x="9006" dy="27.3">Chỉ báo metadata cần cho điều tra</tspan>
+</text>
+<rect x="8005" y="4310" width="700" height="180" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="8031" y="4331" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">ĐỀ XUẤT · Hạ tầng / worker / GPU</tspan>
+</text>
+<text x="8031" y="4377" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Thiếu tài nguyên, worker mất kết nối, runtime lỗi</tspan>
+<tspan x="8031" dy="27.3">Kiểm tra tải và tài nguyên trước khi retry</tspan>
+</text>
+<rect x="8980" y="4310" width="700" height="180" rx="16" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="9006" y="4331" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">ĐỀ XUẤT · Phân loại và xác định ảnh hưởng</tspan>
+</text>
+<text x="9006" y="4377" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">Một job, nhiều job hay toàn dịch vụ?</tspan>
+<tspan x="9006" dy="27.3">Lỗi dữ liệu / hạ tầng / provider / chất lượng?</tspan>
+</text>
+<rect x="8005" y="4670" width="700" height="180" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="8031" y="4691" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">ĐỀ XUẤT · Sai nội dung quan trọng</tspan>
+</text>
+<text x="8031" y="4737" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Ví dụ tên, số, thời hạn hoặc gán sai người</tspan>
+<tspan x="8031" dy="27.3">Đánh dấu cần soát, giữ nguồn, phân tích lỗi</tspan>
+</text>
+<rect x="8980" y="4670" width="700" height="180" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="9006" y="4691" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">ĐỀ XUẤT · LLM / API bên ngoài</tspan>
+</text>
+<text x="9006" y="4737" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">Quota, timeout, lỗi cấu trúc hoặc truy cập</tspan>
+<tspan x="9006" dy="27.3">Giữ transcript; không tự đổi provider ngoài cấu hình</tspan>
+</text>
+<rect x="8005" y="5030" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="8031" y="5051" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">ĐỀ XUẤT · Giao người xử lý sự cố</tspan>
+</text>
+<text x="8031" y="5097" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Ticket + chủ trách nhiệm + diễn biến</tspan>
+<tspan x="8031" dy="27.3">Không đính kèm key hoặc dữ liệu thừa</tspan>
+</text>
+<rect x="8980" y="5030" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="9006" y="5051" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">ĐỀ XUẤT · Giảm ảnh hưởng</tspan>
+</text>
+<text x="9006" y="5097" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">Tạm dừng việc lỗi / giảm tải / tắt nhánh LLM lỗi</tspan>
+<tspan x="9006" dy="27.3">Thông báo đúng trạng thái cho người dùng</tspan>
+</text>
+<rect x="8005" y="5390" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="8031" y="5411" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">ĐỀ XUẤT · Theo dõi mục tiêu phục vụ</tspan>
+</text>
+<text x="8031" y="5457" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Thống nhất ngưỡng chờ, thời gian xử lý, lỗi</tspan>
+<tspan x="8031" dy="27.3">Dùng số đo thực tế để điều chỉnh năng lực</tspan>
+</text>
+<rect x="8980" y="5390" width="700" height="180" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="9006" y="5411" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">ĐỀ XUẤT · Khôi phục và xác minh</tspan>
+</text>
+<text x="9006" y="5457" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">Doctor + health + job kiểm tra riêng</tspan>
+<tspan x="9006" dy="27.3">Kiểm tra cả kết quả và quyền, không chỉ HTTP 200</tspan>
+</text>
+<rect x="8005" y="5750" width="700" height="180" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="8031" y="5771" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">ĐỀ XUẤT · Cập nhật người dùng</tspan>
+</text>
+<text x="8031" y="5817" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Nêu ảnh hưởng và thao tác tiếp theo</tspan>
+<tspan x="8031" dy="27.3">Cho thử lại đúng bước khi hệ đã phục hồi</tspan>
+</text>
+<rect x="8980" y="5750" width="700" height="180" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="9006" y="5771" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">ĐỀ XUẤT · Kết thúc và ngăn tái diễn</tspan>
+</text>
+<text x="9006" y="5817" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">Xác định nguyên nhân; thêm kiểm tra hồi quy</tspan>
+<tspan x="9006" dy="27.3">Cập nhật runbook và theo dõi sau khôi phục</tspan>
+</text>
+<polyline points="8713,4050.0 8972,4050.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="9330.0,4148 9330.0,4302" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="8972,4400.0 8713,4400.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="9330.0,4498 9330.0,4662" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="8972,4400.0 8840,4400.0 8840,4760.0 8713,4760.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="7997,4400.0 7970,4400.0 7970,5120.0 7997,5120.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="9330.0,4858 9330.0,5022" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="8355.0,4858 8355.0,5022" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="8713,5120.0 8972,5120.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="9330.0,5218 9330.0,5382" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="9330.0,5578 9330.0,5742" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="8972,5840.0 8713,5840.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="8972,5480.0 8713,5480.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="8005" y="6050" width="1675" height="140" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="8031" y="6071" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Không nhầm với hệ quan sát đã triển khai</tspan>
+</text>
+<text x="8031" y="6117" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Health / lỗi job / summary_error hiện có. Dashboard tổng hợp, ngưỡng SLO, cảnh báo và runbook tự động chưa có.</tspan>
+<tspan x="8031" dy="27.3">Các hành động khôi phục là quy trình đề xuất; không có hệ giám sát nào được bật thêm từ bản vẽ này.</tspan>
+</text>
+<rect x="4020" y="6430" width="1840" height="1970" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="4021" y="6431" width="1838" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="4076" y="6464" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="4076" dy="0">13  |  CI, PHÁT HÀNH &amp; ROLLBACK</tspan>
+</text>
+<text x="4076" y="6520" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4076" dy="0">KẾT HỢP HIỆN CÓ + ĐỀ XUẤT • Lấy pipeline GitHub Actions hiện có làm nền</tspan>
+</text>
+<rect x="4085" y="6630" width="700" height="165" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="4111" y="6651" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">CÓ TRONG REPO · Push / pull request</tspan>
+</text>
+<text x="4111" y="6697" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">GitHub Actions được kích hoạt</tspan>
+<tspan x="4111" dy="27.3">Thay đổi code nằm trong nhánh để kiểm tra</tspan>
+</text>
+<rect x="5060" y="6630" width="700" height="165" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="5086" y="6651" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">CÓ TRONG REPO · Kiểm tra CI</tspan>
+</text>
+<text x="5086" y="6697" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">Python tests / Ruff / build; web type/build/E2E</tspan>
+<tspan x="5086" dy="27.3">Docker CPU + health / cấu hình Compose</tspan>
+</text>
+<rect x="4085" y="6960" width="700" height="165" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="4111" y="6981" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">ĐỀ XUẤT · Sửa lỗi kiểm tra</tspan>
+</text>
+<text x="4111" y="7027" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Xem log, sửa và bổ sung hồi quy phù hợp</tspan>
+<tspan x="4111" dy="27.3">Push lại để chạy các kiểm tra liên quan</tspan>
+</text>
+<rect x="5060" y="6960" width="700" height="165" rx="16" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="5086" y="6981" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">ĐỀ XUẤT · Duyệt thay đổi và chất lượng</tspan>
+</text>
+<text x="5086" y="7027" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">Code review + bằng chứng thí nghiệm / UAT</tspan>
+<tspan x="5086" dy="27.3">Thay model cần qua cổng chất lượng [14]</tspan>
+</text>
+<rect x="4085" y="7290" width="700" height="165" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="4111" y="7311" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">ĐỀ XUẤT · Kiểm tra migration / backup</tspan>
+</text>
+<text x="4111" y="7357" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Diễn tập DB trên bản sao trước</tspan>
+<tspan x="4111" dy="27.3">Chốt cách phục hồi và tương thích phiên bản</tspan>
+</text>
+<rect x="5060" y="7290" width="700" height="165" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="5086" y="7311" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">ĐỀ XUẤT · Đóng gói phiên bản phát hành</tspan>
+</text>
+<text x="5086" y="7357" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">Tag / image digest / model + config đã pin</tspan>
+<tspan x="5086" dy="27.3">Quản lý secrets ngoài image / repository</tspan>
+</text>
+<rect x="4085" y="7620" width="700" height="165" rx="16" fill="#fff5f5" stroke="#c92a2a" stroke-width="2"/>
+<text x="4111" y="7641" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">ĐỀ XUẤT · Rollback có kế hoạch</tspan>
+</text>
+<text x="4111" y="7687" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Trở về image/config tương thích đã xác nhận</tspan>
+<tspan x="4111" dy="27.3">DB phục hồi theo phương án đã diễn tập</tspan>
+</text>
+<rect x="5060" y="7620" width="700" height="165" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="5086" y="7641" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">ĐỀ XUẤT · Staging và canary</tspan>
+</text>
+<text x="5086" y="7687" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">Health / doctor / LLM probe / job mẫu riêng</tspan>
+<tspan x="5086" dy="27.3">Xác minh quyền và luồng xuất tài liệu</tspan>
+</text>
+<rect x="4085" y="7950" width="700" height="165" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="4111" y="7971" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">ĐỀ XUẤT · Xác minh phục hồi</tspan>
+</text>
+<text x="4111" y="8017" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Kiểm tra lỗi đã giảm và dữ liệu còn nhất quán</tspan>
+<tspan x="4111" dy="27.3">Ghi nguyên nhân trước lượt phát hành tiếp</tspan>
+</text>
+<rect x="5060" y="7950" width="700" height="165" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="5086" y="7971" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="5086" dy="0">ĐỀ XUẤT · Phát hành và theo dõi</tspan>
+</text>
+<text x="5086" y="8017" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="5086" dy="0">Bật theo phạm vi được duyệt</tspan>
+<tspan x="5086" dy="27.3">Theo dõi tín hiệu [12], quay lui nếu không đạt</tspan>
+</text>
+<polyline points="4793,6712.5 5052,6712.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="5410.0,6803 5410.0,6952" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="5420.0" y="6852.5" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="5420.0" dy="0">CI đạt</tspan>
+</text>
+<polyline points="5052,6712.5 4920,6712.0 4920,7042.0 4793,7042.5" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="4835" y="6850" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="4835" dy="0">CI lỗi</tspan>
+</text>
+<polyline points="4435.0,6952 4435.0,6803" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)" stroke-dasharray="10 7"/>
+<polyline points="5410.0,7133 5410.0,7282" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="5052,7372.5 4793,7372.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="4793,7372.5 4920,7372.0 4920,7540.0 5410,7540.0 5410.0,7612.0" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="5410.0,7793 5410.0,7942" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="5420.0" y="7842.5" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="5420.0" dy="0">Đạt</tspan>
+</text>
+<polyline points="5052,7702.5 4793,7702.5" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="4932.5" y="7677.5" fill="#c92a2a" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="4932.5" dy="0">Không đạt</tspan>
+</text>
+<polyline points="4435.0,7793 4435.0,7942" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="5052,8032.5 4920,8032.0 4920,7702.0 4793,7702.5" fill="none" stroke="#c92a2a" stroke-width="2.5" marker-end="url(#tip)" stroke-dasharray="10 7"/>
+<rect x="4085" y="8220" width="1675" height="145" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="4111" y="8241" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="4111" dy="0">Phần hiện có và phần chưa có</tspan>
+</text>
+<text x="4111" y="8287" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="4111" dy="0">CI kiểm tra phần mềm và Docker đã có. CD, môi trường staging, canary, tag release và rollback chưa tự động hóa.</tspan>
+<tspan x="4111" dy="27.3">CI qua không thay nghiệm thu chất lượng model hoặc quyền truy cập ở môi trường thật.</tspan>
+</text>
+<rect x="5980" y="6430" width="1840" height="1970" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="5981" y="6431" width="1838" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="6036" y="6464" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="6036" dy="0">14  |  ĐÁNH GIÁ &amp; CHỐT MODEL / CẤU HÌNH</tspan>
+</text>
+<text x="6036" y="6520" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6036" dy="0">KẾT HỢP HIỆN CÓ + ĐỀ XUẤT • Chất lượng ASR, phân người và biên bản/hỏi đáp cần chấm riêng</tspan>
+</text>
+<rect x="6045" y="6630" width="700" height="165" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="6071" y="6651" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">CÓ TRONG REPO · Công cụ nguồn và provenance</tspan>
+</text>
+<text x="6071" y="6697" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Nguồn, checksum, manifest, scorer đã có</tspan>
+<tspan x="6071" dy="27.3">Theo dõi dataset/model/config dùng trong phép đo</tspan>
+</text>
+<rect x="7020" y="6630" width="700" height="165" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="7046" y="6651" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">ĐỀ XUẤT · Nhãn họp thật được nghe rà</tspan>
+</text>
+<text x="7046" y="6697" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">Chép chữ, người nói và khoảng speech/overlap</tspan>
+<tspan x="7046" dy="27.3">Người thứ hai rà đoạn khó / tên / số / thời hạn</tspan>
+</text>
+<rect x="6045" y="6960" width="700" height="165" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="6071" y="6981" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">ĐỀ XUẤT · Xử lý nhãn chưa rõ</tspan>
+</text>
+<text x="6071" y="7027" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Đánh dấu đoạn không nghe được, kiểm tra nguồn</tspan>
+<tspan x="6071" dy="27.3">Không lấy output model làm chuẩn mặc định</tspan>
+</text>
+<rect x="7020" y="6960" width="700" height="165" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="7046" y="6981" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">CÓ TRONG REPO · Công cụ khóa dev / test</tspan>
+</text>
+<text x="7046" y="7027" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">Chọn dev để thử, giữ test độc lập</tspan>
+<tspan x="7046" dy="27.3">Bộ họp thật đại diện vẫn cần hoàn thiện</tspan>
+</text>
+<rect x="6045" y="7290" width="700" height="165" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="6071" y="7311" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">ĐỀ XUẤT · Thu thập lỗi thực tế</tspan>
+</text>
+<text x="6071" y="7357" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Nhóm lỗi nhận chữ / speaker / summary / QA</tspan>
+<tspan x="6071" dy="27.3">Quay về bộ dữ liệu / dev, không tuning bằng test</tspan>
+</text>
+<rect x="7020" y="7290" width="700" height="165" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="7046" y="7311" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">CÓ TRONG REPO · Chạy đối chứng trên dev</tspan>
+</text>
+<text x="7046" y="7357" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">Beam / model / confidence / prompt theo protocol</tspan>
+<tspan x="7046" dy="27.3">Ghi cả chất lượng, thời gian và tài nguyên</tspan>
+</text>
+<rect x="6045" y="7620" width="700" height="165" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="6071" y="7641" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">ĐỀ XUẤT · Cho phép dùng cấu hình mới</tspan>
+</text>
+<text x="6071" y="7687" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Gắn phiên bản và phạm vi đạt nghiệm thu</tspan>
+<tspan x="6071" dy="27.3">Giữ baseline / model cũ để đối chiếu hoặc quay lui</tspan>
+</text>
+<rect x="7020" y="7620" width="700" height="165" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="7046" y="7641" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">CÓ TRONG REPO · Công cụ đóng băng cấu hình</tspan>
+</text>
+<text x="7046" y="7687" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">Giữ checkpoint, scorer và lựa chọn đã đo</tspan>
+<tspan x="7046" dy="27.3">Không thay protocol giữa lúc xem kết quả test</tspan>
+</text>
+<rect x="6045" y="7950" width="700" height="165" rx="16" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="6071" y="7971" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">ĐỀ XUẤT · Đạt tiêu chí nhóm đã chốt?</tspan>
+</text>
+<text x="6071" y="8017" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Không tăng lỗi quan trọng, có bằng chứng</tspan>
+<tspan x="6071" dy="27.3">Lợi ích đủ rõ và công nghe sửa chấp nhận được</tspan>
+</text>
+<rect x="7020" y="7950" width="700" height="165" rx="16" fill="#e6fcf5" stroke="#087f5b" stroke-width="2"/>
+<text x="7046" y="7971" fill="#087f5b" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="7046" dy="0">CÓ TRONG REPO · Bộ chấm và runner đánh giá</tspan>
+</text>
+<text x="7046" y="8017" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7046" dy="0">WER/CER, DER, cpWER/tcpWER; QA status/ID</tspan>
+<tspan x="7046" dy="27.3">Semantic và công soát cần người đánh giá</tspan>
+</text>
+<polyline points="6753,6712.5 7012,6712.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="7370.0,6803 7370.0,6952" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="7012,6712.5 6880,6712.0 6880,7042.0 6753,7042.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)" stroke-dasharray="10 7"/>
+<polyline points="7370.0,7133 7370.0,7282" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="7370.0,7463 7370.0,7612" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="7370.0,7793 7370.0,7942" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="7012,8032.5 6753,8032.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="6395.0,7942 6395.0,7793" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="6405.0" y="7842.5" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="6405.0" dy="0">Đạt</tspan>
+</text>
+<polyline points="6037,8032.5 6010,8032.0 6010,7372.0 6037,7372.5" fill="none" stroke="#e67700" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="6050" y="7810" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="6050" dy="0">Chưa đạt</tspan>
+</text>
+<polyline points="6753,7372.5 7012,7372.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)" stroke-dasharray="10 7"/>
+<rect x="6045" y="8220" width="1675" height="145" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="6071" y="8241" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Hiện trạng nghiên cứu</tspan>
+</text>
+<text x="6071" y="8287" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="6071" dy="0">Có công cụ và các lượt đo đã lưu; chưa đủ nghiệm thu chất lượng trên bộ họp Việt đại diện đã nghe rà.</tspan>
+<tspan x="6071" dy="27.3">Không tự fine-tune hoặc đổi default chỉ vì một điểm dev tốt hơn; ngưỡng đạt cần được nhóm thống nhất.</tspan>
+</text>
+<rect x="7940" y="6430" width="1840" height="1970" rx="0" fill="#ffffff" stroke="#dee2e6" stroke-width="2"/>
+<rect x="7941" y="6431" width="1838" height="142" rx="0" fill="#f8f9fa" stroke="#f1f3f5" stroke-width="0"/>
+<text x="7996" y="6464" fill="#172b4d" font-family="Arial, Helvetica, sans-serif" font-size="34" dominant-baseline="hanging">
+<tspan x="7996" dy="0">15  |  NGHIỆM THU NGƯỜI DÙNG &amp; BÀN GIAO</tspan>
+</text>
+<text x="7996" y="6520" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="7996" dy="0">THIẾT KẾ ĐỀ XUẤT • Có tiêu chí rõ, người xác nhận và bằng chứng cho mỗi lần bàn giao</tspan>
+</text>
+<rect x="8005" y="6630" width="700" height="165" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="8031" y="6651" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">ĐỀ XUẤT · Chốt phạm vi và tiêu chí</tspan>
+</text>
+<text x="8031" y="6697" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Vai trò, tình huống họp, loại dữ liệu</tspan>
+<tspan x="8031" dy="27.3">Đầu ra cần đúng, lỗi nào phải sửa trước</tspan>
+</text>
+<rect x="8980" y="6630" width="700" height="165" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="9006" y="6651" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">ĐỀ XUẤT · Chuẩn bị môi trường UAT</tspan>
+</text>
+<text x="9006" y="6697" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">Phiên bản cố định; tài khoản / quyền đúng</tspan>
+<tspan x="9006" dy="27.3">Audio họp thật + checklist đã thống nhất</tspan>
+</text>
+<rect x="8005" y="6960" width="700" height="165" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="8031" y="6981" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">ĐỀ XUẤT · Sửa và kiểm tra hồi quy</tspan>
+</text>
+<text x="8031" y="7027" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Gắn bản sửa với ticket, thêm case khi cần</tspan>
+<tspan x="8031" dy="27.3">Chạy lại trường hợp lỗi và phần bị ảnh hưởng</tspan>
+</text>
+<rect x="8980" y="6960" width="700" height="165" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="9006" y="6981" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">ĐỀ XUẤT · Chạy tình huống đầu-cuối</tspan>
+</text>
+<text x="9006" y="7027" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">Upload → nghe/sửa → biên bản/QA → xuất file</tspan>
+<tspan x="9006" dy="27.3">Kiểm tra cả lỗi mạng, nguồn, quyền và bản cũ</tspan>
+</text>
+<rect x="8005" y="7290" width="700" height="165" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="8031" y="7311" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">ĐỀ XUẤT · Ghi lỗi và ưu tiên</tspan>
+</text>
+<text x="8031" y="7357" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Bước tái hiện / kết quả mong muốn / bằng chứng</tspan>
+<tspan x="8031" dy="27.3">Phân mức ảnh hưởng và người phụ trách</tspan>
+</text>
+<rect x="8980" y="7290" width="700" height="165" rx="16" fill="#fff9db" stroke="#e67700" stroke-width="2"/>
+<text x="9006" y="7311" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">ĐỀ XUẤT · Người dùng xác nhận đạt?</tspan>
+</text>
+<text x="9006" y="7357" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">Nội dung có thể dùng, nguồn kiểm tra được</tspan>
+<tspan x="9006" dy="27.3">Không chỉ xét HTTP 200 hay file tải thành công</tspan>
+</text>
+<rect x="8005" y="7620" width="700" height="165" rx="16" fill="#e7f5ff" stroke="#1971c2" stroke-width="2"/>
+<text x="8031" y="7641" fill="#1971c2" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">ĐỀ XUẤT · Hướng dẫn sử dụng / vận hành</tspan>
+</text>
+<text x="8031" y="7687" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Cách nghe soát và xử lý kết quả chưa chắc</tspan>
+<tspan x="8031" dy="27.3">Runbook, restore, đổi cấu hình và người hỗ trợ</tspan>
+</text>
+<rect x="8980" y="7620" width="700" height="165" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="9006" y="7641" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">ĐỀ XUẤT · Chốt và bàn giao phiên bản</tspan>
+</text>
+<text x="9006" y="7687" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">Lưu biên bản nghiệm thu, phạm vi và giới hạn</tspan>
+<tspan x="9006" dy="27.3">Bàn giao cấu hình mẫu / tài liệu / trách nhiệm</tspan>
+</text>
+<rect x="8005" y="7950" width="700" height="165" rx="16" fill="#f3f0ff" stroke="#7048e8" stroke-width="2"/>
+<text x="8031" y="7971" fill="#7048e8" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">ĐỀ XUẤT · Backlog cải tiến tiếp theo</tspan>
+</text>
+<text x="8031" y="8017" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Thu nhận phản hồi, chọn việc theo tác động</tspan>
+<tspan x="8031" dy="27.3">Phân biệt lỗi cần sửa với nhu cầu mở rộng</tspan>
+</text>
+<rect x="8980" y="7950" width="700" height="165" rx="16" fill="#ebfbee" stroke="#2b8a3e" stroke-width="2"/>
+<text x="9006" y="7971" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="9006" dy="0">ĐỀ XUẤT · Chuyển sang vận hành</tspan>
+</text>
+<text x="9006" y="8017" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="9006" dy="0">Theo dõi [12], backup [11], release [13]</tspan>
+<tspan x="9006" dy="27.3">Giữ kênh tiếp nhận lỗi và lịch kiểm tra định kỳ</tspan>
+</text>
+<polyline points="8713,6712.5 8972,6712.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="9330.0,6803 9330.0,6952" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="9330.0,7133 9330.0,7282" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="8972,7372.5 8713,7372.5" fill="none" stroke="#e67700" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="8852.5" y="7347.5" fill="#e67700" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="8852.5" dy="0">Chưa đạt</tspan>
+</text>
+<polyline points="8355.0,7282 8355.0,7133" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="8713,7042.5 8972,7042.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)" stroke-dasharray="10 7"/>
+<polyline points="9330.0,7463 9330.0,7612" fill="none" stroke="#2b8a3e" stroke-width="2.5" marker-end="url(#tip)"/>
+<text x="9340.0" y="7512.5" fill="#2b8a3e" font-family="Arial, Helvetica, sans-serif" font-size="19" dominant-baseline="hanging">
+<tspan x="9340.0" dy="0">Đạt</tspan>
+</text>
+<polyline points="8972,7702.5 8713,7702.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="9330.0,7793 9330.0,7942" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<polyline points="8972,8032.5 8713,8032.5" fill="none" stroke="#868e96" stroke-width="2.5" marker-end="url(#tip)"/>
+<rect x="8005" y="8220" width="1675" height="145" rx="16" fill="#f8f9fa" stroke="#5c677d" stroke-width="2"/>
+<text x="8031" y="8241" fill="#5c677d" font-family="Arial, Helvetica, sans-serif" font-size="25" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Mục tiêu của UAT</tspan>
+</text>
+<text x="8031" y="8287" fill="#343a40" font-family="Arial, Helvetica, sans-serif" font-size="21" dominant-baseline="hanging">
+<tspan x="8031" dy="0">Người dùng giảm công nghe sửa và giữ đúng quyết định / người phụ trách / thời hạn, với nguồn đối chiếu được.</tspan>
+<tspan x="8031" dy="27.3">Có runner nghiệm thu trong repo; quy trình UAT/bàn giao đầy đủ này là đề xuất cần triển khai và thực hiện.</tspan>
+</text>
+</svg>

@@ -19,7 +19,10 @@ summary (chuỗi), topics (mảng chuỗi), summary_points và decisions (mảng
 {speaker: chuỗi hoặc null, task: chuỗi, deadline: chuỗi hoặc null,
 source_turn_ids: [ID], uncertain: boolean}). Mỗi ý phải có ít nhất một ID nguồn
 được cung cấp. Không tự tạo ID. Chỉ trích quyết định và việc được nêu rõ;
-không suy diễn người phụ trách hoặc hạn. Đoạn [?] chưa chắc đúng; ý dựa vào nó
+không suy diễn người phụ trách hoặc hạn. Trong action_items, speaker là NGƯỜI
+ĐƯỢC GIAO việc, không phải người nói câu giao việc: "anh Hùng lo phần slide" do
+SPEAKER_00 nói thì speaker là "Hùng". Giao cho cả nhóm thì ghi "Cả nhóm"; không
+rõ ai nhận thì để null. Đoạn [?] chưa chắc đúng; ý dựa vào nó
 phải uncertain=true. Không thêm markdown hoặc giải thích.\n"""
 
 TEMPLATES = {
@@ -264,7 +267,7 @@ class Summarizer:
             "provider": name,
             "model": self.model,
             "base_url": base_url,
-            "prompt_version": 2,
+            "prompt_version": 3,
             "template": options.get("template", "project"),
             "max_output_tokens": options.get("max_output_tokens", 1800),
         }

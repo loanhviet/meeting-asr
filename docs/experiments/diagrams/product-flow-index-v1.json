@@ -1,0 +1,57 @@
+{
+  "frames": {
+    "overview": {
+      "x": 0,
+      "y": 0,
+      "w": 3800,
+      "h": 1170,
+      "title": "MEETING ASR  |  LUỒNG SẢN PHẨM"
+    },
+    "upload": {
+      "x": 0,
+      "y": 1380,
+      "w": 1840,
+      "h": 2150,
+      "title": "01  |  TẢI BẢN GHI & THEO DÕI XỬ LÝ"
+    },
+    "review": {
+      "x": 1960,
+      "y": 1380,
+      "w": 1840,
+      "h": 2150,
+      "title": "02  |  NGHE, SOÁT & SỬA TRANSCRIPT"
+    },
+    "minutes": {
+      "x": 0,
+      "y": 3750,
+      "w": 1840,
+      "h": 2460,
+      "title": "03  |  BIÊN BẢN CÓ DẪN CHỨNG"
+    },
+    "ask": {
+      "x": 1960,
+      "y": 3750,
+      "w": 1840,
+      "h": 2460,
+      "title": "04  |  HỎI ĐÁP TRONG CUỘC HỌP"
+    },
+    "export": {
+      "x": 0,
+      "y": 6430,
+      "w": 1840,
+      "h": 1970,
+      "title": "05  |  XUẤT FILE & DÙNG LẠI KẾT QUẢ"
+    },
+    "backstage": {
+      "x": 1960,
+      "y": 6430,
+      "w": 1840,
+      "h": 1970,
+      "title": "06  |  XỬ LÝ HẬU TRƯỜNG & DỮ LIỆU"
+    }
+  },
+  "nodes": 67,
+  "elements": 328,
+  "generated_at": 1793244290602,
+  "scope": "current product behavior; verified against local source"
+}

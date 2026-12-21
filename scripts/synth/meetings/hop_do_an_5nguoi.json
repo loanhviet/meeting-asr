@@ -1,0 +1,33 @@
+{
+  "id": "hop_do_an_5nguoi",
+  "title": "Họp nhóm đồ án Quản lý dự án (5 người)",
+  "speakers": {"Hùng": "hung_thinh", "Trinh": "diem_trinh", "Duy": "duc_duy", "Yến": "my_yen", "Đạt": "thanh_dat"},
+  "turns": [
+    {"s": "Hùng", "t": "Ừ, đủ mọi người rồi nhỉ, mình bắt đầu họp nhé. Hôm nay anh muốn chốt ba việc: cách đăng nhập, phân công báo cáo, và lịch demo."},
+    {"s": "Trinh", "t": "Dạ vâng anh."},
+    {"s": "Hùng", "t": "Trước hết là đăng nhập. Duy ơi, em thấy dùng email hay số điện thoại thì hợp lý hơn?"},
+    {"s": "Duy", "t": "Em nghĩ dùng email thôi anh. Số điện thoại thì phải gửi tin nhắn xác thực, mất thêm chi phí mà đồ án mình không cần đến mức đó."},
+    {"s": "Yến", "t": "Em đồng ý với Duy. Với lại sinh viên nào cũng có email của trường, đăng ký sẽ nhanh hơn.", "ov": true},
+    {"s": "Hùng", "t": "Ừ, vậy thống nhất là đăng nhập bằng email. Đạt có ý kiến gì không?"},
+    {"s": "Đạt", "t": "Dạ em thấy ổn anh ạ. Nhưng em hỏi thêm là mình có cần chức năng quên mật khẩu không, hay để bản sau?"},
+    {"s": "Hùng", "t": "Cái đó để bản sau. Bản demo chỉ cần đăng ký, đăng nhập và đăng xuất thôi."},
+    {"s": "Trinh", "t": "Dạ, vậy bên em kiểm thử chỉ cần ba luồng đó là đủ đúng không anh?"},
+    {"s": "Hùng", "t": "Đúng rồi. Giờ sang phần báo cáo. Thầy yêu cầu nộp bản thuyết minh trước ngày hai mươi tháng này, nên mình phải chia việc ngay hôm nay."},
+    {"s": "Duy", "t": "Em có thể viết phần kiến trúc hệ thống. Em cần khoảng hai ngày, chắc là xong trước thứ Tư."},
+    {"s": "Hùng", "t": "Được, Duy làm phần kiến trúc, hạn thứ Tư. Yến thì sao em?"},
+    {"s": "Yến", "t": "Em làm bộ slide thuyết trình ạ. Em xin hạn thứ Năm, vì còn phải chờ Duy gửi sơ đồ kiến trúc."},
+    {"s": "Duy", "t": "Ừm, tối thứ Tư là anh gửi sơ đồ cho Yến được rồi.", "ov": true},
+    {"s": "Hùng", "t": "Tốt. Trinh nhận phần kiểm thử và ghi lại danh sách lỗi nhé. Hạn là thứ Sáu."},
+    {"s": "Trinh", "t": "Dạ em nhận. Nhưng em cần bản chạy thử ổn định trước thì mới kiểm thử được. Đạt ơi, khi nào bên em có bản đó?"},
+    {"s": "Đạt", "t": "Em dự kiến chiều thứ Năm sẽ triển khai bản thử lên máy chủ. Còn bản demo cuối thì em hoàn thành trước Chủ nhật."},
+    {"s": "Trinh", "t": "Vậy thứ Sáu em kiểm thử thì hơi gấp đó, nhưng chắc em cố được."},
+    {"s": "Hùng", "t": "Ừ, nếu gấp quá thì báo anh, mình dời hạn kiểm thử sang sáng thứ Bảy. Còn lịch demo với thầy thì sao, ai nhớ thầy hẹn khi nào không?"},
+    {"s": "Yến", "t": "Thầy hẹn thứ Hai tuần sau, lúc chín giờ sáng ở phòng họp tầng ba ạ."},
+    {"s": "Hùng", "t": "Ừ đúng rồi, cảm ơn Yến. Vậy mình tóm tắt lại nhé. Đăng nhập bằng email. Duy viết kiến trúc, hạn thứ Tư. Yến làm slide, hạn thứ Năm. Trinh kiểm thử, hạn thứ Sáu. Đạt hoàn thành bản demo trước Chủ nhật."},
+    {"s": "Đạt", "t": "Dạ vâng, em ghi lại rồi anh."},
+    {"s": "Hùng", "t": "Còn việc cuối, mình họp lại lúc tám giờ tối thứ Hai trước khi gặp thầy để chạy thử một lượt. Mọi người thấy được không?"},
+    {"s": "Duy", "t": "Dạ được anh."},
+    {"s": "Trinh", "t": "Dạ em cũng được.", "ov": true},
+    {"s": "Hùng", "t": "Vậy hôm nay đến đây thôi. Cảm ơn cả nhóm."}
+  ]
+}

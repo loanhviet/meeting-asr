@@ -1,0 +1,27 @@
+{
+  "id": "hop_sprint_4nguoi",
+  "title": "Họp rà soát sprint phần mềm (4 người, nhiều thuật ngữ tiếng Anh)",
+  "speakers": {"Trinh": "diem_trinh", "Duy": "duc_duy", "Yến": "my_yen", "Hùng": "hung_thinh"},
+  "turns": [
+    {"s": "Trinh", "t": "Chào cả nhóm, mình bắt đầu buổi rà soát sprint nhé. Trước hết, Duy báo cáo tiến độ phần API đi."},
+    {"s": "Duy", "t": "Dạ, phần API đăng nhập đã xong và đã merge vào nhánh main hôm qua. Còn endpoint tải file lên thì mới làm được một nửa, vì em đang vướng giới hạn dung lượng."},
+    {"s": "Trinh", "t": "Giới hạn dung lượng là bao nhiêu em?"},
+    {"s": "Duy", "t": "Hiện server chỉ nhận tối đa mười megabyte. Trong khi file ghi âm họp thường nặng hơn nhiều, nên cần nâng lên ít nhất hai trăm megabyte."},
+    {"s": "Hùng", "t": "Cái đó mình sửa trong file cấu hình của nginx là được. Để anh làm luôn trong chiều nay.", "ov": true},
+    {"s": "Trinh", "t": "Ok, vậy Hùng nâng giới hạn upload lên hai trăm megabyte, xong trong hôm nay. Yến, bên giao diện thế nào rồi?"},
+    {"s": "Yến", "t": "Dạ, trang danh sách cuộc họp em làm xong rồi. Phần trình phát audio còn một lỗi, khi bấm vào mốc thời gian thì trình phát nhảy sai vài giây."},
+    {"s": "Duy", "t": "Lỗi đó có thể do timestamp bên backend trả về đang tính theo mili giây, còn frontend đọc theo giây."},
+    {"s": "Yến", "t": "À, đúng rồi, em quên kiểm tra chỗ đó. Để em xem lại rồi tạo pull request sửa trước mai."},
+    {"s": "Trinh", "t": "Vậy Yến sửa lỗi nhảy mốc thời gian, hạn là ngày mai. Còn một vấn đề nữa là mình chưa có bài kiểm thử tự động cho luồng đăng nhập."},
+    {"s": "Hùng", "t": "Đúng, anh nhớ là trong backlog có task đó từ sprint trước nhưng chưa ai nhận."},
+    {"s": "Duy", "t": "Em nhận được, nhưng em đang bận API. Chắc em xin dời sang thứ Sáu."},
+    {"s": "Trinh", "t": "Được, Duy viết unit test cho đăng nhập, hạn thứ Sáu. Giờ mình bàn qua chuyện triển khai. Hùng, bản staging hiện đang chạy ổn không?"},
+    {"s": "Hùng", "t": "Staging chạy ổn, nhưng hôm qua có một lần bị treo vì hết bộ nhớ. Anh nghi là do container của dịch vụ nhận dạng giọng nói chiếm quá nhiều RAM."},
+    {"s": "Yến", "t": "Mô hình đó nặng lắm anh. Mình có thể giới hạn bộ nhớ cho container rồi cho nó tự khởi động lại khi bị lỗi không?"},
+    {"s": "Hùng", "t": "Được đó. Anh sẽ thêm giới hạn bộ nhớ và chính sách restart vào file compose. Cuối tuần này anh sẽ làm xong."},
+    {"s": "Trinh", "t": "Ok. Tóm lại: Hùng nâng giới hạn upload hôm nay và thêm giới hạn bộ nhớ cho container cuối tuần này. Yến sửa lỗi mốc thời gian vào ngày mai. Duy viết unit test đăng nhập trước thứ Sáu. Mọi người còn gì cần bổ sung không?"},
+    {"s": "Duy", "t": "Em không có gì thêm.", "ov": true},
+    {"s": "Yến", "t": "Dạ em cũng không ạ."},
+    {"s": "Trinh", "t": "Vậy buổi rà soát hôm nay kết thúc ở đây. Hẹn mọi người ở buổi họp sprint tiếp theo vào thứ Hai."}
+  ]
+}

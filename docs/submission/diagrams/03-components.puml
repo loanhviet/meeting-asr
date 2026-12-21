@@ -1,0 +1,47 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam dpi 160
+skinparam ArrowColor #334155
+skinparam packageBackgroundColor #FFFFFF
+skinparam classBackgroundColor #F8FAFC
+skinparam componentBackgroundColor #F8FAFC
+skinparam usecaseBackgroundColor #F8FAFC
+skinparam activityBackgroundColor #F8FAFC
+skinparam noteBackgroundColor #FFFFFF
+skinparam sequenceMessageAlign center
+hide empty members
+top to bottom direction
+actor "Người sử dụng" as U
+package "Trợ lý biên bản họp" {
+ component "Giao diện web\nNext.js" as UI
+ component "API ứng dụng\nFastAPI" as API
+ package "Worker xử lý nền" {
+  component "1. Chuẩn hóa\nâm thanh" as M1
+  component "2. Phân người nói\n(DiariZen)" as M2
+  component "3. Phiên âm\n(DiCoW)" as M3
+  component "4. Gộp lượt nói" as M4
+  component "5. Đánh dấu\nlượt cần soát" as M5
+  component "6. Tạo biên bản" as M6
+ }
+ database "SQLite\ntrạng thái, bản sửa,\nlịch sử" as DB
+ folder "Kho tệp\naudio, kết quả gốc" as FS
+}
+cloud "Dịch vụ LLM" as L
+U -- UI
+UI --> API : HTTP/JSON
+API --> DB
+API --> FS
+M1 --> M2
+M2 --> M3 : RTTM →\nmặt nạ STNO
+M3 -right-> M4
+M4 -up-> M5
+M5 -up-> M6
+API ..> M1 : đưa phiên\nvào hàng chờ
+M6 --> L : bản chép lời\nkèm mã lượt
+API --> L : hỏi đáp
+M6 --> DB
+@enduml

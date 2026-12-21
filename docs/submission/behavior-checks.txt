@@ -1,0 +1,9 @@
+Observed verification: 12/11/2026
+
+Command:
+.venv/bin/python -m pytest tests/test_jobs.py tests/test_api.py tests/test_confidence.py tests/test_pipeline.py tests/test_export.py tests/test_summarize.py -q
+
+Result: 39 passed, 1 warning in 4.74s.
+Warning: StarletteDeprecationWarning about using httpx with starlette.testclient.
+
+These are existing software tests. Mocked inference/provider behavior does not establish real ASR or LLM quality.

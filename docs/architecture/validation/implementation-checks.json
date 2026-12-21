@@ -1,0 +1,608 @@
+{
+  "generated_at": "2026-10-30T02:33:41.398607+00:00",
+  "tables": {
+    "ask_answers": {
+      "sql": "CREATE TABLE ask_answers (\n                    id INTEGER PRIMARY KEY AUTOINCREMENT, job_id TEXT NOT NULL,\n                    revision INTEGER NOT NULL, created REAL NOT NULL,\n                    request_key TEXT NOT NULL, payload TEXT NOT NULL,\n                    UNIQUE(job_id, request_key)\n                )",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "job_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 2,
+          "name": "revision",
+          "type": "INTEGER",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 3,
+          "name": "created",
+          "type": "REAL",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 4,
+          "name": "request_key",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 5,
+          "name": "payload",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [
+        {
+          "unique": true,
+          "columns": [
+            "job_id",
+            "request_key"
+          ]
+        }
+      ]
+    },
+    "edit_events": {
+      "sql": "CREATE TABLE edit_events (\n                    id INTEGER PRIMARY KEY AUTOINCREMENT, job_id TEXT NOT NULL,\n                    revision INTEGER NOT NULL, kind TEXT NOT NULL, created REAL NOT NULL,\n                    changes TEXT NOT NULL\n                )",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "job_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 2,
+          "name": "revision",
+          "type": "INTEGER",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 3,
+          "name": "kind",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 4,
+          "name": "created",
+          "type": "REAL",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 5,
+          "name": "changes",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": []
+    },
+    "edits": {
+      "sql": "CREATE TABLE edits (\n                    job_id TEXT NOT NULL, turn_id TEXT NOT NULL, text TEXT,\n                    reviewed INTEGER NOT NULL DEFAULT 0, PRIMARY KEY (job_id, turn_id)\n                )",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "job_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "turn_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 2
+        },
+        {
+          "cid": 2,
+          "name": "text",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 3,
+          "name": "reviewed",
+          "type": "INTEGER",
+          "notnull": 1,
+          "dflt_value": "0",
+          "pk": 0
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [
+        {
+          "unique": true,
+          "columns": [
+            "job_id",
+            "turn_id"
+          ]
+        }
+      ]
+    },
+    "jobs": {
+      "sql": "CREATE TABLE jobs (\n                    id TEXT PRIMARY KEY, filename TEXT NOT NULL, source TEXT NOT NULL,\n                    status TEXT NOT NULL, stage TEXT NOT NULL, progress REAL NOT NULL DEFAULT 0,\n                    error TEXT, created REAL NOT NULL, revision INTEGER NOT NULL DEFAULT 0,\n                    summary_revision INTEGER, kind TEXT NOT NULL DEFAULT 'pipeline',\n                    summary_json TEXT, summary_error TEXT\n                , summary_template TEXT DEFAULT 'project')",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "filename",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 2,
+          "name": "source",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 3,
+          "name": "status",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 4,
+          "name": "stage",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 5,
+          "name": "progress",
+          "type": "REAL",
+          "notnull": 1,
+          "dflt_value": "0",
+          "pk": 0
+        },
+        {
+          "cid": 6,
+          "name": "error",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 7,
+          "name": "created",
+          "type": "REAL",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 8,
+          "name": "revision",
+          "type": "INTEGER",
+          "notnull": 1,
+          "dflt_value": "0",
+          "pk": 0
+        },
+        {
+          "cid": 9,
+          "name": "summary_revision",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 10,
+          "name": "kind",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": "'pipeline'",
+          "pk": 0
+        },
+        {
+          "cid": 11,
+          "name": "summary_json",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 12,
+          "name": "summary_error",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 13,
+          "name": "summary_template",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": "'project'",
+          "pk": 0
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [
+        {
+          "unique": true,
+          "columns": [
+            "id"
+          ]
+        }
+      ]
+    },
+    "speaker_assignments": {
+      "sql": "CREATE TABLE speaker_assignments (\n                    job_id TEXT NOT NULL, turn_id TEXT NOT NULL, speaker TEXT NOT NULL,\n                    PRIMARY KEY (job_id, turn_id)\n                )",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "job_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "turn_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 2
+        },
+        {
+          "cid": 2,
+          "name": "speaker",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [
+        {
+          "unique": true,
+          "columns": [
+            "job_id",
+            "turn_id"
+          ]
+        }
+      ]
+    },
+    "speakers": {
+      "sql": "CREATE TABLE speakers (\n                    job_id TEXT NOT NULL, speaker TEXT NOT NULL, name TEXT NOT NULL,\n                    PRIMARY KEY (job_id, speaker)\n                )",
+      "columns": [
+        {
+          "cid": 0,
+          "name": "job_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "speaker",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 2
+        },
+        {
+          "cid": 2,
+          "name": "name",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        }
+      ],
+      "foreign_keys": [],
+      "indexes": [
+        {
+          "unique": true,
+          "columns": [
+            "job_id",
+            "speaker"
+          ]
+        }
+      ]
+    }
+  },
+  "journal_mode": "wal",
+  "api_routes": [
+    {
+      "path": "/api/health",
+      "methods": [
+        "GET"
+      ],
+      "operation": "health"
+    },
+    {
+      "path": "/api/jobs",
+      "methods": [
+        "GET"
+      ],
+      "operation": "list_jobs"
+    },
+    {
+      "path": "/api/jobs",
+      "methods": [
+        "POST"
+      ],
+      "operation": "upload"
+    },
+    {
+      "path": "/api/jobs/{job_id}",
+      "methods": [
+        "GET"
+      ],
+      "operation": "status"
+    },
+    {
+      "path": "/api/jobs/{job_id}/result",
+      "methods": [
+        "GET"
+      ],
+      "operation": "result"
+    },
+    {
+      "path": "/api/jobs/{job_id}/audio",
+      "methods": [
+        "GET"
+      ],
+      "operation": "audio"
+    },
+    {
+      "path": "/api/jobs/{job_id}/turns/{turn_id}",
+      "methods": [
+        "PATCH"
+      ],
+      "operation": "edit"
+    },
+    {
+      "path": "/api/jobs/{job_id}/history",
+      "methods": [
+        "GET"
+      ],
+      "operation": "history"
+    },
+    {
+      "path": "/api/jobs/{job_id}/questions",
+      "methods": [
+        "GET"
+      ],
+      "operation": "questions"
+    },
+    {
+      "path": "/api/jobs/{job_id}/questions",
+      "methods": [
+        "POST"
+      ],
+      "operation": "ask"
+    },
+    {
+      "path": "/api/jobs/{job_id}/speakers/merge",
+      "methods": [
+        "POST"
+      ],
+      "operation": "merge"
+    },
+    {
+      "path": "/api/jobs/{job_id}/retry",
+      "methods": [
+        "POST"
+      ],
+      "operation": "retry"
+    },
+    {
+      "path": "/api/jobs/{job_id}/summary",
+      "methods": [
+        "POST"
+      ],
+      "operation": "regenerate"
+    },
+    {
+      "path": "/api/jobs/{job_id}/export",
+      "methods": [
+        "GET"
+      ],
+      "operation": "export"
+    }
+  ],
+  "api_authentication": "No security schemes or operation security requirements in current app",
+  "erd_matches_runtime_schema": true,
+  "foreign_key_constraints": 0,
+  "source_references": {
+    "Dockerfile": {
+      "sha256": "29b53ccc174b7d69843cae9fcb44f6105f3856427782d280f5ba675d40555311",
+      "lines": 52
+    },
+    "compose.gpu.yaml": {
+      "sha256": "71d0074628cf2ecb611fa3fe8c67d51a8eb0d6b2e547761a1c9794e07cd1d4ad",
+      "lines": 5
+    },
+    "compose.yaml": {
+      "sha256": "11b84208633ec51df7f3ba623990d2a81b728fccb664448cce9b7eaef02c07d9",
+      "lines": 48
+    },
+    "configs/baseline-phowhisper.yaml": {
+      "sha256": "f3311225e036d79262e581e416e22f8564c8c308969ee08a786124f774c2e253",
+      "lines": 72
+    },
+    "configs/default.yaml": {
+      "sha256": "05703fbeeaa1fbf5320311f20517e83d14b4108d598bb5a5c7644689063234ec",
+      "lines": 61
+    },
+    "configs/improved-ecapa.yaml": {
+      "sha256": "e72de9cb13ea304dd7b862cb842dfad85e98218d493aa0d18d7b7b675d343610",
+      "lines": 71
+    },
+    "scripts/setup_dicow.py": {
+      "sha256": "e0c55cd6a84cec9b2af4fdd6771747a8a614206bb9e2fb657789e02adf58b442",
+      "lines": 77
+    },
+    "src/meeting_asr/api.py": {
+      "sha256": "35e4839cef15ff15d5dc3d5d518cbcc655a71e4ac86217d6617188a6f874e5c1",
+      "lines": 278
+    },
+    "src/meeting_asr/ask.py": {
+      "sha256": "b7aa2f9f5514d780f05d02d057e48ff9baa1c9f43e4e9053c5f9af6ea27791be",
+      "lines": 212
+    },
+    "src/meeting_asr/cli.py": {
+      "sha256": "097a5ee6ae7cc150a587a2294116b163b255be452cc337351fc1dd12aff94d2d",
+      "lines": 602
+    },
+    "src/meeting_asr/confidence.py": {
+      "sha256": "8270934eebd066a714ce489befd21d2b4fc03dfaac3e47d58b06ef6a5cf07ada",
+      "lines": 128
+    },
+    "src/meeting_asr/correction.py": {
+      "sha256": "2731c269886d6ec94f00bbdca344e0c15710db3f9655ec8ab3d6f52ed9a1fb4f",
+      "lines": 304
+    },
+    "src/meeting_asr/diarization.py": {
+      "sha256": "afc29c7addb468e57d9a2e729a1e6aa1acd2f59f4d212781a103c10c1cceb120",
+      "lines": 137
+    },
+    "src/meeting_asr/dicow.py": {
+      "sha256": "013884b5c214d2f58aff081aa72f6b7ee4bda910dadf4cc63c82d68030a4b2b4",
+      "lines": 176
+    },
+    "src/meeting_asr/dicow_runner.py": {
+      "sha256": "fa5d73619fa1afc8ec39fe3dedd532ebd65093d998ec33cc33d699c3fe767418",
+      "lines": 231
+    },
+    "src/meeting_asr/export.py": {
+      "sha256": "88a4ce521f47a36e9403bdc89e6b8693d444c4fe3dd2129e58f49ee300fe2542",
+      "lines": 133
+    },
+    "src/meeting_asr/io.py": {
+      "sha256": "cd734813ff1f7c420243f6d0aee45d7de1798d0562c7372adb40d901e85220bb",
+      "lines": 119
+    },
+    "src/meeting_asr/jobs.py": {
+      "sha256": "e63dcacf3a8931a574c9dec5f00c9d72dbe3568b7e7b42d524f000d044369460",
+      "lines": 480
+    },
+    "src/meeting_asr/models.py": {
+      "sha256": "ef50e104d00c38cb5a439ff5851fc1722e2b9dc69195ad59f3bb7c41c77f75ab",
+      "lines": 132
+    },
+    "src/meeting_asr/pipeline.py": {
+      "sha256": "bcae0c797cd219ba50d3f61285785e39d2ff6fd66f388551b8756bc7ddc5b2f4",
+      "lines": 302
+    },
+    "src/meeting_asr/postprocess.py": {
+      "sha256": "2a92aaaef08a9c5a6741495dd249ad5f16356696af6d8dad4e13b3050b520b4a",
+      "lines": 65
+    },
+    "src/meeting_asr/summarize.py": {
+      "sha256": "70ba29084ff182766f6f7c9eda73b87c8c173a3104dee53e8838179fd584a9bf",
+      "lines": 362
+    },
+    "web/Dockerfile": {
+      "sha256": "1676a221e460686671af7c931a7f76913067818e650bce700ef0f0645d2061e7",
+      "lines": 25
+    },
+    "web/app/page.tsx": {
+      "sha256": "7c5bd7183e6d5fe47d8058aa99c21bca4e385723b1acc60fcc945c8f54b9d595",
+      "lines": 5
+    },
+    "web/components/AskMeetingPanel.tsx": {
+      "sha256": "73964101919326497574e410a9e074101d4420f8405d61aa8bcf5a4dd9e7c226",
+      "lines": 297
+    },
+    "web/components/MeetingApp.tsx": {
+      "sha256": "698c4cd8981b0a3df78bdebb3eb569f6865e4e060f42373dde28aa5514ed017f",
+      "lines": 1026
+    },
+    "web/components/MeetingPlayer.tsx": {
+      "sha256": "bfdff2f81beb38fb1710853cb6c9a33b1812c20b4c4cc31b45e0e73c8d3d7437",
+      "lines": 162
+    },
+    "web/components/MinutesPanel.tsx": {
+      "sha256": "b08655232876546c6458e22bffe61ea95361f82a60a1be4f1ce05226c82f9474",
+      "lines": 210
+    },
+    "web/components/ReviewControls.tsx": {
+      "sha256": "01f855f1403b15a44e282a053764ef2fc104f30c59084c8572ef80eda4d3e1e5",
+      "lines": 437
+    },
+    "web/lib/api.ts": {
+      "sha256": "5ce927a8dec5a3bc0eb237f8e11d25cf377e635571f5826d583a10d275a8ad53",
+      "lines": 120
+    },
+    "web/next.config.ts": {
+      "sha256": "cf623b9340900c60e378df32ed1806ef4a65001b533d0b4e003785a49a63252e",
+      "lines": 19
+    }
+  },
+  "default_engine": "dicow",
+  "default_diarization": "diarizen",
+  "default_llm_enabled_in_yaml": false,
+  "checks_scope": "Temporary database + in-process API contract; no live server, inference, deployment or provider calls"
+}

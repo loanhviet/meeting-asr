@@ -1,0 +1,21 @@
+{
+  "id": "hop_lop_3nguoi",
+  "title": "Họp ban cán sự lớp chuẩn bị buổi gặp mặt (3 người)",
+  "speakers": {"Hùng": "hung_thinh", "Yến": "my_yen", "Đạt": "thanh_dat"},
+  "turns": [
+    {"s": "Yến", "t": "Dạ, em xin phép bắt đầu. Hôm nay ban cán sự mình bàn về buổi gặp mặt cuối học kỳ của lớp. Anh Hùng với Đạt cho ý kiến nhé."},
+    {"s": "Hùng", "t": "Ừ. Trước tiên mình chọn thời gian và địa điểm. Anh đề xuất tối thứ Bảy tuần sau, tại quán cà phê gần cổng trường."},
+    {"s": "Đạt", "t": "Quán đó nhỏ lắm anh, lớp mình bốn mươi hai người mà. Em nghĩ nên đặt phòng sinh hoạt của khoa, miễn phí lại đủ chỗ."},
+    {"s": "Yến", "t": "Em thấy ý của Đạt hợp lý hơn. Nhưng phải đăng ký với khoa trước ít nhất ba ngày.", "ov": true},
+    {"s": "Hùng", "t": "Vậy chốt dùng phòng sinh hoạt của khoa. Đạt chịu trách nhiệm đăng ký phòng, hạn là thứ Tư này nhé."},
+    {"s": "Đạt", "t": "Dạ vâng, em đăng ký xong trước thứ Tư và báo lại trong nhóm."},
+    {"s": "Hùng", "t": "Tiếp theo là kinh phí. Mỗi bạn đóng bao nhiêu thì hợp lý?"},
+    {"s": "Yến", "t": "Em tính sơ bộ thì nước uống, bánh và trang trí hết khoảng hai triệu rưỡi. Chia cho bốn mươi hai bạn thì mỗi bạn khoảng sáu mươi nghìn đồng."},
+    {"s": "Đạt", "t": "Sáu mươi nghìn thì ổn, nhưng mình nên làm tròn lên bảy mươi nghìn để dự phòng phát sinh."},
+    {"s": "Hùng", "t": "Ừ, vậy thu bảy mươi nghìn mỗi bạn. Yến phụ trách thu tiền và lập bảng chi tiêu, hạn thu là hết thứ Sáu tuần này."},
+    {"s": "Yến", "t": "Dạ, em sẽ thu qua chuyển khoản và gửi bảng theo dõi lên nhóm lớp."},
+    {"s": "Hùng", "t": "Còn phần chương trình thì anh sẽ soạn kịch bản và gửi cho hai em trước chiều thứ Năm để góp ý."},
+    {"s": "Đạt", "t": "Dạ, em sẽ nhắn nhắc cả lớp xác nhận tham gia luôn anh."},
+    {"s": "Hùng", "t": "Tốt. Vậy mình tóm tắt: dùng phòng khoa, Đạt đăng ký trước thứ Tư. Mỗi bạn đóng bảy mươi nghìn, Yến thu xong trước hết thứ Sáu. Anh gửi kịch bản trước chiều thứ Năm. Họp xong, cảm ơn hai em."}
+  ]
+}

@@ -53,10 +53,14 @@ class DiarSignals:
     overlap_ratio: float
     cluster_margin: float | None = None
     n_windows: int | None = None
+    # STNO: share of the utterance where diarization has its own speaker active (T + O).
+    target_ratio: float | None = None
 
     def __post_init__(self) -> None:
         if not 0 <= self.overlap_ratio <= 1:
             raise ValueError("overlap_ratio must be in [0, 1]")
+        if self.target_ratio is not None and not 0 <= self.target_ratio <= 1:
+            raise ValueError("target_ratio must be in [0, 1]")
         if self.n_windows is not None and self.n_windows < 0:
             raise ValueError("n_windows must be nonnegative")
         if self.cluster_margin is not None and not isfinite(self.cluster_margin):

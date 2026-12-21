@@ -29,12 +29,14 @@ web/test-results/
 
 # Generated project artifacts
 .cache/
-# docs/: only the curated markdown guides and docs/experiments/ are tracked.
-# Local-only material (submission, diagrams, specs, PDFs, notes) stays untracked.
+# docs/: curated guides, experiments, design, architecture and the submitted report are tracked.
+# Other local material (specs, PDFs, notes) stays untracked.
 docs/*
 !docs/*.md
 !docs/experiments/
 !docs/design/
+!docs/architecture/
+!docs/submission/
 docs/CONTEXT.md
 docs/PLAN.md
 docs/CSE457*

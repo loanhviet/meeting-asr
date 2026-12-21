@@ -1,0 +1,51 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam dpi 160
+skinparam ArrowColor #334155
+skinparam packageBackgroundColor #FFFFFF
+skinparam classBackgroundColor #F8FAFC
+skinparam componentBackgroundColor #F8FAFC
+skinparam usecaseBackgroundColor #F8FAFC
+skinparam activityBackgroundColor #F8FAFC
+skinparam noteBackgroundColor #FFFFFF
+skinparam sequenceMessageAlign center
+hide empty members
+top to bottom direction
+class "Phiên xử lý" as Job {
+ mã phiên
+ tên tệp
+ trạng thái
+ phiên bản nội dung
+}
+class "Bản chép lời" as T {
+ thời lượng
+ số người nói
+}
+class "Lượt nói" as Turn {
+ mã lượt
+ bắt đầu, kết thúc
+ nhãn người nói
+ nội dung
+ điểm tin cậy
+ cờ và lý do cần soát
+}
+class "Biên bản" as M {
+ phiên bản nguồn
+ các ý tóm tắt
+ các quyết định
+}
+class "Việc cần làm" as A {
+ nội dung công việc
+ người phụ trách
+ thời hạn
+ mã lượt nguồn
+}
+Job "1" -- "0..1" T : có kết quả
+T "1" -- "0..*" Turn : gồm
+T "1" -- "0..1" M : được tóm tắt thành
+M "1" -- "0..*" A : có
+@enduml

@@ -1,0 +1,970 @@
+{
+  "generated_at": "2026-11-12T02:38:42.038843+00:00",
+  "scope": "Local document, rendered assets, temporary SQLite and in-process API; no model/provider inference",
+  "passed": true,
+  "checks": [
+    {
+      "name": "Both team members appear on the outline cover",
+      "passed": true
+    },
+    {
+      "name": "Eight canonical diagram sources",
+      "passed": true
+    },
+    {
+      "name": "Eight inline figures in Word",
+      "passed": true
+    },
+    {
+      "name": "Five chapter headings",
+      "passed": true
+    },
+    {
+      "name": "Section 0: A4 and margins",
+      "passed": true
+    },
+    {
+      "name": "Section 1: A4 and margins",
+      "passed": true
+    },
+    {
+      "name": "Section 2: A4 and margins",
+      "passed": true
+    },
+    {
+      "name": "Content style: Times New Roman 13 and spacing 1.5",
+      "passed": true
+    },
+    {
+      "name": "01-use-case: SVG has no renderer error",
+      "passed": true
+    },
+    {
+      "name": "01-use-case: readable at >= 9 pt on A4",
+      "passed": true
+    },
+    {
+      "name": "01-use-case: within printable width",
+      "passed": true
+    },
+    {
+      "name": "02-activity: SVG has no renderer error",
+      "passed": true
+    },
+    {
+      "name": "02-activity: readable at >= 9 pt on A4",
+      "passed": true
+    },
+    {
+      "name": "02-activity: within printable width",
+      "passed": true
+    },
+    {
+      "name": "03-components: SVG has no renderer error",
+      "passed": true
+    },
+    {
+      "name": "03-components: readable at >= 9 pt on A4",
+      "passed": true
+    },
+    {
+      "name": "03-components: within printable width",
+      "passed": true
+    },
+    {
+      "name": "04-domain: SVG has no renderer error",
+      "passed": true
+    },
+    {
+      "name": "04-domain: readable at >= 9 pt on A4",
+      "passed": true
+    },
+    {
+      "name": "04-domain: within printable width",
+      "passed": true
+    },
+    {
+      "name": "05-sequence-processing: SVG has no renderer error",
+      "passed": true
+    },
+    {
+      "name": "05-sequence-processing: readable at >= 9 pt on A4",
+      "passed": true
+    },
+    {
+      "name": "05-sequence-processing: within printable width",
+      "passed": true
+    },
+    {
+      "name": "06-sequence-review: SVG has no renderer error",
+      "passed": true
+    },
+    {
+      "name": "06-sequence-review: readable at >= 9 pt on A4",
+      "passed": true
+    },
+    {
+      "name": "06-sequence-review: within printable width",
+      "passed": true
+    },
+    {
+      "name": "07-sequence-summary: SVG has no renderer error",
+      "passed": true
+    },
+    {
+      "name": "07-sequence-summary: readable at >= 9 pt on A4",
+      "passed": true
+    },
+    {
+      "name": "07-sequence-summary: within printable width",
+      "passed": true
+    },
+    {
+      "name": "08-data: SVG has no renderer error",
+      "passed": true
+    },
+    {
+      "name": "08-data: readable at >= 9 pt on A4",
+      "passed": true
+    },
+    {
+      "name": "08-data: within printable width",
+      "passed": true
+    },
+    {
+      "name": "Six actual SQLite application tables",
+      "passed": true
+    },
+    {
+      "name": "Application-managed relationships, no declared SQL FKs",
+      "passed": true
+    },
+    {
+      "name": "ERD shows exactly four core tables",
+      "passed": true
+    },
+    {
+      "name": "ERD jobs.id: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD jobs.filename: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD jobs.source: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD jobs.status: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD jobs.revision: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD jobs.summary_revision: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD jobs.summary_json: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD edits.job_id: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD edits.turn_id: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD edits.text: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD edits.reviewed: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD speakers.job_id: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD speakers.speaker: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD speakers.name: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD speaker_assignments.job_id: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD speaker_assignments.turn_id: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "ERD speaker_assignments.speaker: actual type and PK",
+      "passed": true
+    },
+    {
+      "name": "Default engine described accurately",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: 01_CHUONG_3_PHAN_TICH_THIET_KE_HE_THONG.pdf",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: 01_CHUONG_3_PHAN_TICH_THIET_KE_HE_THONG.docx",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: DE_CUONG_PHAN_TICH_THIET_KE.pdf",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: DE_CUONG_PHAN_TICH_THIET_KE.docx",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: DE_CUONG_PHAN_TICH_THIET_KE.md",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: AUDIT.md",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/index.html",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: 00_GIOI_THIEU_DE_TAI.pdf",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: 00_GIOI_THIEU_DE_TAI.docx",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/01-use-case.puml",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/01-use-case.svg",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/01-use-case.png",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/02-activity.puml",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/02-activity.svg",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/02-activity.png",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/03-components.puml",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/03-components.svg",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/03-components.png",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/04-domain.puml",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/04-domain.svg",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/04-domain.png",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/05-sequence-processing.puml",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/05-sequence-processing.svg",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/05-sequence-processing.png",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/06-sequence-review.puml",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/06-sequence-review.svg",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/06-sequence-review.png",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/07-sequence-summary.puml",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/07-sequence-summary.svg",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/07-sequence-summary.png",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/08-data.puml",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/08-data.svg",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: diagrams/08-data.png",
+      "passed": true
+    },
+    {
+      "name": "Local link README.md: ../architecture/README.md",
+      "passed": true
+    },
+    {
+      "name": "Local link DE_CUONG_PHAN_TICH_THIET_KE.md: diagrams/01-use-case.png",
+      "passed": true
+    },
+    {
+      "name": "Local link DE_CUONG_PHAN_TICH_THIET_KE.md: diagrams/02-activity.png",
+      "passed": true
+    },
+    {
+      "name": "Local link DE_CUONG_PHAN_TICH_THIET_KE.md: diagrams/03-components.png",
+      "passed": true
+    },
+    {
+      "name": "Local link DE_CUONG_PHAN_TICH_THIET_KE.md: diagrams/04-domain.png",
+      "passed": true
+    },
+    {
+      "name": "Local link DE_CUONG_PHAN_TICH_THIET_KE.md: diagrams/05-sequence-processing.png",
+      "passed": true
+    },
+    {
+      "name": "Local link DE_CUONG_PHAN_TICH_THIET_KE.md: diagrams/06-sequence-review.png",
+      "passed": true
+    },
+    {
+      "name": "Local link DE_CUONG_PHAN_TICH_THIET_KE.md: diagrams/07-sequence-summary.png",
+      "passed": true
+    },
+    {
+      "name": "Local link DE_CUONG_PHAN_TICH_THIET_KE.md: diagrams/08-data.png",
+      "passed": true
+    },
+    {
+      "name": "PDF Vietnamese text and final section",
+      "passed": true
+    },
+    {
+      "name": "PDF contains refreshed TOC, not placeholder",
+      "passed": true
+    },
+    {
+      "name": "All eight figure captions in PDF",
+      "passed": true
+    },
+    {
+      "name": "Figure captions agree with numbering",
+      "passed": true
+    },
+    {
+      "name": "Artifacts match build provenance",
+      "passed": true
+    },
+    {
+      "name": "Outline source matches build provenance",
+      "passed": true
+    },
+    {
+      "name": "Team matches build provenance",
+      "passed": true
+    },
+    {
+      "name": "Diagram sources and exports match build provenance",
+      "passed": true
+    },
+    {
+      "name": "Introduction has two pages and current team",
+      "passed": true
+    },
+    {
+      "name": "Introduction source and artifacts match provenance",
+      "passed": true
+    }
+  ],
+  "diagrams": [
+    {
+      "stem": "01-use-case",
+      "min_font_pt_in_word": 15.93,
+      "width_cm": 15.77,
+      "height_cm": 16.8,
+      "sha256": {
+        "puml": "0a1387b7ab2d5cda21e8a2bbf9d9239e91aecd8d09d06928a6e39e516abbc92b",
+        "svg": "b58405364fce8c416b82f778356be933fb5392ea0373f8d21112fddbc60e8a81",
+        "png": "c8ad47a88f5d19737d27f6c83b88757963baff6608b2f01ccef1f875ce906482"
+      }
+    },
+    {
+      "stem": "02-activity",
+      "min_font_pt_in_word": 9.36,
+      "width_cm": 5.9,
+      "height_cm": 20.5,
+      "sha256": {
+        "puml": "9241bcd92346bef903f516abab2a2a573833688c31f7635d95ab22afba87a093",
+        "svg": "52a143d8798cf21b9aa318f0b7bc4e4836cad50a37e69373026a5748af989cd5",
+        "png": "da2e9d5aaf61e69c67cea3a3944beefedf07b08bbfd6120519a6a1b6aaa2bb53"
+      }
+    },
+    {
+      "stem": "03-components",
+      "min_font_pt_in_word": 13.01,
+      "width_cm": 16.0,
+      "height_cm": 14.62,
+      "sha256": {
+        "puml": "d34158b78bfa6757d4befca5833f859ba516f444bc8a5f4d7510b089d485ec0c",
+        "svg": "11bed1b4c470388ffa8f7322faf8b629729fe4146f22dc2247ce04b5b4ffd7bf",
+        "png": "661872e0ff01235e9cc0586a3dfe94c3345d2cc0bf6d4518a4905b3a015c6601"
+      }
+    },
+    {
+      "stem": "04-domain",
+      "min_font_pt_in_word": 11.7,
+      "width_cm": 9.48,
+      "height_cm": 16.8,
+      "sha256": {
+        "puml": "50cc614763f1af2ae31e3f453db4c052243c5965169c5f44eb1460b33688cfd2",
+        "svg": "3315cd83c2f3a067a8eed9f6e2b630dc93a51ad1a7602b7e315d44e5c519e61b",
+        "png": "a0f40341bb07754049157041da38707eb24f352bbec21d57643936c567104c1b"
+      }
+    },
+    {
+      "stem": "05-sequence-processing",
+      "min_font_pt_in_word": 9.5,
+      "width_cm": 16.0,
+      "height_cm": 15.85,
+      "sha256": {
+        "puml": "f4fb215c54b5e805fff84fa72ddb3c4db7d48308fd61170ba871f04a60ef60f0",
+        "svg": "9aeac77c4661246d866d87d3def1abd521c86fd2187d4356be561b1b18317c3f",
+        "png": "3fc52ee88684daceb5dcdfce62d5ef3169ebec0a45cc56893fc8e4ad51328ec7"
+      }
+    },
+    {
+      "stem": "06-sequence-review",
+      "min_font_pt_in_word": 11.69,
+      "width_cm": 16.0,
+      "height_cm": 12.87,
+      "sha256": {
+        "puml": "3b4771cec0b02fb8adcef38e45e3762fefda79416c09eb1f1dbeccd175d48d8f",
+        "svg": "37857884071ae3bcebec26298599f812ba867022d08eab714e404a59e07c2e06",
+        "png": "4d1234f155b9704800b6a48026921319ac8613e3c8ab37f40e44879ae7bf6de6"
+      }
+    },
+    {
+      "stem": "07-sequence-summary",
+      "min_font_pt_in_word": 10.46,
+      "width_cm": 16.0,
+      "height_cm": 16.17,
+      "sha256": {
+        "puml": "ba2704a979f437d175500f34a8fae752565b512ed95214d26ea13e0cf30b13c9",
+        "svg": "eeaf9d008da8ba667d200e68c1021ade7aa8be4efd69281707433c77f35022a4",
+        "png": "1a6dd76273d21d705beb3485cbef1c3e35bf2795cf44e1c61adabb905fbf9c6c"
+      }
+    },
+    {
+      "stem": "08-data",
+      "min_font_pt_in_word": 11.27,
+      "width_cm": 16.0,
+      "height_cm": 10.13,
+      "sha256": {
+        "puml": "7758b7b1d53092c8c40ec60370aa987567a40045869e58d146b51f0567cb01d2",
+        "svg": "5835dc5b38d8d891f3ace63f4d458e63a1cb979bdcf304a6c89f09e7eea4fc6d",
+        "png": "cc0ee76bdf4274d46153f5e749bae11c513d0ed9dce897eedc3e929eb6b2040a"
+      }
+    }
+  ],
+  "pdf_pages": 27,
+  "runtime_schema": {
+    "ask_answers": {
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "job_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 2,
+          "name": "revision",
+          "type": "INTEGER",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 3,
+          "name": "created",
+          "type": "REAL",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 4,
+          "name": "request_key",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 5,
+          "name": "payload",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        }
+      ],
+      "foreign_keys": []
+    },
+    "edit_events": {
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "job_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 2,
+          "name": "revision",
+          "type": "INTEGER",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 3,
+          "name": "kind",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 4,
+          "name": "created",
+          "type": "REAL",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 5,
+          "name": "changes",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        }
+      ],
+      "foreign_keys": []
+    },
+    "edits": {
+      "columns": [
+        {
+          "cid": 0,
+          "name": "job_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "turn_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 2
+        },
+        {
+          "cid": 2,
+          "name": "text",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 3,
+          "name": "reviewed",
+          "type": "INTEGER",
+          "notnull": 1,
+          "dflt_value": "0",
+          "pk": 0
+        }
+      ],
+      "foreign_keys": []
+    },
+    "jobs": {
+      "columns": [
+        {
+          "cid": 0,
+          "name": "id",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "filename",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 2,
+          "name": "source",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 3,
+          "name": "status",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 4,
+          "name": "stage",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 5,
+          "name": "progress",
+          "type": "REAL",
+          "notnull": 1,
+          "dflt_value": "0",
+          "pk": 0
+        },
+        {
+          "cid": 6,
+          "name": "error",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 7,
+          "name": "created",
+          "type": "REAL",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 8,
+          "name": "revision",
+          "type": "INTEGER",
+          "notnull": 1,
+          "dflt_value": "0",
+          "pk": 0
+        },
+        {
+          "cid": 9,
+          "name": "summary_revision",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 10,
+          "name": "kind",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": "'pipeline'",
+          "pk": 0
+        },
+        {
+          "cid": 11,
+          "name": "summary_json",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 12,
+          "name": "summary_error",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 13,
+          "name": "summary_template",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": "'project'",
+          "pk": 0
+        },
+        {
+          "cid": 14,
+          "name": "title",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 15,
+          "name": "finalized_revision",
+          "type": "INTEGER",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 16,
+          "name": "action_state",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 17,
+          "name": "participants",
+          "type": "TEXT",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 18,
+          "name": "duration",
+          "type": "REAL",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 19,
+          "name": "started",
+          "type": "REAL",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        },
+        {
+          "cid": 20,
+          "name": "finished",
+          "type": "REAL",
+          "notnull": 0,
+          "dflt_value": null,
+          "pk": 0
+        }
+      ],
+      "foreign_keys": []
+    },
+    "speaker_assignments": {
+      "columns": [
+        {
+          "cid": 0,
+          "name": "job_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "turn_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 2
+        },
+        {
+          "cid": 2,
+          "name": "speaker",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        }
+      ],
+      "foreign_keys": []
+    },
+    "speakers": {
+      "columns": [
+        {
+          "cid": 0,
+          "name": "job_id",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 1
+        },
+        {
+          "cid": 1,
+          "name": "speaker",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 2
+        },
+        {
+          "cid": 2,
+          "name": "name",
+          "type": "TEXT",
+          "notnull": 1,
+          "dflt_value": null,
+          "pk": 0
+        }
+      ],
+      "foreign_keys": []
+    }
+  },
+  "api_routes": [
+    {
+      "method": "GET",
+      "path": "/api/health"
+    },
+    {
+      "method": "GET",
+      "path": "/api/jobs"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/jobs/{job_id}"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/jobs/{job_id}/actions/{index}"
+    },
+    {
+      "method": "POST",
+      "path": "/api/jobs"
+    },
+    {
+      "method": "GET",
+      "path": "/api/jobs/{job_id}"
+    },
+    {
+      "method": "GET",
+      "path": "/api/jobs/{job_id}/result"
+    },
+    {
+      "method": "GET",
+      "path": "/api/jobs/{job_id}/audio"
+    },
+    {
+      "method": "PATCH",
+      "path": "/api/jobs/{job_id}/turns/{turn_id}"
+    },
+    {
+      "method": "GET",
+      "path": "/api/jobs/{job_id}/history"
+    },
+    {
+      "method": "GET",
+      "path": "/api/jobs/{job_id}/questions"
+    },
+    {
+      "method": "POST",
+      "path": "/api/jobs/{job_id}/questions"
+    },
+    {
+      "method": "POST",
+      "path": "/api/jobs/{job_id}/speakers/merge"
+    },
+    {
+      "method": "POST",
+      "path": "/api/jobs/{job_id}/retry"
+    },
+    {
+      "method": "POST",
+      "path": "/api/jobs/{job_id}/summary"
+    },
+    {
+      "method": "GET",
+      "path": "/api/jobs/{job_id}/export"
+    }
+  ],
+  "source_references": {
+    "src/meeting_asr/api.py": "c4143798e3be91e4f5accd02de2d1493a4dfe7f356ada08bcb7fe984b0eb1441",
+    "src/meeting_asr/jobs.py": "df7c0bc21bdd3d43140e4241e8766b09182dacb21ff5f6c03a2e1a5ea7ec0b1f",
+    "src/meeting_asr/pipeline.py": "bcae0c797cd219ba50d3f61285785e39d2ff6fd66f388551b8756bc7ddc5b2f4",
+    "src/meeting_asr/models.py": "c455838c9406486f99b2815accd18c5b43560aafd781250aa281ed9ff0c6511d",
+    "src/meeting_asr/confidence.py": "4f0d9f4797c5e89be7f669327626958124d7c64ac440768915f1ad6c3b9fcefd",
+    "src/meeting_asr/export.py": "0ebfbfcb9dd5227e7bba9dfdafa29dc99a92a011e15b99d7dbd0438e7ad8e0ab",
+    "src/meeting_asr/summarize.py": "c6fb56d9f9ca86e290596b49a1c97d2dfc8ab140279fdc47da90fe69c5b62d45",
+    "configs/default.yaml": "05ccff8fb95003ad7899db434a74d6ed0fef3cd57ec72df716f4402feb22786f"
+  }
+}

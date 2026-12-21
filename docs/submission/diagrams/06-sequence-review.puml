@@ -1,0 +1,36 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam dpi 160
+skinparam ArrowColor #334155
+skinparam packageBackgroundColor #FFFFFF
+skinparam classBackgroundColor #F8FAFC
+skinparam componentBackgroundColor #F8FAFC
+skinparam usecaseBackgroundColor #F8FAFC
+skinparam activityBackgroundColor #F8FAFC
+skinparam noteBackgroundColor #FFFFFF
+skinparam sequenceMessageAlign center
+hide empty members
+hide footbox
+skinparam ParticipantPadding 8
+skinparam BoxPadding 4
+actor "Người dùng" as U
+participant "Giao diện" as UI
+participant "API" as API
+database "Kho dữ liệu" as S
+U -> UI : Nghe, sửa lượt nói
+UI -> API : Bản sửa,\nphiên bản
+API -> S : Kiểm tra phiên bản
+alt Phiên bản phù hợp
+ API -> S : Lưu bản sửa\nTăng phiên bản
+ S --> API : Phiên bản mới
+ API --> UI : Xác nhận lưu
+ UI --> U : Hiển thị bản đã sửa
+else Phiên bản đã cũ
+ API --> UI : Báo xung đột
+ UI --> U : Tải lại nội dung
+end
+@enduml

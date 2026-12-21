@@ -1,0 +1,216 @@
+<!doctype html><html lang="vi"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Meeting Minutes ASR — Giới thiệu dự án — 01/11/2026</title><style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:#e8edf3;color:#182337;font-family:Arial,"DejaVu Sans",sans-serif;font-size:10.8pt;line-height:1.42}a{color:#175b94;text-decoration:none;overflow-wrap:anywhere}a:hover{text-decoration:underline}.toolbar{background:#12263e;color:white;padding:14px 24px;display:flex;align-items:center;gap:20px;justify-content:space-between;position:sticky;top:0;z-index:5;box-shadow:0 1px 6px #0003}.toolbar strong{font-size:15px}.toolbar button{background:white;border:0;border-radius:5px;padding:9px 14px;color:#12263e;cursor:pointer;font-weight:bold}.toolbar summary{cursor:pointer}.toolbar nav{position:absolute;top:60px;right:20px;padding:18px;background:white;box-shadow:0 5px 20px #0003;display:grid;gap:12px;max-width:440px;font-size:14px}.sheet{position:relative;background:white;width:210mm;height:297mm;margin:20px auto;padding:15mm 15mm 14mm;box-shadow:0 2px 15px #12263e17;break-after:page}.sheet:last-of-type{break-after:auto}header{position:absolute;top:6mm;left:15mm;right:15mm;border-bottom:1px solid #cbd6e3;color:#42708a;font-size:7.4pt;font-weight:bold;letter-spacing:.5px;padding-bottom:2mm}header span{float:right;font-weight:normal;letter-spacing:0}footer{position:absolute;bottom:6mm;left:15mm;right:15mm;display:flex;justify-content:space-between;border-top:1px solid #d6e0eb;padding-top:2mm;color:#60748b;font-size:8pt}h1{font-size:25pt;line-height:1.1;margin:2mm 0 3mm;color:#133c5e}h2{font-size:19pt;line-height:1.18;margin:2mm 0 4mm;color:#153e60}h3{font-size:12pt;line-height:1.22;margin:4mm 0 2mm;color:#17516d}p{margin:0 0 3mm}ul,ol{margin:1mm 0 3mm;padding-left:5mm}li{margin:0 0 2.2mm}table{width:100%;border-collapse:collapse;font-size:10pt;line-height:1.35;margin:3mm 0 4mm}th{text-align:left;background:#e7f0f5;color:#173f57;font-size:9.8pt}td,th{border:1px solid #cfdbe4;padding:2.2mm 2.3mm;vertical-align:top}tr:nth-child(even) td{background:#f7fafc}tr{break-inside:avoid}img{width:100%;height:auto;display:block;margin:3mm auto 1mm;cursor:zoom-in}p:has(>em:only-child){font-size:9pt;color:#526579;line-height:1.33}code{font-size:.87em;background:#edf2f6;border-radius:3px;padding:.4px 2px;overflow-wrap:anywhere}pre{background:#f0f5f8;border-left:3px solid #6a9bb5;padding:2.5mm 4mm;font-size:9pt;line-height:1.3;white-space:pre-wrap;overflow-wrap:anywhere;margin:2mm 0 3mm}pre code{background:none;padding:0;font-size:inherit}.page-1 p{margin-bottom:2.5mm}.page-1 td:first-child{width:29mm}.page-3 td:first-child{width:30mm}.page-3 td:nth-child(2){width:67mm}.page-4{font-size:10.1pt}.page-4 table{font-size:9.5pt}.page-4 td,.page-4 th{padding:1.7mm 2mm}.page-4 h3{margin-top:3mm}dialog{width:96vw;max-width:none;height:80vh;padding:16px;border:1px solid #b4c7d8;border-radius:8px;overflow:auto}dialog::backdrop{background:#12263ed9}dialog img{width:100%;height:auto;cursor:auto}dialog button{position:sticky;top:0;float:right;border:0;background:#12263e;color:white;border-radius:4px;padding:10px 20px;cursor:pointer}
+@media print{@page{size:A4;margin:0}html{scroll-behavior:auto}body{background:white;-webkit-print-color-adjust:exact;print-color-adjust:exact}.toolbar,dialog{display:none!important}.sheet{margin:0;box-shadow:none}img{cursor:auto}}
+@media screen and (max-width:820px){.sheet{width:100%;height:auto;min-height:0;margin:12px auto;padding:18mm 6mm 16mm}.sheet header{left:6mm;right:6mm}.sheet footer{left:6mm;right:6mm}.toolbar{position:relative;padding:12px}.toolbar strong{font-size:12px}.toolbar nav{top:65px;right:8px;max-width:90vw}table{font-size:9.5pt}img{min-height:100px;object-fit:contain}}
+</style></head><body><div class="toolbar"><strong>Meeting Minutes ASR · Bản rút gọn</strong><details><summary>Mục lục · 4 trang</summary><nav><a href="#page-1">1. Mục tiêu và cách hoạt động</a><a href="#page-2">2. Kết quả hiện tại và giới hạn</a><a href="#page-3">3. Đã có chức năng nhưng cần làm sâu hơn</a><a href="#page-4">4. Việc tiếp theo và cách tham gia</a></nav></details><button onclick="window.print()">In / Lưu PDF</button></div><section class="sheet page-1" id="page-1"><header>MEETING MINUTES ASR <span>Giới thiệu dự án · 01/11/2026</span></header><main><h1>Meeting Minutes ASR</h1>
+<p><strong>Giới thiệu dự án cho thành viên mới · 01/11/2026</strong></p>
+<h2>1. Mục tiêu và cách hoạt động</h2>
+<p>Dự án giúp biến <strong>bản ghi cuộc họp tiếng Việt thành nội dung có thể kiểm tra và sử dụng</strong>: ai nói gì, đã quyết định gì, ai nhận việc và hạn cuối là khi nào. Phạm vi là họp thông thường; họp công nghệ chỉ là một trường hợp.</p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTIwIDIwNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2MiPgo8dGl0bGUgaWQ9InRpdGxlIj5vbmJvYXJkaW5nLWZsb3ctdmk8L3RpdGxlPgo8ZGVzYyBpZD0iZGVzYyI+QuG6o24gZ2hpIOKGkiBUw6xtIG5nxrDhu51pIG7Ds2kg4oaSIFZp4bq/dCB0aMOgbmggY2jhu68g4oaSIE5naGUgdsOgIHPhu61hIOKGkiBEw7luZyBr4bq/dCBxdeG6oy4gQ8OhYyBixrDhu5tjIMSRw6MgY8OzIHRyb25nIOG7qW5nIGThu6VuZzsgYmnDqm4gYuG6o24gdsOgIGjhu49pIMSRw6FwIGPhuqduIGLhuq10IGThu4tjaCB24bulIEFJLjwvZGVzYz4KPCEtLSBC4bqjbiByw7p0IGfhu41uIHThu6sgc8ahIMSR4buTIGtp4bq/biB0csO6YyAwNCwgMTEsIDE1OyBjaOG7iSB0aOG7gyBoaeG7h24gbHXhu5NuZyBjaMOtbmggxJHDoyB0cmnhu4NuIGtoYWkuIC0tPgo8ZGVmcz48bWFya2VyIGlkPSJhcnJvdyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI5IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTSAwIDAgTCAxMCA1IEwgMCAxMCB6IiBmaWxsPSIjNDk3MDg3Ii8+PC9tYXJrZXI+PC9kZWZzPgo8cmVjdCB3aWR0aD0iMTEyMCIgaGVpZ2h0PSIyMDQiIGZpbGw9IndoaXRlIi8+Cgo8cmVjdCB4PSI4IiB5PSIxOCIgd2lkdGg9IjE5OC40IiBoZWlnaHQ9IjEyNCIgcng9IjExIiBmaWxsPSIjZWFmM2ZhIiBzdHJva2U9IiM1NTg0YTQiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIxMDcuMiIgeT0iNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgRGVqYVZ1IFNhbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxODNjNTQiPkLhuqNuIGdoaTwvdGV4dD4KPHRleHQgeD0iMTA3LjIiIHk9Ijg3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIERlamFWdSBTYW5zLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIxIiBmaWxsPSIjMzE0ZDYxIj5XQVYgwrcgTVAzIMK3IE00QTwvdGV4dD4KPHBhdGggZD0iTSAyMTAuNCA4MCBIIDIyOS40IiBzdHJva2U9IiM0OTcwODciIHN0cm9rZS13aWR0aD0iMi42IiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPgo8cmVjdCB4PSIyMzQuNCIgeT0iMTgiIHdpZHRoPSIxOTguNCIgaGVpZ2h0PSIxMjQiIHJ4PSIxMSIgZmlsbD0iI2VhZjNmYSIgc3Ryb2tlPSIjNTU4NGE0IiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iMzMzLjYiIHk9IjU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIERlamFWdSBTYW5zLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTgzYzU0Ij5Uw6xtIG5nxrDhu51pIG7Ds2k8L3RleHQ+Cjx0ZXh0IHg9IjMzMy42IiB5PSI4NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLCBEZWphVnUgU2Fucywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMSIgZmlsbD0iIzMxNGQ2MSI+RGlhcmlaZW48L3RleHQ+CjxwYXRoIGQ9Ik0gNDM2LjggODAgSCA0NTUuOCIgc3Ryb2tlPSIjNDk3MDg3IiBzdHJva2Utd2lkdGg9IjIuNiIgbWFya2VyLWVuZD0idXJsKCNhcnJvdykiLz4KPHJlY3QgeD0iNDYwLjgiIHk9IjE4IiB3aWR0aD0iMTk4LjQiIGhlaWdodD0iMTI0IiByeD0iMTEiIGZpbGw9IiNlYWYzZmEiIHN0cm9rZT0iIzU1ODRhNCIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjU2MCIgeT0iNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgRGVqYVZ1IFNhbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxODNjNTQiPlZp4bq/dCB0aMOgbmggY2jhu688L3RleHQ+Cjx0ZXh0IHg9IjU2MCIgeT0iODciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgRGVqYVZ1IFNhbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjEiIGZpbGw9IiMzMTRkNjEiPkRpQ29XPC90ZXh0Pgo8dGV4dCB4PSI1NjAiIHk9IjExNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLCBEZWphVnUgU2Fucywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMSIgZmlsbD0iIzMxNGQ2MSI+S8OobSBt4buRYyB0aOG7nWkgZ2lhbjwvdGV4dD4KPHBhdGggZD0iTSA2NjMuMiA4MCBIIDY4Mi4yIiBzdHJva2U9IiM0OTcwODciIHN0cm9rZS13aWR0aD0iMi42IiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPgo8cmVjdCB4PSI2ODcuMiIgeT0iMTgiIHdpZHRoPSIxOTguNCIgaGVpZ2h0PSIxMjQiIHJ4PSIxMSIgZmlsbD0iI2VhZjNmYSIgc3Ryb2tlPSIjNTU4NGE0IiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iNzg2LjQiIHk9IjU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIERlamFWdSBTYW5zLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTgzYzU0Ij5OZ2hlIHbDoCBz4butYTwvdGV4dD4KPHRleHQgeD0iNzg2LjQiIHk9Ijg3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIERlamFWdSBTYW5zLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIxIiBmaWxsPSIjMzE0ZDYxIj5OZ8aw4budaSBkw7luZyBraeG7g20gdHJhPC90ZXh0Pgo8cGF0aCBkPSJNIDg4OS42IDgwIEggOTA4LjYiIHN0cm9rZT0iIzQ5NzA4NyIgc3Ryb2tlLXdpZHRoPSIyLjYiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+CjxyZWN0IHg9IjkxMy42IiB5PSIxOCIgd2lkdGg9IjE5OC40IiBoZWlnaHQ9IjEyNCIgcng9IjExIiBmaWxsPSIjZTZmNGVmIiBzdHJva2U9IiMzOTgxNmEiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSIxMDEyLjgiIHk9IjU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIERlamFWdSBTYW5zLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTgzYzU0Ij5Ew7luZyBr4bq/dCBxdeG6ozwvdGV4dD4KPHRleHQgeD0iMTAxMi44IiB5PSI4NyIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLCBEZWphVnUgU2Fucywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMSIgZmlsbD0iIzMxNGQ2MSI+QmnDqm4gYuG6o24gwrcgSOG7j2kgxJHDoXA8L3RleHQ+Cjx0ZXh0IHg9IjEwMTIuOCIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIERlamFWdSBTYW5zLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIxIiBmaWxsPSIjMzE0ZDYxIj5QREYgwrcgUGjhu6UgxJHhu4E8L3RleHQ+Cjx0ZXh0IHg9IjU2MCIgeT0iMTg0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIERlamFWdSBTYW5zLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIyIiBmaWxsPSIjNGI2NDc1Ij5Dw6FjIGLGsOG7m2MgxJHDoyBjw7MgdHJvbmcg4bupbmcgZOG7pW5nOyBiacOqbiBi4bqjbiB2w6AgaOG7j2kgxJHDoXAgY+G6p24gYuG6rXQgZOG7i2NoIHbhu6UgQUkuPC90ZXh0Pjwvc3ZnPg==" alt="Luồng chính của ứng dụng" /></p>
+<p><em>Hình 1. Rút gọn từ các sơ đồ đã có, giữ luồng chính và đổi nhãn sang tiếng Việt.</em></p>
+<h3>Cách nghe từng người, hiểu đơn giản</h3>
+<p><strong>DiariZen</strong> tìm khoảng thời gian của từng người nói. <strong>DiCoW</strong> nhận âm thanh cùng chỉ dẫn “hãy nghe người này”, rồi viết lại lời của người đó. Khi hai người nói cùng lúc, hệ thống vẫn cố nhận lời riêng của từng người.</p>
+<p>Chỉ dẫn gồm bốn trạng thái: im lặng, người cần nghe đang nói, người khác nói, hoặc nói chồng. Bài báo gọi chúng là <strong>STNO</strong>; phần <strong>FDDT</strong> bên trong mô hình giúp xử lý từng trạng thái. Chia người nói sai vẫn có thể làm nhận chữ sai.</p>
+<p>Dự án dùng mô hình đã được tác giả huấn luyện, <strong>chưa huấn luyện thêm</strong>. Phần tự xây gồm nối mô hình vào ứng dụng, lưu kết quả, nghe/sửa, biên bản, hỏi đáp và công cụ chấm chất lượng. Cách cũ PhoWhisper được giữ để so sánh.</p>
+<h3>Đã có những chức năng nào?</h3>
+<table>
+<thead>
+<tr>
+<th>Phần</th>
+<th>Hiện đã làm được</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nhận dạng</td>
+<td>Đọc file ghi âm, chia người nói, tạo bản chữ có thời gian</td>
+</tr>
+<tr>
+<td>Soát sửa</td>
+<td>Nghe lại, đánh dấu lượt cần kiểm tra, sửa chữ, đổi/gộp người nói; lưu sửa và giữ bản gốc</td>
+</tr>
+<tr>
+<td>Biên bản</td>
+<td>Rút ý chính, quyết định, việc cần làm; dẫn về lượt nói nguồn; có ba mẫu trình bày</td>
+</tr>
+<tr>
+<td>Hỏi đáp</td>
+<td>Hỏi về một cuộc họp, xem câu trả lời và bấm nguồn để nghe lại</td>
+</tr>
+<tr>
+<td>Xuất và đánh giá</td>
+<td>Xuất Markdown/PDF/phụ đề; có công cụ chuẩn bị dữ liệu, chạy so sánh và chấm điểm</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Các phần ứng dụng:</strong> giao diện web dùng Next.js; FastAPI nhận yêu cầu và chạy xử lý nền; SQLite giữ thông tin và bản sửa; audio/kết quả nằm trên ổ đĩa. Hiện xử lý audio lần lượt, chưa nhận dạng trực tiếp khi đang họp.</p>
+<p><strong>Hiện trạng:</strong> luồng chính đã chạy xuyên suốt. Chất lượng còn cần cải thiện và kiểm tra trên nhiều cuộc họp Việt có đáp án đã được nghe rà.</p>
+</main><footer><span>Bản rút gọn · Dự án biên bản họp tiếng Việt</span><span>1 / 4</span></footer></section><section class="sheet page-2" id="page-2"><header>MEETING MINUTES ASR <span>Giới thiệu dự án · 01/11/2026</span></header><main><h2>2. Kết quả hiện tại và giới hạn</h2>
+<h3>Đã chạy và đo thực tế</h3>
+<p>Đợt 26/10 đã chạy <strong>143 đầu vào qua luồng đầy đủ</strong>, 100 lượt chia người nói và 130 lượt nhận chữ đối chứng, không có lượt chạy mô hình thất bại. Một số lượt dùng lại cùng audio; đây không phải số cuộc họp độc lập.</p>
+<table>
+<thead>
+<tr>
+<th>Dữ liệu</th>
+<th>Kết quả</th>
+<th>Cần hiểu đúng phạm vi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>40 đoạn đọc FLEURS</td>
+<td>Lỗi chữ <strong>14,94%</strong></td>
+<td>Lời đọc, chưa đại diện cuộc họp</td>
+</tr>
+<tr>
+<td>63 đoạn ViMD</td>
+<td>Lỗi chữ <strong>20,82%</strong></td>
+<td>Kiểm tra thêm giọng vùng miền</td>
+</tr>
+<tr>
+<td>27 đoạn VietMed</td>
+<td>Lỗi chữ <strong>24,19%</strong></td>
+<td>Nội dung y tế, đoạn ngắn</td>
+</tr>
+<tr>
+<td>Hội thoại COSV gần 47 phút</td>
+<td>Lỗi chữ <strong>29,17%</strong></td>
+<td>Kết quả thăm dò, cần rà cách ghi bản chuẩn</td>
+</tr>
+<tr>
+<td>100 file ViYT-Diar</td>
+<td>Lỗi người nói <strong>14,07%</strong>; cách chấm có dung sai <strong>7,83%</strong></td>
+<td>Chủ yếu hai người, ít nói chồng; ba file nhãn nguồn cần nghe rà</td>
+</tr>
+</tbody>
+</table>
+<p>“Lỗi chữ” ở đây là <strong>WER</strong>: tính chữ sai, thiếu và thừa so với bản chuẩn; tiếng Việt tách bằng khoảng trắng. “Lỗi người nói” là <strong>DER</strong>: tính thời gian bỏ sót, nhận thừa hoặc gán nhầm người. Hai loại điểm càng thấp càng tốt nhưng không thay thế nhau. Điểm có dung sai bỏ qua sai lệch biên 0,25 giây và bỏ phần nói chồng.</p>
+<h3>Các thử nghiệm đã giúp chọn hướng đi</h3>
+<ul>
+<li><strong>DiCoW và cách cũ:</strong> thử nhỏ trên hai hội thoại gốc cho thấy DiCoW gán lời theo người tốt hơn nhưng nhận chữ chưa tốt hơn đều. PhoWhisper có điểm tốt trên một số nhóm đoạn ngắn; chưa đủ để đổi toàn hệ.</li>
+<li><strong>Thử nhiều phương án nhận chữ:</strong> trên 41 mẫu, tăng từ 1 lên 3 phương án chỉ giảm một lỗi tiếng Việt; 5 phương án gây lặp chữ dài ở một mẫu. Vì vậy vẫn giữ <strong>beam 1</strong>, tức cách tìm câu chữ đang dùng.</li>
+<li><strong>Kimi gợi ý sửa:</strong> trên 30 đoạn chỉnh thử, lỗi chữ giảm <strong>18,44% → 16,58%</strong>, nhưng cũng có sửa sai mới và lỗi gọi dịch vụ. Chưa tự áp dụng; chưa có bước duyệt gợi ý trên web.</li>
+<li><strong>DeepSeek cho biên bản/hỏi đáp:</strong> ngày 29/10 gọi được; đúng trạng thái trả lời/từ chối <strong>20/20</strong>, ba mẫu biên bản đúng định dạng <strong>3/3</strong> trên dữ liệu hư cấu. <strong>Chưa chứng minh nội dung đúng trên họp người thật.</strong></li>
+</ul>
+<h3>Điều chưa thể khẳng định</h3>
+<p>Chưa có bộ họp Việt nhiều chủ đề, nhiều người và nói chồng đủ tốt để nghiệm thu toàn hệ. Chưa đo rõ người dùng tiết kiệm bao nhiêu thời gian sửa. Bài báo, dữ liệu và cấu hình thử hiện tại khác nhau, nên <strong>chưa gọi đây là tái lập đầy đủ kết quả paper</strong>.</p>
+<p><em>Số liệu lấy từ các lượt chạy đã lưu ngày 26–29/10, không phải phép đo mới. Chi tiết: <a href="GENERAL_MEETING_EVALUATION_2026-10-26.md">đánh giá</a>, <a href="ASR_IMPROVEMENT_ROUND1_2026-10-26.md">thử cách nhận chữ</a>, <a href="KIMI_ASR_EXPERIMENT_2026-10-22.md">Kimi</a>, <a href="DEEPSEEK_TRIAL_2026-10-29.md">DeepSeek</a>.</em></p>
+</main><footer><span>Bản rút gọn · Dự án biên bản họp tiếng Việt</span><span>2 / 4</span></footer></section><section class="sheet page-3" id="page-3"><header>MEETING MINUTES ASR <span>Giới thiệu dự án · 01/11/2026</span></header><main><h2>3. Đã có chức năng nhưng cần làm sâu hơn</h2>
+<h3>Chat: tìm được đoạn chưa chắc trả lời đúng</h3>
+<p><strong>RAG</strong> nghĩa là tìm đoạn liên quan trước, rồi đưa cho AI trả lời. Hiện hệ thống tìm theo từ bằng <strong>BM25</strong>, lấy thêm lời trước/sau, sau đó kiểm định dạng và mã lượt nói được dẫn. Bản chữ đã sửa được dùng làm nguồn; nguồn chưa được soát có cảnh báo.</p>
+<p><img src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMTIwIDIwNCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsbGVkYnk9InRpdGxlIGRlc2MiPgo8dGl0bGUgaWQ9InRpdGxlIj5vbmJvYXJkaW5nLXFhLXZpPC90aXRsZT4KPGRlc2MgaWQ9ImRlc2MiPkPDonUgaOG7j2kg4oaSIFTDrG0gxJFv4bqhbiB0aGVvIHThu6sg4oaSIEFJIHRy4bqjIGzhu51pIOKGkiBUcuG6oyBs4budaSArIG5ndeG7k24uIEtow7RuZyBjw7MgxJFv4bqhbiBwaMO5IGjhu6NwIOKGkiBiw6FvIGtow7RuZyB0w6xtIHRo4bqleS4gTeG7l2kgY8OidSBo4buPaSBoaeG7h24gxJHGsOG7o2MgeOG7rSBsw70gcmnDqm5nLjwvZGVzYz4KPCEtLSBC4bqjbiByw7p0IGfhu41uIHThu6sgc8ahIMSR4buTIGtp4bq/biB0csO6YyAwOSB2w6AgYXNrLnB5OyBraMO0bmcgYmnhu4N1IGRp4buFbiB0w61uaCBuxINuZyDEkWFuZyDEkeG7gSB4deG6pXQuIC0tPgo8ZGVmcz48bWFya2VyIGlkPSJhcnJvdyIgdmlld0JveD0iMCAwIDEwIDEwIiByZWZYPSI5IiByZWZZPSI1IiBtYXJrZXJXaWR0aD0iNyIgbWFya2VySGVpZ2h0PSI3IiBvcmllbnQ9ImF1dG8tc3RhcnQtcmV2ZXJzZSI+PHBhdGggZD0iTSAwIDAgTCAxMCA1IEwgMCAxMCB6IiBmaWxsPSIjNDk3MDg3Ii8+PC9tYXJrZXI+PC9kZWZzPgo8cmVjdCB3aWR0aD0iMTEyMCIgaGVpZ2h0PSIyMDQiIGZpbGw9IndoaXRlIi8+Cgo8cmVjdCB4PSI4IiB5PSIxOCIgd2lkdGg9IjI1NSIgaGVpZ2h0PSIxMjQiIHJ4PSIxMSIgZmlsbD0iI2VhZjNmYSIgc3Ryb2tlPSIjNTU4NGE0IiBzdHJva2Utd2lkdGg9IjIiLz4KPHRleHQgeD0iMTM1LjUiIHk9IjU1IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIERlamFWdSBTYW5zLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIzIiBmb250LXdlaWdodD0iNzAwIiBmaWxsPSIjMTgzYzU0Ij5Dw6J1IGjhu49pPC90ZXh0Pgo8dGV4dCB4PSIxMzUuNSIgeT0iODciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgRGVqYVZ1IFNhbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjEiIGZpbGw9IiMzMTRkNjEiPlRyb25nIG3hu5l0IGN14buZYyBo4buNcDwvdGV4dD4KPHBhdGggZD0iTSAyNjcgODAgSCAyODYiIHN0cm9rZT0iIzQ5NzA4NyIgc3Ryb2tlLXdpZHRoPSIyLjYiIG1hcmtlci1lbmQ9InVybCgjYXJyb3cpIi8+CjxyZWN0IHg9IjI5MSIgeT0iMTgiIHdpZHRoPSIyNTUiIGhlaWdodD0iMTI0IiByeD0iMTEiIGZpbGw9IiNlYWYzZmEiIHN0cm9rZT0iIzU1ODRhNCIgc3Ryb2tlLXdpZHRoPSIyIi8+Cjx0ZXh0IHg9IjQxOC41IiB5PSI1NSIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLCBEZWphVnUgU2Fucywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMyIgZm9udC13ZWlnaHQ9IjcwMCIgZmlsbD0iIzE4M2M1NCI+VMOsbSDEkW/huqFuIHRoZW8gdOG7qzwvdGV4dD4KPHRleHQgeD0iNDE4LjUiIHk9Ijg3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIERlamFWdSBTYW5zLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIxIiBmaWxsPSIjMzE0ZDYxIj5CTTI1PC90ZXh0Pgo8dGV4dCB4PSI0MTguNSIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIERlamFWdSBTYW5zLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIxIiBmaWxsPSIjMzE0ZDYxIj5M4bqleSB0aMOqbSBs4budaSB0csaw4bubYy9zYXU8L3RleHQ+CjxwYXRoIGQ9Ik0gNTUwIDgwIEggNTY5IiBzdHJva2U9IiM0OTcwODciIHN0cm9rZS13aWR0aD0iMi42IiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPgo8cmVjdCB4PSI1NzQiIHk9IjE4IiB3aWR0aD0iMjU1IiBoZWlnaHQ9IjEyNCIgcng9IjExIiBmaWxsPSIjZWFmM2ZhIiBzdHJva2U9IiM1NTg0YTQiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSI3MDEuNSIgeT0iNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgRGVqYVZ1IFNhbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxODNjNTQiPkFJIHRy4bqjIGzhu51pPC90ZXh0Pgo8dGV4dCB4PSI3MDEuNSIgeT0iODciIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgRGVqYVZ1IFNhbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjEiIGZpbGw9IiMzMTRkNjEiPk5o4bqtbiBjw6J1IGjhu49pPC90ZXh0Pgo8dGV4dCB4PSI3MDEuNSIgeT0iMTE0IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIERlamFWdSBTYW5zLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIxIiBmaWxsPSIjMzE0ZDYxIj52w6AgY8OhYyDEkW/huqFuIHTDrG0gxJHGsOG7o2M8L3RleHQ+CjxwYXRoIGQ9Ik0gODMzIDgwIEggODUyIiBzdHJva2U9IiM0OTcwODciIHN0cm9rZS13aWR0aD0iMi42IiBtYXJrZXItZW5kPSJ1cmwoI2Fycm93KSIvPgo8cmVjdCB4PSI4NTciIHk9IjE4IiB3aWR0aD0iMjU1IiBoZWlnaHQ9IjEyNCIgcng9IjExIiBmaWxsPSIjZTZmNGVmIiBzdHJva2U9IiMzOTgxNmEiIHN0cm9rZS13aWR0aD0iMiIvPgo8dGV4dCB4PSI5ODQuNSIgeT0iNTUiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgRGVqYVZ1IFNhbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjMiIGZvbnQtd2VpZ2h0PSI3MDAiIGZpbGw9IiMxODNjNTQiPlRy4bqjIGzhu51pICsgbmd14buTbjwvdGV4dD4KPHRleHQgeD0iOTg0LjUiIHk9Ijg3IiB0ZXh0LWFuY2hvcj0ibWlkZGxlIiBmb250LWZhbWlseT0iQXJpYWwsIERlamFWdSBTYW5zLCBzYW5zLXNlcmlmIiBmb250LXNpemU9IjIxIiBmaWxsPSIjMzE0ZDYxIj5LaeG7g20gbcOjIGzGsOG7o3QgbsOzaTwvdGV4dD4KPHRleHQgeD0iOTg0LjUiIHk9IjExNCIgdGV4dC1hbmNob3I9Im1pZGRsZSIgZm9udC1mYW1pbHk9IkFyaWFsLCBEZWphVnUgU2Fucywgc2Fucy1zZXJpZiIgZm9udC1zaXplPSIyMSIgZmlsbD0iIzMxNGQ2MSI+QuG6pW0gxJHhu4MgbmdoZSBs4bqhaTwvdGV4dD4KPHRleHQgeD0iNTYwIiB5PSIxODQiIHRleHQtYW5jaG9yPSJtaWRkbGUiIGZvbnQtZmFtaWx5PSJBcmlhbCwgRGVqYVZ1IFNhbnMsIHNhbnMtc2VyaWYiIGZvbnQtc2l6ZT0iMjIiIGZpbGw9IiM0YjY0NzUiPktow7RuZyBjw7MgxJFv4bqhbiBwaMO5IGjhu6NwIOKGkiBiw6FvIGtow7RuZyB0w6xtIHRo4bqleS4gTeG7l2kgY8OidSBo4buPaSBoaeG7h24gxJHGsOG7o2MgeOG7rSBsw70gcmnDqm5nLjwvdGV4dD48L3N2Zz4=" alt="Cách hỏi đáp hiện tại" /></p>
+<p><em>Hình 2. Rút gọn từ sơ đồ hỏi đáp hiện có. Mũi tên chỉ luồng đã triển khai.</em></p>
+<p><strong>Điểm còn yếu:</strong> tìm theo từ dễ bỏ sót cách diễn đạt khác; dẫn đúng mã lượt nói chưa chứng minh câu trả lời đúng nghĩa. Màn hình có lịch sử, nhưng AI <strong>chưa dùng câu trước để hiểu câu nối tiếp</strong>. Chưa hỏi qua nhiều cuộc họp hoặc tài liệu dự án.</p>
+<p><strong>Cần làm tiếp:</strong> xây bộ câu hỏi tiếng Việt có đáp án; thử tìm theo cả từ và nghĩa, chọn lại đoạn nguồn tốt nhất; dùng lịch sử có giới hạn để hiểu “việc đó/bạn ấy”; kiểm câu trả lời có đủ ý và được nguồn hỗ trợ không. Ví dụ, phải trả đúng <strong>thứ Năm</strong> nếu cuộc họp đã sửa hạn từ thứ Sáu sang thứ Năm. Đây là hướng phát triển, chưa phải chức năng đã có.</p>
+<h3>Các phần khác cũng cần đầu tư</h3>
+<table>
+<thead>
+<tr>
+<th>Phần</th>
+<th>Còn cơ bản ở đâu?</th>
+<th>Hướng làm sâu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Nghe đúng chữ/người</td>
+<td>Vẫn sai tên, số, lượt ngắn và nói chồng</td>
+<td>Phân loại lỗi trên họp thật; so các cách trên cùng audio trước khi đổi cấu hình</td>
+</tr>
+<tr>
+<td>Cờ cần nghe lại</td>
+<td>Chọn lượt trong ngân sách 20% thời lượng lượt nói dự đoán; điểm chưa được kiểm chứng đủ</td>
+<td>So với chọn ngẫu nhiên; đo lỗi còn lại và công sửa. Phần mất lời hoàn toàn có thể không có lượt để đánh dấu</td>
+</tr>
+<tr>
+<td>Biên bản dài</td>
+<td>Tạo từng đoạn rồi ghép kết quả; mới loại mục trùng hoàn toàn</td>
+<td>Gom ý trùng khác cách viết, nối người/hạn ở xa nhau, xử lý quyết định bị đính chính; chấm đúng và đủ</td>
+</tr>
+<tr>
+<td>Sửa chữ và gợi ý Kimi</td>
+<td>Sửa chữ/người được; chưa chỉnh thời gian đầy đủ, chưa duyệt gợi ý trên web</td>
+<td>Cho nghe và chấp nhận/từ chối từng gợi ý; bổ sung chia/nối lượt khi cần; đo thời gian sửa</td>
+</tr>
+<tr>
+<td>Vận hành</td>
+<td>Một luồng xử lý; chưa đăng nhập, phân quyền, hủy việc hoặc sao lưu/khôi phục đầy đủ</td>
+<td>Đo file 5/15/30 phút; giảm thời gian nạp mô hình; bổ sung quyền và phục hồi dữ liệu khi dùng chung</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Cách kiểm tra chung:</strong> dùng cùng dữ liệu để so trước/sau; chấm riêng chữ, người nói, biên bản và hỏi đáp; ghi lỗi tên, số, phủ định, người phụ trách và hạn cuối. Một câu trôi chảy hoặc file xuất thành công chưa chứng minh nội dung đúng.</p>
+</main><footer><span>Bản rút gọn · Dự án biên bản họp tiếng Việt</span><span>3 / 4</span></footer></section><section class="sheet page-4" id="page-4"><header>MEETING MINUTES ASR <span>Giới thiệu dự án · 01/11/2026</span></header><main><h2>4. Việc tiếp theo và cách tham gia</h2>
+<h3>Thứ tự ưu tiên</h3>
+<table>
+<thead>
+<tr>
+<th>Bước</th>
+<th>Công việc</th>
+<th>Kết quả cần có</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>1. Chuẩn bị dữ liệu</strong></td>
+<td>Khoảng 8 họp Việt, 6–10 phút/cuộc; 2–6 người, nhiều điều kiện thu. Chia 4 bản chỉnh thử/4 bản kiểm tra riêng theo cuộc họp gốc</td>
+<td>Bản chữ/người nói đã nghe rà; câu hỏi, đáp án và nguồn. Hai người kiểm tra chéo phần khó</td>
+</tr>
+<tr>
+<td><strong>2. Làm sâu chat</strong></td>
+<td>Giữ cách hiện tại làm mốc; thử tìm theo nghĩa, chọn nguồn tốt hơn và hiểu câu nối tiếp</td>
+<td>Bảng so tìm đủ nguồn, trả lời đúng/đủ, biết từ chối; kèm thời gian và số lần gọi dịch vụ</td>
+</tr>
+<tr>
+<td><strong>3. Giảm công sửa</strong></td>
+<td>So nhận chữ, chỉnh cờ nghe lại, duyệt gợi ý Kimi và cải thiện biên bản dài</td>
+<td>Ít lỗi quan trọng hơn và đo được giảm công nghe/sửa</td>
+</tr>
+<tr>
+<td><strong>4. Kiểm tra trọn luồng</strong></td>
+<td>Upload → nghe/sửa → tạo lại biên bản → hỏi → xuất trên họp người thật; đo file dài</td>
+<td>Danh sách lỗi, cấu hình chốt, demo và hướng dẫn chạy lại</td>
+</tr>
+</tbody>
+</table>
+<p>Đây là kế hoạch đề xuất, chưa phải lịch cam kết. Chưa ưu tiên huấn luyện thêm; cần biết lỗi nào phải giải quyết và có dữ liệu học riêng trước.</p>
+<p><strong>Phần nghiên cứu vẫn phải giữ:</strong> đo tác động của nhiễu/nói chồng; so mốc người nói chuẩn với máy đoán để tìm nguyên nhân lỗi; kiểm cách chọn đoạn cần nghe lại có tốt hơn chọn ngẫu nhiên không. Công cụ đã có, nhưng nhãn và thí nghiệm chính chưa hoàn tất. Bộ kiểm tra giữ riêng không dùng để chỉnh cách làm hoặc huấn luyện.</p>
+<h3>Bạn mới có thể bắt đầu từ đâu?</h3>
+<p>Gợi ý: người đang làm dự án phụ trách mô hình và nối ứng dụng; <strong>bạn mới phụ trách bộ câu hỏi, tìm nguồn và đánh giá chat</strong>. Việc đầu tiên là chọn một họp đã nghe rà, viết 5–8 câu hỏi gồm câu có đáp án, câu nối tiếp và câu thiếu dữ kiện; ghi nguồn đúng, chạy cách hiện tại rồi chọn một lỗi để cải thiện.</p>
+<table>
+<thead>
+<tr>
+<th>Muốn hiểu/sửa phần nào?</th>
+<th>File bắt đầu</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Luồng xử lý / chia người và nhận chữ</td>
+<td><code>src/meeting_asr/pipeline.py</code>, <code>dicow_runner.py</code></td>
+</tr>
+<tr>
+<td>Chat / biên bản / cờ nghe lại</td>
+<td><code>ask.py</code>, <code>summarize.py</code>, <code>confidence.py</code> trong cùng thư mục</td>
+</tr>
+<tr>
+<td>Lưu bản sửa / giao diện chat</td>
+<td><code>jobs.py</code>, <code>web/components/AskMeetingPanel.tsx</code></td>
+</tr>
+</tbody>
+</table>
+<h3>Mở ứng dụng và giới thiệu tối nay</h3>
+<p>Trên máy đã cài môi trường, chạy từ gốc dự án ở hai cửa sổ lệnh:</p>
+<pre><code class="language-bash"># Cửa sổ 1
+.venv/bin/meeting-asr serve
+# Cửa sổ 2
+cd web
+npm run dev
+</code></pre>
+<p>Mở <strong>http://127.0.0.1:3000</strong>. Máy mới làm theo <a href="../README.md">README</a> và <a href="../DICOW.md">hướng dẫn DiCoW</a>; cần bàn giao thêm audio, mô hình/tài liệu local và cấu hình dịch vụ AI qua kênh riêng. Chỉ clone code chưa đủ. Mặc định hiện là DiariZen + DiCoW; biên bản/chat chọn DeepSeek, cần bật và cấu hình dịch vụ.</p>
+<p>Demo ngắn: dùng <a href="hop_tien_do_du_an_2_phut.wav">audio 2 phút</a> → sửa một lượt → tạo lại biên bản → hỏi một câu → nghe nguồn → xuất PDF. Audio này là cuộc họp hư cấu bằng giọng tổng hợp, chỉ dùng minh họa. Cuối buổi chốt gói việc đầu, đầu ra và người kiểm tra.</p>
+</main><footer><span>Bản rút gọn · Dự án biên bản họp tiếng Việt</span><span>4 / 4</span></footer></section><dialog id="viewer" aria-label="Xem sơ đồ lớn"><button onclick="this.parentElement.close()">Đóng ✕</button><img alt=""></dialog><script>
+const viewer=document.getElementById('viewer');
+document.querySelectorAll('.sheet img').forEach(img=>{img.tabIndex=0;img.title='Bấm để xem sơ đồ lớn';const show=()=>{viewer.querySelector('img').src=img.src;viewer.querySelector('img').alt=img.alt;viewer.showModal();};img.addEventListener('click',show);img.addEventListener('keydown',e=>{if(e.key==='Enter')show();});});
+viewer.addEventListener('click',e=>{if(e.target===viewer)viewer.close();});
+</script></body></html>

@@ -25,13 +25,38 @@ EVENT_PREFIX = "MEETING_DICOW_EVENT "
 _TIMESTAMP = re.compile(r"<\|([0-9]+(?:\.[0-9]+)?)\|>")
 
 
-def timestamped_utterances(outputs, speakers, duration):
+def _segment_score(scores, start, end, tolerance=0.05):
+    """Logprobs of the generated segment whose timestamps match this text span."""
+    for item in scores:
+        if abs(item["start"] - start) <= tolerance and abs(item["end"] - end) <= tolerance:
+            return item["avg_logprob"], item["min_logprob"]
+    return None, None
+
+
+def target_activity(start, end, speaker, segments):
+    """Fraction of [start, end] where diarization marks `speaker` active (STNO target or overlap)."""
+    spans = sorted(
+        (max(start, s.start), min(end, s.end))
+        for s in segments
+        if s.speaker == speaker and s.end > start and s.start < end
+    )
+    covered, reach = 0.0, start
+    for left, right in spans:
+        left = max(left, reach)
+        if right > left:
+            covered += right - left
+            reach = right
+    return min(1.0, covered / (end - start))
+
+
+def timestamped_utterances(outputs, speakers, duration, segment_scores=None):
     """Keep genuine generated timestamps; never invent a whole-file text span."""
     if len(outputs) != len(speakers) or len(set(speakers)) != len(speakers):
         raise ValueError("DiCoW outputs must align with distinct diarization speakers")
+    segment_scores = segment_scores or [[] for _ in speakers]
     utterances = []
     rejected = []
-    for speaker, text in zip(speakers, outputs, strict=True):
+    for speaker, text, scores in zip(speakers, outputs, segment_scores, strict=True):
         matches = list(_TIMESTAMP.finditer(text))
         usable = 0
         for left, right in pairwise(matches):
@@ -47,13 +72,18 @@ def timestamped_utterances(outputs, speakers, duration):
                 rejected.append({"speaker": speaker, "start": start, "end": end})
                 continue
             raw = words.encode("utf-8")
+            avg_logprob, min_logprob = _segment_score(scores, start, end)
             utterances.append(
                 Utterance(
                     start,
                     min(end, duration),
                     speaker,
                     words,
-                    ASRSignals(compression_ratio=len(raw) / len(zlib.compress(raw))),
+                    ASRSignals(
+                        avg_logprob=avg_logprob,
+                        compression_ratio=len(raw) / len(zlib.compress(raw)),
+                        min_token_logprob=min_logprob,
+                    ),
                 )
             )
             usable += 1
@@ -166,12 +196,20 @@ def recognize_author(audio, config, destination, *, oracle_rttm=None, progress=N
         "oracle" if oracle_rttm else result["backend"],
     )
     utterances, rejected = timestamped_utterances(
-        result["timestamped_outputs"], result["speakers"], audio.duration
+        result["timestamped_outputs"],
+        result["speakers"],
+        audio.duration,
+        result.get("segment_scores"),
     )
+    for utterance in utterances:
+        utterance.diar.target_ratio = target_activity(
+            utterance.start, utterance.end, utterance.speaker, segments
+        )
     metadata = {**result["provenance"], "rejected_timestamp_spans": rejected}
     metadata["limitations"] = [
         "Pretrained author checkpoint, not a retraining of the v1 paper.",
         "Target speakers decoded sequentially, greedy by default, to fit local GPU memory.",
-        "Token log probabilities and diarization margins are unavailable; confidence is not calibrated.",
+        "Token logprobs cover long-form (> 30 s) greedy decoding only.",
+        "Diarization margins are unavailable; confidence is not calibrated.",
     ]
     return diar, utterances, metadata, result

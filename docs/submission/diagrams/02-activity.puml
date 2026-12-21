@@ -1,0 +1,51 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam dpi 160
+skinparam ArrowColor #334155
+skinparam packageBackgroundColor #FFFFFF
+skinparam classBackgroundColor #F8FAFC
+skinparam componentBackgroundColor #F8FAFC
+skinparam usecaseBackgroundColor #F8FAFC
+skinparam activityBackgroundColor #F8FAFC
+skinparam noteBackgroundColor #FFFFFF
+skinparam sequenceMessageAlign center
+hide empty members
+start
+:Chọn và tải bản ghi;
+if (WAV, MP3, M4A và ≤ 200 MB?) then (Không)
+ :Thông báo lý do;
+ stop
+else (Có)
+endif
+:Hệ thống chuẩn hóa âm thanh, phân người nói,\nchép lời, gộp lượt và chọn đoạn cần nghe lại;
+if (Xử lý thành công?) then (Không)
+ :Báo lỗi, cho phép thử lại;
+ stop
+else (Có)
+endif
+if (Đã bật LLM?) then (Có)
+ :Tạo biên bản có dẫn chứng;
+else (Không)
+ :Chỉ có bản chép lời;
+endif
+:Nghe thử từng giọng, đặt tên\nvà gộp người nói bị tách;
+while (Còn đoạn cần nghe lại?) is (Có)
+ :Nghe đoạn kèm 1 giây trước và sau;
+ if (Lời đúng?) then (Đúng)
+  :Xác nhận đã soát;
+ else (Sai)
+  :Sửa lời hoặc người nói;
+ endif
+endwhile (Không)
+if (Bản chép lời đã đổi sau khi tạo biên bản?) then (Có)
+ :Tạo lại biên bản\ntừ bản đã sửa;
+else (Không)
+endif
+:Gán người làm, hạn chót\nvà chốt biên bản;
+:Xuất PDF, Markdown hoặc SRT;
+stop
+@enduml

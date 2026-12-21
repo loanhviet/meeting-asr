@@ -1,0 +1,50 @@
+@startuml
+!pragma layout smetana
+skinparam backgroundColor white
+skinparam defaultFontName DejaVu Sans
+skinparam defaultFontSize 16
+skinparam shadowing false
+skinparam dpi 160
+skinparam ArrowColor #334155
+skinparam packageBackgroundColor #FFFFFF
+skinparam classBackgroundColor #F8FAFC
+skinparam componentBackgroundColor #F8FAFC
+skinparam usecaseBackgroundColor #F8FAFC
+skinparam activityBackgroundColor #F8FAFC
+skinparam noteBackgroundColor #FFFFFF
+skinparam sequenceMessageAlign center
+hide empty members
+top to bottom direction
+entity "jobs\nPhiên xử lý" as J {
+ * id : TEXT <<PK>>
+ --
+ filename : TEXT
+ source : TEXT
+ status : TEXT
+ revision : INTEGER
+ summary_revision : INTEGER
+ summary_json : TEXT
+}
+entity "edits\nBản sửa lượt nói" as E {
+ * job_id : TEXT <<PK>>
+ * turn_id : TEXT <<PK>>
+ --
+ text : TEXT
+ reviewed : INTEGER
+}
+entity "speakers\nTên hiển thị người nói" as S {
+ * job_id : TEXT <<PK>>
+ * speaker : TEXT <<PK>>
+ --
+ name : TEXT
+}
+entity "speaker_assignments\nGán lại người nói" as A {
+ * job_id : TEXT <<PK>>
+ * turn_id : TEXT <<PK>>
+ --
+ speaker : TEXT
+}
+J ||..o{ E : bản sửa
+J ||..o{ S : tên hiển thị
+J ||..o{ A : nhãn được sửa
+@enduml
